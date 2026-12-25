@@ -1,0 +1,578 @@
+[
+ {
+  "id": "alisveris-c01c65201f",
+  "agent": "alisveris",
+  "score": 9,
+  "title": "Amazon'da Yılın Son Fırsatları: 1.500 TL Alışverişe 350 TL İndirim",
+  "summary": "Amazon Türkiye'nin 14-25 Aralık kampanyasında süpermarket, kozmetik ve moda dahil bir çok kategoride sepette %21 ek indirim ve çoklu alım fırsatları sunuluyor.",
+  "learn": "Sepet indirimi: Alışveriş tutarı belirli bir eşiğe ulaştığında ödeme aşamasında toplam tutardan anında düşülen sabit veya oranlı indirim türüdür.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-f911750e10",
+  "agent": "borsa",
+  "score": 8,
+  "title": "Borsa İstanbul'da 21-25 Aralık Haftasında 5 Şirket Temettü Dağıtıyor",
+  "summary": "21-25 Aralık 2026 haftasında BEGYO, FORTE, SDTTR, GWIND ve SRVGY paylarında nakit temettü hakkı kullanılırken ödemeler takip eden günlerde hesaplara aktarılacak.",
+  "learn": "Hak kullanım tarihi (Ex-date): Hisselerin temettü hakkı olmaksızın işlem görmeye başladığı tarihtir; temettü alabilmek için bu tarihten önceki seans kapanışında hisseye sahip olunmalıdır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "teknoloji-497d121550",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Anthropic Claude Opus 5.6 ve Sonnet 5.6 çıktı",
+  "summary": "Anthropic'in yeni modelleri aynı API fiyatıyla sunulurken, ücretli planlarda Sonnet kullanım limitleri 3 Ocak'a kadar iki katına çıktı.",
+  "learn": "Token: Yapay zeka modellerinin metinleri işlerken kullandığı kelime veya kelime parçacığı birimidir; maliyetler token üzerinden hesaplanır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "gundem-3654e7bc0c",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Devlet Arşivleri 30 sözleşmeli personel alacak",
+  "summary": "Devlet Arşivleri Başkanlığı, 2026 KPSS puanıyla İstanbul ve Ankara'da istihdam edilmek üzere 30 sözleşmeli personel alacağını duyurdu.",
+  "learn": "Kamu 4/B sözleşmeli personel alımlarında adaylar, ilan edilen kadrolardan yalnızca birine ve mezuniyet durumlarına uygun KPSS puan türüyle (KPSSP3, KPSSP93, KPSSP94) başvurabilirler.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "alisveris-465b370feb",
+  "agent": "alisveris",
+  "score": 7,
+  "title": "Migros'ta Nescafé Gold 200 g %54 İndirimle 339,95 TL'ye Düştü",
+  "summary": "Migros'un indirim kampanyasında 200 gramlık Nescafé Gold Ekonomik Paket 744,50 TL yerine 339,95 TL fiyatla satışa sunuldu.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "alisveris-d084a7f5b4",
+  "agent": "alisveris",
+  "score": 6,
+  "title": "Samsung Galaxy A07s 128 GB Amazon'da 9.999 TL'ye Geriledi",
+  "summary": "Samsung Galaxy A07s'in 4 GB RAM ve 128 GB depolamalı siyah modeli, Amazon Türkiye'de son 1 yılın en düşük fiyatı olan 9.999 TL'den satılıyor.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ekonomi-7177e9e8d7",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "Garanti BBVA YNG Women Tech Kadın Girişimci Programı Başladı",
+  "summary": "Garanti BBVA ve GİRVAK iş birliğiyle 18-35 yaş arası kadın teknoloji girişimcilerine yönelik YNG Women Tech programı başvuruları açıldı.",
+  "learn": "MVP (Minimum Viable Product), bir girişimin en az özellikle ilk müşterilere sunularak gerçek pazarda test edilmesini ve geri bildirim toplanmasını sağlayan ilk sürümüdür.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-1ee4d8f9ed",
+  "agent": "borsa",
+  "score": 8,
+  "title": "2027 BIST 100 Yıl Sonu Medyan Hedefi 17.200 Puan Olarak Açıklandı",
+  "summary": "Aracı kurum derlemelerine göre 2027 BIST 100 medyan hedefi 17.200 puan (%57,4 potansiyel) oldu. THY en çok önerilen hisse olurken bankacılık ve havacılık öne çıktı.",
+  "learn": "Hedef fiyatlarda kullanılan medyan değer, en yüksek ve en düşük aşırı tahminlerin sapmasını engelleyerek piyasanın ortak beklentisini ortalamaya göre daha net gösterir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-0c7b9a65b4",
+  "agent": "borsa",
+  "score": 7,
+  "title": "Bitcoin Noel Rallisiyle 50.000 Doların Üzerine Fırladı",
+  "summary": "Bitcoin fiyatı Noel döneminde yükselişe geçerek 50.000 dolar barajını aştı. Kripto ETF'lerine tek günde 318 milyon dolarlık net giriş kaydedildi.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ucus-e25346b719",
+  "agent": "ucus",
+  "score": 6,
+  "title": "Uçak bileti aramalarında 18.00-23.00 saat aralığına dikkat",
+  "summary": "İş çıkışı saatleri olan 18.00-23.00 arasında uçak bileti aramak yerine sabah veya gece saatlerini tercih ederek %14'e varan tasarruf sağlamak mümkün.",
+  "learn": "Dinamik fiyatlandırma algoritmaları anlık talep patlamalarını tespit ederek fiyatları yükseltir; gece geç veya sabah erken saatlerde arama yapmak tükenen opsiyonların sisteme düşmesini yakalamanızı sağlar.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "banka-48229bab6d",
+  "agent": "banka",
+  "score": 8,
+  "title": "ON Dijital arkadaşını getirene 10.000 TL'ye varan nakit ödül veriyor",
+  "summary": "ON Dijital mobil uygulamasından davet koduyla müşteri kazandıran kullanıcılar, davet başına 500 TL olmak üzere toplam 10.000 TL'ye kadar nakit ödül kazanıyor.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "moda-964a9e23ba",
+  "agent": "moda",
+  "score": 6,
+  "title": "Adidas Eclyptix 2000 modelinde yüzde 46 indirim fırsatı",
+  "summary": "Cloudfoam yastıklama teknolojisine sahip adidas Eclyptix 2000 erkek spor ayakkabı yüzde 46 indirimle satışa sunuldu.",
+  "learn": "Cloudfoam yastıklama teknolojisi, geleneksel köpük tabanlara kıyasla darbe emilimini artırarak uzun süreli yürüyüşlerde ayak tabanına binen yükü azaltır ve her adımda esneklik sağlar.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "moda-40fc6bccbc",
+  "agent": "moda",
+  "score": 6,
+  "title": "Adidas, Stanley ve GAP ürünlerinde günlük fırsatlar",
+  "summary": "25 Aralık tarihinde Adidas ayakkabılar, Stanley termoslar ve BOSS parfüm setleri dahil öne çıkan fırsatlar listelendi.",
+  "learn": "Paslanmaz çelik vakumlu termoslar, iç çeper ile dış çeper arasındaki boşluğun havasızlandırılması (vakum) sayesinde ısı transferini keserek içeceklerin sıcaklık veya soğukluğunu saatlerce korur.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ekonomi-a6fa31ec90",
+  "agent": "ekonomi",
+  "score": 9,
+  "title": "2027 Asgari ücret net 36.521 TL oldu: Resmi Gazete'de yayımlandı",
+  "summary": "2027 yılı net asgari ücreti 36.521 TL olarak Resmi Gazete'de yayımlandı. Yeni rakam işsizlik maaşı ve kıdem tazminatını da doğrudan güncelleyecek.",
+  "learn": "Kıdem tazminatının alt sınırı brüt asgari ücrete bağlıdır ancak üst sınırı asgari ücretten bağımsız olarak memur maaş katsayısına göre belirlenir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ekonomi-8f4f876d9e",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "Findeks'te ücretsiz kredi notu sorgulama için son tarih 29 Aralık",
+  "summary": "Findeks'in salı günlerine özel sunduğu ücretsiz kredi notu sorgulama kampanyası 29 Aralık 2026 tarihinde sona eriyor.",
+  "learn": "Kişinin kendi kredi notunu banka veya Findeks üzerinden sorgulaması notunu düşürmez; ancak kısa sürede çok sayıda kurumun kredi başvurusu nedeniyle not sorgulaması yapması puana olumsuz yansır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ekonomi-d9cc7ee2a4",
+  "agent": "ekonomi",
+  "score": 7,
+  "title": "Emekli ve memur zammı 4 Ocak'ta netleşiyor: Masadaki yeni oranlar",
+  "summary": "Milyonlarca emekli ve memurun 2027 ilk yarısı zam oranı, TÜİK'in 4 Ocak 2027'de açıklayacağı aralık ayı enflasyonuyla kesinleşecek.",
+  "learn": "SSK ve Bağ-Kur emekli aylıkları önceki 6 aylık gerçekleşen enflasyon oranında artarken, memur ve memur emeklileri toplu sözleşme zammı ve enflasyon farkı alarak hesaplanır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ekonomi-1dceb9b96b",
+  "agent": "ekonomi",
+  "score": 6,
+  "title": "Altın gramı 6.035 TL ile tarihi seviyede, dolar 51,61 TL bandında",
+  "summary": "25 Aralık 2026 itibarıyla gram altın 6.035 TL'den işlem görürken serbest piyasada dolar/TL 51,61 seviyesinde bulunuyor.",
+  "learn": "Gram altın fiyatı hesaplanırken ons altının dolar cinsinden değeri ile dolar/TL kurunun çarpımı baz alınır; bu nedenle döviz kurlarındaki hareketler doğrudan gram altına yansır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-b1965123fa",
+  "agent": "borsa",
+  "score": 9,
+  "title": "Bulls Yatırım 737 milyon TL'lik bono ödemesinde temerrüde düştü",
+  "summary": "Bulls Yatırım, 737 milyon TL nominal değerli finansman bonosunun anapara ve kupon ödemesini gerçekleştiremeyerek temerrüde düştüğünü bildirdi.",
+  "learn": "Borçlanma araçlarında temerrüt, ihraççının vadesi gelen anapara veya faiz yükümlülüğünü yasal süre içinde ödeyememesi durumudur ve iflas riskinin ilk işaretidir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-80876fb892",
+  "agent": "borsa",
+  "score": 6,
+  "title": "BIST 100 endeksi haftayı 11.073 puandan sınırlı düşüşle kapattı",
+  "summary": "Noel tatili nedeniyle küresel hacimlerin düştüğü haftanın son işlem gününde BIST 100 endeksi %0,19 azalışla 11.073,51 puandan kapandı.",
+  "learn": "Küresel tatil dönemlerinde borsalarda işlem hacminin düşmesi, yerel piyasalarda sert fiyat hareketlerinin ve manipülatif dalgalanmaların etkisini artırabilir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "dunya-be95ec696d",
+  "agent": "dunya",
+  "score": 7,
+  "title": "İsrail Başbakanı Eisenkot'tan Türkiye ile ilişkilerin yenilenmesi çağrısı",
+  "summary": "İsrail Başbakanı Gadi Eisenkot, ABD'deki Trump zirvesinin ardından yaptığı açıklamada Türkiye'yi düşman haline getirmenin çıkarlarına aykırı olduğunu söyledi.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "dunya-fbfee77c3e",
+  "agent": "dunya",
+  "score": 7,
+  "title": "ABD'den Küba'ya olası askeri müdahale sinyaline Çin'den sert tepki",
+  "summary": "ABD Başkanı Trump'ın Küba'ya yönelik olası operasyon sinyali vermesi üzerine Çin, Washington'a güç tehditlerini durdurma çağrısında bulundu.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "teknoloji-bbe2c2677b",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "OpenAI CEO'su Altman'dan federal yapay zeka kurumu çağrısı",
+  "summary": "Sam Altman, modellerin insanlardan akıllı hale geldiğini belirterek en gelişmiş yapay zekaları denetleyecek federal bir kurum kurulmasını istedi.",
+  "learn": "Yapay zeka modellerinde 'niteliğin' insanları aşması, şirketlerin sadece kâr odaklı değil, siber güvenlik ve denetim mekanizmalarıyla birlikte büyümesini zorunlu kılıyor.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "teknoloji-4a6387bbd0",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "SpaceX'in 2027'de Nvidia'dan 250 milyar dolarlık çip alması bekleniyor",
+  "summary": "Elon Musk'ın şirketi SpaceX, 2027 yılında Nvidia'dan devasa bir donanım yatırımı yapmaya hazırlanırken, küresel çip pazarında tedarik tartışmaları sürüyor.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "bilim-96937d127f",
+  "agent": "bilim",
+  "score": 9,
+  "title": "James Webb, Evrenin En Uzak 'Küçük Kırmızı Noktası'nı Yakaladı",
+  "summary": "James Webb Uzay Teleskobu, Büyük Patlama'dan 400-500 milyon yıl sonrasına ait en uzak 'Küçük Kırmızı Nokta' olan CW-LRD-z10'u tespit etti.",
+  "learn": "Evrenin genişlemesi, uzaktaki cisimlerden gelen ışığın dalga boyunu uzatarak kızılötesi bölgeye kaydırır; bu yüzden evrenin ilk anlarını incelemek için James Webb gibi kızılötesi teleskoplar kullanılır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "bilim-7f56488b12",
+  "agent": "bilim",
+  "score": 8,
+  "title": "Bağırsak Mikrobiyotasının Hafıza Kaybını Tersine Çevirebileceği Keşfedildi",
+  "summary": "Antalya'daki 62. Ulusal Nöroloji Kongresi'nde bağırsak-beyin ekseninin nörodejeneratif süreçlerdeki kritik rolü ele alındı.",
+  "learn": "Bağırsak ile beyin arasındaki çift yönlü iletişim ağı (bağırsak-beyin ekseni), sindirim bulgularının parkinson gibi nörolojik hastalıkların hareket belirtilerinden yıllar önce ortaya çıkabilmesini açıklar.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "bilim-8895cee693",
+  "agent": "bilim",
+  "score": 7,
+  "title": "NASA'nın Curiosity Aracı Mars'ta En Uzun Süre Görev Yapan Robot Oldu",
+  "summary": "NASA'nın Gale Krateri'nde görev yapan Curiosity keşif aracı, kızıl gezegende 5.112 ila 5.253 günü aşkın süredir çalışıyor.",
+  "learn": "Gezegen biliminde 'sol', Mars'taki güneş gününü ifade eder ve Dünya gününden biraz daha uzun sürdüğü için gezginlerin misyon süreleri sol cinsinden hesaplanır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "gundem-0c13b5998e",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Mansur Yavaş'tan parti değişikliği açıklaması",
+  "summary": "Mansur Yavaş, Özgür Özel'i ziyaretinin ardından parti değişikliği iddialarına net yanıt verdi ve seçmenin iradesine ihanet edilmesini uygun bulmadığını belirtti.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ucus-b5ca76bdc5",
+  "agent": "ucus",
+  "score": 8,
+  "title": "Pegasus'tan BolBol üyelerine ek hizmetlerde puan iki kat değerli",
+  "summary": "Pegasus, 25-31 Aralık 2026 tarihleri arasında seçili ek ürün ve hizmet alımlarında BolPuanları iki kat değerli kılıyor.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ucus-d246780fb7",
+  "agent": "ucus",
+  "score": 8,
+  "title": "THY'den Malta ve seçili hatlarda yüzde 30 mil indirimi",
+  "summary": "Türk Hava Yolları, Malta dahil İstanbul çıkışlı ve varışlı seçili hatlarda ekonomi sınıfı ödül biletlerine yüzde 30 mil indirimi uyguluyor.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ucus-32a84be1b6",
+  "agent": "ucus",
+  "score": 7,
+  "title": "THY'den Taipei seferlerine SAKURA10 koduyla yüzde 10 indirim",
+  "summary": "Türk Hava Yolları, Taipei seferleri için SAKURA10 koduyla yüzde 10 indirim sunuyor; biletleme dönemi 31 Aralık'ta bitiyor.",
+  "learn": "Havayolu şirketlerinin 'sakura dönemi' gibi bahar orlonlarına özel indirimleri, genellikle talebin düşük olduğu destinasyonlarda erken rezervasyon akışı yaratmayı amaçlar.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "banka-fede8796ce",
+  "agent": "banka",
+  "score": 9,
+  "title": "Kredi kartı puanları için kritik uyarı: Son tarih 31 Aralık",
+  "summary": "Bankalar ve sadakat programlarındaki para puanlar yıl sonunda silinebilir; 31 Aralık'a kadar bakiyenizi kontrol edin.",
+  "learn": "Sadakat kartları ile banka kredi kartı ödül programları tamamen farklı hukuki rejimlere tabidir; bu yüzden puanların silinme ve kullanım koşulları kurumdan kuruma değişir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "banka-9f8a706b08",
+  "agent": "banka",
+  "score": 8,
+  "title": "Aralik 2026 TL mevduat faizleri yüzde 45'e dayandı",
+  "summary": "Yıl sonu bilanço yarışıyla birlikte bankaların TL mevduat faiz oranları yüzde 43-45 bandına yükseldi.",
+  "learn": "Günlük vadeli hesaplarda paranın bir kısmı vadesizde boşta kalırsa, yüksek tabela faizi verse bile efektif getiri klasik vadeli hesabın gerisinde kalabilir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "banka-6f599859bd",
+  "agent": "banka",
+  "score": 8,
+  "title": "Emekli promosyonlarında 40 bin TL ve üzeri yarış",
+  "summary": "Yıl sonu ve ocak zammı öncesi bankalar promosyonları güncelledi; ek ödüllerle rakamlar 40 bin TL'yi buldu.",
+  "learn": "Bankalar yüksek promosyon rakamlarına ulaşmak için sıfır faizli kredi, avans ve otomatik ödeme talimatı gibi çapraz ürünleri şart koșar.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "banka-e6987e9826",
+  "agent": "banka",
+  "score": 7,
+  "title": "Hyundai i20 ve Bayon modellerinde sıfır faizli taşıt kredisi",
+  "summary": "Aralık 2026 sonuna özel sıfır kilometre otomobil kampanyasında 150 bin TL için faizsiz kredi imkanı sunuluyor.",
+  "learn": "Otomotiv kampanyalarında sunulan 'nakit indirim' ile 'sıfır faizli kredi' genellikle alternatiftir; finansman maliyeti ile nakit indirim avantajı mutlaka karşılaştırılmalıdır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "banka-e9d9fca77f",
+  "agent": "banka",
+  "score": 6,
+  "title": "Aktif Bank'tan hisse senedi işlemlerinde sıfır komisyon",
+  "summary": "Aktif Bank'ın N Kolay uygulaması, ilk kez hesap açan yatırımcılara 31 Ocak 2027'ye kadar Borsa İstanbul'da komisyon almıyor.",
+  "learn": "Aracı kurumlar yeni müşteri kazanmak için komisyonu sıfırlayabilir; ancak bu kampanyalar genellikle belirli bir süre veya ilk hesap açılışlarıyla sınırlıdır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "alisveris-b5affdce66",
+  "agent": "alisveris",
+  "score": 9,
+  "title": "Findeks ücretsiz kredi notu sorgulamasında son 4 gün",
+  "summary": "Kredi Kayıt Bürosu'nun Findeks platformunda salı günlerine özel sunulan ücretsiz kredi notu kampanyası 29 Aralık 2026'da sona eriyor.",
+  "learn": "Kredi notunun hesaplanmasında en büyük ağırlık yüzde 45 ile ödeme alışkanlıklarındadır; mevcut borç durumu yüzde 32, kredi kullanım yoğunluğu ise yüzde 18 paya sahiptir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "alisveris-1ba96e9d4e",
+  "agent": "alisveris",
+  "score": 9,
+  "title": "iPhone 17 512 GB modelinde 18.600 TL indirim",
+  "summary": "Apple resmi mağazasında 116.999 TL'ye satılan iPhone 17 (512 GB), Amazon Türkiye'de 98.399 TL'ye düştü.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "alisveris-dca3e2b08a",
+  "agent": "alisveris",
+  "score": 8,
+  "title": "PlayStation Store yılbaşı indirimleri: Battlefield 6 725 TL",
+  "summary": "Playstation Store yılbaşı indirimleri başladı; Battlefield 6 725 TL'ye, EA Sports FC 27 ise 1.599,60 TL'ye düştü.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "alisveris-cf56ab3d0e",
+  "agent": "alisveris",
+  "score": 8,
+  "title": "Claude AI abonelerine yılbaşı hediyesi: Limitler iki katına çıktı",
+  "summary": "Anthropic, Claude abonelerinin kullanım kotalarını 3 Ocak'a kadar iki katına çıkardı ve ekstra sıfırlama hakkı tanıdı.",
+  "learn": "Yapay zekâ platformlarında kota artışı yapılır genelde toplam kapasiteyi büyütmek yerine yapılan her işlemin tükettiği kotayı yarıya düşürme mekanizmasıyla çalışır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "alisveris-9db692151c",
+  "agent": "alisveris",
+  "score": 7,
+  "title": "Migros'ta Nescafé Gold ve Omo ürünlerinde %54 indirim",
+  "summary": "Migros 25 Aralık aktüel ürünlerinde Nescafé Gold 744 TL'den 339 TL'ye düşerken, temizlik ürünlerinde de indirim var.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "alisveris-e77129e966",
+  "agent": "alisveris",
+  "score": 6,
+  "title": "Aksigorta müşterilerine havalimanı transferinde %25 indirim",
+  "summary": "Aksigorta, BoB Vale iş birliğiyle İstanbul, Ankara, İzmir ve Bodrum'daki havalimanı transferlerinde yüzde 25 indirim sunuyor.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ekonomi-46df8bdbc2",
+  "agent": "ekonomi",
+  "score": 10,
+  "title": "2027 Yılı Asgari Ücreti Resmi Gazete'de Yayımlandı",
+  "summary": "2027 yılı için yüzde 30 artışla belirlenen net 36 bin 521 TL'lik asgari ücret Resmi Gazete'de yayımlanarak 1 Ocak 2027'de yürürlüğe giriyor.",
+  "learn": "Kıdem tazminatı tavanı asgari ücrete değil memur maaş katsayısına bağlıdır; bu yüzden asgari ücret yüzde 30 artsa bile kıdem tavanı farklı bir hesaba göre belirlenir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ekonomi-acbb954d17",
+  "agent": "ekonomi",
+  "score": 9,
+  "title": "İkinci El Otomobilde 6 Bin Kilometre Şartı Kaldırıldı",
+  "summary": "İkinci el motorlu kara taşıtı ticaretinde uygulanan 6 bin kilometre şartı kaldırıldı, 6 aylık satış süresi ise 4 aya indirildi.",
+  "learn": "İkinci el araç ticaretindeki kısıtlamaların esnetilmesi, enflasyonist dönemlerdeki spekülatif alım baskısının azalması ve arz-talep dengesinin нормаleşmesi beklentisiyle yapılır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ekonomi-7142a26d99",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "Tüketiciyi Mağdur Edenlere Kesilecek Cezalar Artırıldı",
+  "summary": "Tüketicinin Korunması Hakkında Kanun kapsamındaki idari para cezaları yeniden değerleme oranında artırılarak 1 Ocak 2027'de yürürlüğe giriyor.",
+  "learn": "Yeniden değerleme oranı, Vergi Usul Kanunu hükümleri doğrultusunda her yıl açıklanan enflasyon oranına göre belirlenir ve kanuni idari para cezaları bu oranda artırılır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "ekonomi-3bc0683e2b",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "Aralık Ayı Enflasyon Beklentisi ve Tarihi Açıklama",
+  "summary": "Memur ve emeklilerin 6 aylık zam oranını belirleyecek Aralık 2026 resmi enflasyon verisi 4 Ocak 2027'de açıklanacak.",
+  "learn": "Piyasa Katılımcıları Anketi, reel ve finans sektörünün geleceğe yönelik enflasyon ve kur beklentilerini yansıtarak merkez bankalarının para politikası kararlarına yön verir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-3b8fd51859",
+  "agent": "borsa",
+  "score": 8,
+  "title": "İş Bankası (ISCTR) günlük işlem hacminde ilk sırada yer aldı",
+  "summary": "İş Bankası (ISCTR) 453.237.685 TL'lik günlük para girişiyle Borsa İstanbul'da listenin ilk sırasında yer aldı.",
+  "learn": "Günlük para giriş ve çıkış verileri, aracı kurum işlemlerindeki anlık yatırımcı hareketlerini gösterir ancak tek başına hisselerin gelecekteki performansına ilişkin kesin bir gösterge oluşturmaz.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-0a4eebd45f",
+  "agent": "borsa",
+  "score": 8,
+  "title": "Yapı Kredi (YKBNK) İş Yatırım model portföyüne eklendi",
+  "summary": "İş Yatırım, Yapı Kredi'yi (YKBNK) 48 TL hedef fiyat ve %53 getiri potansiyeliyle model portföyüne dahil etti.",
+  "learn": "Aracı kurumların model portföy güncellemeleri, şirketlerin aktif kalitesi ve büyüme stratejilerinin yanı sıra F/K ve PD/DD gibi temel değerleme çarpanları baz alınarak şekillendirilir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-d071cd0e8e",
+  "agent": "borsa",
+  "score": 6,
+  "title": "Akbank (AKBNK) hisselerinde aracı kurum hareketliliği",
+  "summary": "Akbank (AKBNK) 117.163.706 TL'lik para çıkışıyla günlük bazda en çok para çıkışı yaşanan hisse oldu.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-9dead14066",
+  "agent": "borsa",
+  "score": 6,
+  "title": "Halkbank Genel Müdürü Özdil'den TL mevduat açıklaması",
+  "summary": "Halkbank Genel Müdürü Recep Süleyman Özdil, TL mevduatın toplam içindeki payının yüzde 60'ı geçtiğini duyurdu.",
+  "learn": "Dezenflasyon, enflasyon hızının yavaşlaması anlamına gelir; bu süreçte reel sektörün fiyatlama davranışları ve verimlilik yatırımları ekonomik istikrar için kritik rol oynar.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-a348e7ab0c",
+  "agent": "borsa",
+  "score": 7,
+  "title": "TSKB hisselerinde Yapı Kredi Yatırım'dan AL önerisi",
+  "summary": "Yapı Kredi Yatırım, TSKB için 8,10 TL zarar-kes seviyesi belirleyerek hisseyi alım yönünde takip etmeyi önerdi.",
+  "learn": "Pozitif uyumsuzluk, hisse fiyatı düşerken veya yatay seyrederken teknik göstergelerin (örneğin MACD) yükselmesi durumudur ve trendin yön değiştirebileceğine dair erken bir uyarı sinyali olarak değerlendirilir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-174ea31727",
+  "agent": "borsa",
+  "score": 6,
+  "title": "Pasha Yatırım Bankası'ndan sermaye artırımı hamlesi",
+  "summary": "Pasha Yatırım Bankası (PBTR) sermaye yapısını güçlendirme adımları kapsamında piyasa takibini sürdürüyor.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "borsa-a4cc278cd1",
+  "agent": "borsa",
+  "score": 8,
+  "title": "Bursa Çimento (BUCIM) rüçhan hakkı satış detayları",
+  "summary": "Bursa Çimento'nun 15,5 milyon TL nominal değerindeki kullanılmayan rüçhan hakları borsada satışa sunuluyor.",
+  "learn": "Rüçhan hakkı, mevcut ortakların yeni pay alım hakkıdır; kullanılmayan bu hakların süresi bittiğinde kalan paylar borsada birincil piyasada satışa çıkarılarak ortaklık yapısı dışındaki yatırımcılara da açılabilir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "dunya-f45e918e51",
+  "agent": "dunya",
+  "score": 9,
+  "title": "KAAN P1 ilk uçuşunu yaptı, MSB S-400 sürecini başlattı",
+  "summary": "Türkiye'nin 5. nesil savaş uçağı KAAN P1 ilk uçuşunu başarıyla gerçekleştirirken, MSB S-400'lerin sahipliğinden çıkış sürecini başlattı.",
+  "learn": "Beşinci nesil savaş uçakları; düşük radar görünürlüğü (stealth), gelişmiş aviyonikler ve süpersonik seyredebilme yeteneğiyle dördüncü nesil uçaklardan ayrılır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "dunya-9c220bcca7",
+  "agent": "dunya",
+  "score": 8,
+  "title": "Rusya ve Ukrayna Noel ateşkesinde karşılıklı ihlal suçlaması",
+  "summary": "Noel ve yılbaşı için ilan edilen geçici ateşkes yürürlüğe girerken, taraflar birbirini yüzlerce kez saldırı düzenlemekle suçladı.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "dunya-0b42f0d100",
+  "agent": "dunya",
+  "score": 8,
+  "title": "ABD ve Çin ticaret ateşkesini 6 ay uzattı, çip savaşı sürüyor",
+  "summary": "ABD ve Çin gümrük vergisi ateşkesini 6 ay uzatırken, Trump'ın imzalayacağı yeni çip yasası nedeniyle iki ülke arasında gerilim tırmandı.",
+  "learn": "Nadir toprak elementleri; laktoptan akıllı füzelere kadar pek çok ileri teknoloji ürününün üretiminde hayati rol oynayan 17 elementlik bir metal grubudur.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "dunya-a3f405b10a",
+  "agent": "dunya",
+  "score": 6,
+  "title": "İsrail'de hükümet karşıtı protestolar ve Doğu Kudüs'teki olaylar",
+  "summary": "İsrail'de Başbakan Gadi Eisenkot hükümetine karşı düzenlenen protestolarda gözaltılar yaşanırken, askerlerin skandal görüntüleri tepki topladı.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "teknoloji-51f65514c4",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "OpenAI'dan Intel Mac'ler İçin ChatGPT ve Codex Desteği Kalkıyor",
+  "summary": "OpenAI, Intel işlemcili Mac bilgisayarlarda ChatGPT masaüstü uygulaması ve Codex desteğini 15 Ocak 2027 tarihinde sonlandırıyor.",
+  "learn": "Apple Silicon (M serisi) işlemciler ARM mimarisi kullanırken eski Intel Mac'ler x86 mimarisindedir; donanım tabanı değiştikçe yazılım devlerinin eski mimari için kaynak ayırması maliyetli hale gelir ve bu tür deste kesintileri kaçınılmaz olur.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "teknoloji-a1980f6ed3",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Google Antigravity ve Gemini İçin Kullanım Limitleri Sıfırlandı",
+  "summary": "Google, Noel'e özel olarak yazılım geliştirme platformu Antigravity'deki Gemini modellerinin kullanım limitlerini 24 Aralık'ta sıfırladı.",
+  "learn": "Yapay zeka platformlarında geçici limit sıfırlamaları, sunucu yükü dengesini bozmadan geliştiricilerin yeni modelleri stres testine tabi tutmasını sağlayan yaygın bir tatil dönemi pazarlama ve veri toplama stratejisidir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "teknoloji-b7992c366a",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Microsoft Doğruladı: Windows 11'de SSD Performansı Artacak",
+  "summary": "Microsoft, Windows 11'e eklenen yerel NVMe sürücüsünün işlemci yükünü hafifleterek SSD performansını artıracağını doğruladı.",
+  "learn": "İşletim sistemine gömülü gelen yerel sürücüler (native drivers), aracı yazılım katmanlarını ortadan kaldırarak doğrudan donanımla iletişim kurar ve bu sayede işlemci (CPU) tüketimini ciddi oranda düşürür.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "teknoloji-d61e0a156e",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "Ekşi Sözlük'te Yapay Zekâ Destekli Veri İhlali Yaşandı",
+  "summary": "Ekşi Sözlük, 28 yıllık tarihinde ilk kez 21 Aralık 2026 tarihinde yapay zekâ destekli bir veri ihlali ile karşılaştığını duyurdu.",
+  "learn": "Yapay zekâ destekli siber saldırılar, geleneksel imza tabanlı güvenlik duvarlarını atlatmak için hedef odaklı kod üretimi ve otomatik zafiyet taraması gibi yöntemleri saniyeler içinde koordine edebilir.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "teknoloji-406569c95a",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "BMW Ek Kutu Gerektirmeden CarPlay Desteğine Kavuşuyor",
+  "summary": "Türk geliştirici Oğuz Karcan'ın açık kaynaklı yazılımı, BMW ve MINI EntryNav2 ekranlarına kablosuz CarPlay getiriyor.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "bilim-822b4c825a",
+  "agent": "bilim",
+  "score": 8,
+  "title": "Kuzey Amerika'daki göllerde balıktan balığa bulaşan kanser bulundu",
+  "summary": "ABD ve Kanada sınırındaki Memphremagog Gölü'nde kahverengi yayın balıklarında canlı tümör hücrelerinin parazit gibi yayıldığı ilk tatlı su bulaşıcı kanseri keşfedildi.",
+  "learn": "Bulaşıcı kanser doğada son derece nadirdir ve normalde kanser hücreleri sadece bulunduğu hostun ölümüyle yok olur; ancak bazı türlerde canlı kanser hücreleri doğrudan başka bir bireye geçerek hayatta kalmayı başarır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "bilim-c7635cd55f",
+  "agent": "bilim",
+  "score": 7,
+  "title": "2026 yilinda bilim dunyasi yeni turleri literature kazandirdi",
+  "summary": "Bilim insanları 2026'da Bolivya'da yeni bir yaban kedisi, Kerguelen Adaları'nda yeni penguen ve Güney Atlantik'te 57 yeni deniz canlısı türü keşfetti.",
+  "learn": "Bilimde yeni bir türün resmi olarak kabul edilmesi için evrimsel süreçte genetik, morfolojik ve ekolojik olarak diğer akrabalarından keskin çizgilerle ayrıldığının bilimsel makalelerle kanıtlanması şarttır.",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "gundem-c017985e62",
+  "agent": "gundem",
+  "score": 6,
+  "title": "FIFA'dan Türk kulüplerine ağır yaptırım ve transfer yasağı",
+  "summary": "FIFA, aralarında Süper Lig ekiplerinin de bulunduğu 6 Türk kulübüne transfer yasağı ve ağır yaptırımlar getirdi.",
+  "learn": "",
+  "at": "2026-12-25T20:09:44.213750+03:00"
+ }
+]

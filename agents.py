@@ -450,10 +450,35 @@ def harfsiz(x):
     return isinstance(x, str) and len(x) >= 70 and x.count(" ") >= 6 and not any(h in x for h in "çğışöüÇĞİŞÖÜ")
 
 
+def sadelestir(t):
+    """Türkçe harfleri ASCII karşılığına indirir (karşılaştırma için)."""
+    return str(t).translate(str.maketrans("çğıöşüâîûÇĞİÖŞÜÂÎÛI", "cgiosuaiucgiosuaiui")).lower()
+
+
+HARF_PROMPT = """Sana Türkçe metinler içeren bir JSON verilecek. Bazı metinlerde Türkçe harfler düşmüş \
+("ucret artisi" gibi). YALNIZ harfleri düzelt (c→ç, g→ğ, i→ı/İ, o→ö, s→ş, u→ü gereken yerlerde): \
+"ücret artışı". Kelime ekleme, silme, değiştirme; anahtarları, sayıları ve yapıyı aynen koru. \
+Marka ve yabancı adlara dokunma. ÇIKTI yalnızca aynı yapıda JSON."""
+
+
+def harf_duzelt(out):
+    """Harfleri düşmüş çıktıyı onarır. Harf dışında bir şey değiştiyse None (onarım reddedilir)."""
+    try:
+        yeni, _ = _ask(HARF_PROMPT, json.dumps(out, ensure_ascii=False))
+    except RuntimeError:
+        return None
+    ayni = sadelestir(json.dumps(yeni, ensure_ascii=False)) == sadelestir(json.dumps(out, ensure_ascii=False))
+    return yeni if ayni and not harfsiz(yeni) else None
+
+
 def ask_gemini(system, user):
-    """Gemini'den JSON ister; Türkçe harfler düşmüşse bir kez daha ister."""
+    """Gemini'den JSON ister; Türkçe harfler düşmüşse onarır, olmazsa bir kez daha ister."""
     out, model = _ask(system, user)
     if harfsiz(out):
+        yeni = harf_duzelt(out)
+        if yeni is not None:
+            print("  Türkçe harfler onarıldı", flush=True)
+            return yeni, model
         try:
             iki = _ask(system, user + "\n\nÖNEMLİ: Bütün metinleri Türkçe harflerle (ç, ğ, ı, ö, ş, ü) yaz.")
             print("  Türkçe harf eksikti, yeniden yazdırıldı", flush=True)

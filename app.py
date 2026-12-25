@@ -15,6 +15,7 @@ from flask import Flask, jsonify, request, send_from_directory
 
 import agents as A
 import daily
+import ekler
 import foryou
 import report
 import settings
@@ -208,7 +209,10 @@ def send_bulletin(force=False):
             ids = {c["id"] for c in cards}
             fy["cards"], fy["picks"] = cards, [p for p in fy["picks"] if p["id"] in ids]
             fy = fy if fy["picks"] else None
-        pdf = report.make_pdf(cards, corner=corner, for_you=fy)
+        an = datetime.now(A.TR)
+        takvim = ekler.takvim(live) if an.hour < 17 else None  # sabah bülteni
+        pazar = ekler.pazar(cards) if an.weekday() == 6 and an.hour >= 17 else None  # pazar akşamı
+        pdf = report.make_pdf(cards, corner=corner, for_you=fy, takvim=takvim, pazar=pazar)
         print(f"[{datetime.now():%H:%M}] PDF hazır: {pdf.name} ({len(cards)} başlık)", flush=True)
         if tg.enabled():
             if bekle:
@@ -219,8 +223,10 @@ def send_bulletin(force=False):
             now = datetime.now(A.TR)
             yarin = (now + timedelta(days=1)).strftime("%Y-%m-%d")
             reminders = [c for c in live if c not in cards and c.get("deadline") == yarin] if now.hour >= 17 else []
-            tg.send_report(pdf, cards, reminders, corner)
+            tg.send_report(pdf, cards, reminders, corner,
+                           "🗓 Haftanın özeti ve mini test de PDF'te." if pazar else "")
             tg.mark_sent(cards)
+            ekler.hafta_kaydet(cards)
             print("  → Telegram: bülten gönderildi", flush=True)
         with lock:
             feed = load()

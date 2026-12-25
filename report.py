@@ -78,9 +78,9 @@ def shrink(url, w=760, h=460):
     return out
 
 
-def build_html(cards, title_time, corner=None, for_you=None):
+def build_html(cards, title_time, corner=None, for_you=None, **ek):
     import report_design as D
-    return D.build(cards, title_time, corner, shrink, for_you)
+    return D.build(cards, title_time, corner, shrink, for_you, **ek)
 
 
 def find_browser():
@@ -96,11 +96,11 @@ def find_browser():
     raise RuntimeError("PDF için Edge/Chrome bulunamadı")
 
 
-def make_pdf(cards, name=None, corner=None, for_you=None):
+def make_pdf(cards, name=None, corner=None, for_you=None, **ek):
     now = datetime.now(A.TR)
     name = name or f"firsat-radari-{now:%Y%m%d-%H%M}.pdf"
     pdf = OUT / name
-    html_doc = build_html(cards, f"{now:%H:%M}", corner, for_you)
+    html_doc = build_html(cards, f"{now:%H:%M}", corner, for_you, **ek)
     import sys
     # Linux'ta snap Chromium /tmp'ye yazamaz → geçici klasör proje içinde
     base = None if sys.platform == "win32" else (ROOT / "data" / "tmp")

@@ -132,12 +132,12 @@ def _gorunen(t):
     return len(html.unescape(re.sub(r"<[^>]+>", "", t)).encode("utf-16-le")) // 2
 
 
-def caption(cards, reminders=(), corner=None, limit=1024):
+def caption(cards, reminders=(), corner=None, not_="", limit=1024):
     """PDF'in altındaki kısa özet: günün en önemlileri + bugün/yarın bitenler + günün sözü."""
     tarih = lambda c: f"{c['deadline'][8:10]}.{c['deadline'][5:7]}"
     vakit = "🌙 <b>Akşam özeti</b>" if datetime.now(A.TR).hour >= 17 else "☀️ <b>Sabah özeti</b>"
     bas = [f"{vakit} · {len(cards)} yeni haber"]
-    son = ["", "📄 Tamamı PDF'te."]
+    son = ["", e(not_) if not_ else "📄 Tamamı PDF'te."]
     if corner:
         son = ["", f"💬 <i>“{e(_kisa(corner['soz']['metin'], 140))}”</i> — {e(corner['soz']['sahibi'])}"] + son
     if reminders:
@@ -153,11 +153,11 @@ def caption(cards, reminders=(), corner=None, limit=1024):
     return "\n".join(bas + orta + son)
 
 
-def send_report(pdf_path, cards, reminders=(), corner=None):
+def send_report(pdf_path, cards, reminders=(), corner=None, not_=""):
     """Günlük PDF'i, altında kısa özetle TEK mesaj olarak gönderir."""
     with open(pdf_path, "rb") as f:
         return _call("sendDocument",
-                     data={"chat_id": chat_id(), "caption": caption(cards, reminders, corner),
+                     data={"chat_id": chat_id(), "caption": caption(cards, reminders, corner, not_),
                            "parse_mode": "HTML"},
                      files={"document": (Path(pdf_path).name, f, "application/pdf")})
 

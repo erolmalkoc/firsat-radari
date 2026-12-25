@@ -112,7 +112,58 @@ def corner_page(corner):
 </section>"""
 
 
-def build(cards, title_time, corner, shrink, for_you=None):
+def takvim_page(gunler):
+    """Sabah bülteni: önümüzdeki günlerin son günleri ve olayları."""
+    if not gunler:
+        return ""
+    bugun = datetime.now(A.TR).date()
+    ad = {a["id"]: a for a in A.AGENTS}
+    etiket = {"son": ("SON GÜN", "#dc2626"), "basla": ("BAŞLIYOR", "#16a34a")}
+    html = ""
+    for g in gunler:
+        d = g["tarih"]
+        n = (d - bugun).days
+        ne = "BUGÜN" if n == 0 else "YARIN" if n == 1 else f"{n} GÜN SONRA"
+        satir = ""
+        for o in g["olaylar"]:
+            t, renk = etiket.get(o.get("tur"), ("", ""))
+            satir += (f'<div class="olay"><span>{ad.get(o["agent"], {}).get("emoji", "•")}</span><p>{e(o["olay"])}</p>'
+                      + (f'<i style="background:{renk}">{t}</i>' if t else "") + "</div>")
+        html += (f'<div class="gun{" acil" if n <= 1 else ""}"><div class="gt"><b>{d.day}</b>{AYLAR[d.month - 1]}'
+                 f'<small>{GUNLER[d.weekday()]}</small><em>{ne}</em></div><div class="go">{satir}</div></div>')
+    return f"""<section class="corner ek">
+  <div class="ctitle"><span>📅</span><div><h2>Bu Hafta Kaçırma</h2><p>Son günler ve takvimdeki önemli olaylar</p></div></div>
+  {html}
+</section>"""
+
+
+def pazar_page(p):
+    """Pazar akşamı: haftanın özeti ve mini test."""
+    if not p:
+        return ""
+    ad = {a["id"]: a for a in A.AGENTS}
+    ozet = "".join(
+        f'<div class="hf" style="--c1:{PALETTE.get(o["agent"], ("#475569",))[0]}"><b>{i}</b><div>'
+        f'<h3>{ad.get(o["agent"], {}).get("emoji", "")} {e(o["baslik"])}</h3><p>{e(o["neden"])}</p></div></div>'
+        for i, o in enumerate(p["ozet"], 1))
+    out = f"""<section class="corner ek hafta">
+  <div class="ctitle"><span>🗓️</span><div><h2>Haftanın Özeti</h2><p>Bu haftanın en önemli {len(p["ozet"])} gelişmesi</p></div></div>
+  {ozet}
+</section>"""
+    if p.get("test"):
+        soru = "".join(
+            f'<div class="soru"><h3>{i}. {e(t["soru"])}</h3><div class="sik">'
+            + "".join(f'<span><b>{"ABCD"[j]}</b>{e(s)}</span>' for j, s in enumerate(t["siklar"])) + "</div></div>"
+            for i, t in enumerate(p["test"], 1))
+        cevap = "".join(f'<p><b>{i}-{"ABCD"[t["dogru"]]}</b> {e(t["aciklama"])}</p>' for i, t in enumerate(p["test"], 1))
+        out += f"""<section class="corner ek">
+  <div class="ctitle"><span>🧠</span><div><h2>Mini Test</h2><p>Bu hafta ne öğrendin? Cevaplar en altta, ters yazılı</p></div></div>
+  {soru}<div class="cevap">{cevap}</div>
+</section>"""
+    return out
+
+
+def build(cards, title_time, corner, shrink, for_you=None, takvim=None, pazar=None):
     now = datetime.now(A.TR)
     date_str = f"{now.day} {AYLAR[now.month - 1]} {now.year} · {GUNLER[now.weekday()]} · {title_time}"
     live = sorted(cards, key=lambda c: (-c["score"], days_left(c.get("deadline")) or 99))
@@ -170,6 +221,7 @@ def build(cards, title_time, corner, shrink, for_you=None):
   <div class="chips">{chips}</div>
 </div>
 {corner_page(corner)}
+{pazar_page(pazar)}{takvim_page(takvim)}
 <div class="page">{''.join(secs)}
 <div class="disc">Fırsat Radarı · {e(date_str)} · Haber/forum/sosyal medya kaynaklarından yapay zekâ ile özetlenir. Yatırım tavsiyesi değildir.</div></div>
 </body></html>"""
@@ -245,6 +297,28 @@ body { margin: 0; font-family: 'Segoe UI', Inter, 'Noto Sans', 'DejaVu Sans', Ar
 .merak p, .tarih p { margin: 0 0 5px; font-size: 12.5px; line-height: 1.55; color: #334155; }
 .why { font-size: 11.5px; color: #475569; line-height: 1.35; margin-top: 2px; }
 .hello { font-size: 13px; color: #fff; margin: -1mm 0 3mm; line-height: 1.45; opacity: .95; }
+
+/* TAKVİM + PAZAR */
+.corner { padding-top: 11mm; padding-bottom: 8mm; } .corner > * { zoom: .87; }
+.corner.hafta > * { zoom: 1; }
+.gun { display: flex; background: #fff; border-radius: 18px; overflow: hidden; margin-bottom: 4mm; box-shadow: 0 6px 18px #0f172a14; break-inside: avoid; }
+.gt { width: 34mm; flex: none; background: linear-gradient(160deg, #4338ca, #7c3aed); color: #fff; padding: 10px 8px; text-align: center; font-size: 13px; font-weight: 700; }
+.gun.acil .gt { background: linear-gradient(160deg, #dc2626, #ea580c); }
+.gt b { display: block; font-size: 32px; line-height: 1; } .gt small { display: block; font-weight: 500; opacity: .9; }
+.gt em { display: inline-block; margin-top: 5px; font-style: normal; font-size: 9.5px; font-weight: 800; background: #ffffff33; padding: 2px 8px; border-radius: 99px; }
+.go { flex: 1; padding: 7px 14px; display: flex; flex-direction: column; justify-content: center; }
+.olay { display: flex; align-items: center; gap: 9px; padding: 4px 0; } .olay + .olay { border-top: 1px solid #f1f5f9; }
+.olay p { margin: 0; flex: 1; font-size: 13px; font-weight: 600; color: #1e293b; }
+.olay i { font-style: normal; font-size: 9px; font-weight: 800; color: #fff; padding: 2px 7px; border-radius: 99px; white-space: nowrap; }
+.hf { display: flex; gap: 12px; align-items: center; background: #fff; border-radius: 15px; padding: 9px 14px; margin-bottom: 3mm; border-left: 7px solid var(--c1); box-shadow: 0 5px 14px #0f172a12; break-inside: avoid; }
+.hf > b { font-size: 25px; font-weight: 900; color: var(--c1); width: 32px; text-align: center; }
+.hf h3 { margin: 0 0 2px; font-size: 14.5px; color: #0f172a; } .hf p { margin: 0; font-size: 12px; line-height: 1.4; color: #475569; }
+.soru { background: #fff; border-radius: 15px; padding: 10px 15px; margin-bottom: 3.5mm; box-shadow: 0 5px 14px #0f172a12; break-inside: avoid; }
+.soru h3 { margin: 0 0 7px; font-size: 14px; color: #4c1d95; }
+.sik { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 10px; } .sik span { font-size: 12px; line-height: 1.35; color: #334155; }
+.sik b { display: inline-block; width: 18px; height: 18px; line-height: 18px; text-align: center; border-radius: 6px; background: #ede9fe; color: #6d28d9; margin-right: 6px; font-size: 11px; }
+.cevap { transform: rotate(180deg); margin-top: 5mm; padding: 9px 14px; border: 1px dashed #a78bfa; border-radius: 12px; break-inside: avoid; }
+.cevap p { margin: 2px 0; font-size: 10px; line-height: 1.35; color: #475569; }
 
 /* BÖLÜMLER */
 .page { padding: 10mm 12mm 10mm; }
