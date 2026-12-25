@@ -51,7 +51,7 @@ cümle: neden önemli, bugüne etkisi. Liste boşsa null.
 Emoji kullanma.
 
 ÇIKTI yalnızca JSON:
-{"soz": {"metin": str, "sahibi": str},
+{"soz": {"metin": str, "sahibi": str, "eser": "sözün geçtiği eser; atasözüyse \"Atasözü\""},
  "felsefe": {"dusunur": str, "fikir": str, "aciklama": str, "hayata": str},
  "merak": {"baslik": str, "metin": str},
  "bilgi": {"baslik": str, "metin": str, "ornek": str},
@@ -108,6 +108,21 @@ def _turkce(out):
     return all(sum(m.count(h) for h in "çğışöüÇĞİŞÖÜ") >= len(m) / 60 for m in metinler)
 
 
+# Söz kaynaklı değilse kullanılacak atasözleri (yanlış kişiye yakıştırma riski yok)
+ATASOZLERI = ["Damlaya damlaya göl olur.", "Bin bilsen de bir bilene danış.", "Ayağını yorganına göre uzat.",
+              "Sakla samanı, gelir zamanı.", "Bugünün işini yarına bırakma.", "Acele işe şeytan karışır.",
+              "İşleyen demir ışıldar.", "Dost kara günde belli olur.", "Akıl yaşta değil baştadır.",
+              "Emek olmadan yemek olmaz.", "Ne ekersen onu biçersin.", "Taşıma suyla değirmen dönmez.",
+              "Az veren candan, çok veren maldan.", "Sabreden derviş muradına ermiş.", "Üzüm üzüme baka baka kararır."]
+# İnternette en çok uydurma söz yakıştırılan isimler
+SUPHELI = ("einstein", "mevlana", "rumi", "konfüçyüs", "buda", "buddha", "gandhi", "twain", "şems", "churchill")
+
+
+def _soz_guvenli(soz):
+    ad = str(soz.get("sahibi", "")).lower()
+    return bool(str(soz.get("eser") or "").strip()) and not any(x in ad for x in SUPHELI)
+
+
 def get(cards=None, force=False):
     """Bugünün köşesini döner; yoksa üretir. Hata olursa None."""
     data = _load()
@@ -140,6 +155,9 @@ def get(cards=None, force=False):
                                   "ŞU SÖZÜ KULLANMA: " + out["soz"]["metin"])
         for k in ("soz", "bilgi", "terim", "taktik", "felsefe", "merak"):
             assert isinstance(out.get(k), dict)
+        if not _soz_guvenli(out["soz"]) or _sade(out["soz"]["metin"]) in eski:
+            kalan = [a for a in ATASOZLERI if _sade(a) not in eski] or ATASOZLERI
+            out["soz"] = {"metin": kalan[now.toordinal() % len(kalan)], "sahibi": "Atasözü"}
     except Exception as e:
         print(f"Günün köşesi üretilemedi: {e}", flush=True)
         return data["days"].get(key)

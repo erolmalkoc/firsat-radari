@@ -10,6 +10,7 @@ import json
 import os
 import shutil
 import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import app
@@ -28,6 +29,10 @@ def build_site():
     payload.pop("for_you", None)
     payload["settings"] = {k: payload["settings"][k] for k in ("auto_scan", "interval_hours")}
     payload["settings"]["interval_hours"] = 12  # tarama.yml zamanlaması
+    n = datetime.now(timezone.utc).replace(minute=10, second=0, microsecond=0)
+    while n <= datetime.now(timezone.utc) or n.hour not in (5, 17):
+        n += timedelta(hours=1)
+    payload["next_scan"] = n.isoformat()
     payload["status"] = {"running": False, "current": None, "done": [], "error": None}
     (SITE / "feed.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
     (SITE / ".nojekyll").write_text("")

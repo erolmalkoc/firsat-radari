@@ -420,7 +420,29 @@ def gemini_key():
 _mola = {}  # yoğun/kotası dolu model → bu ana kadar atla (her çağrıda 90 sn beklememek için)
 
 
+def harfsiz(x):
+    """Türkçe harfleri düşmüş uzun cümle var mı? ("saldirida kullanicinin" gibi)"""
+    if isinstance(x, dict):
+        return any(harfsiz(v) for v in x.values())
+    if isinstance(x, list):
+        return any(harfsiz(v) for v in x)
+    return isinstance(x, str) and len(x) >= 70 and x.count(" ") >= 6 and not any(h in x for h in "çğışöüÇĞİŞÖÜ")
+
+
 def ask_gemini(system, user):
+    """Gemini'den JSON ister; Türkçe harfler düşmüşse bir kez daha ister."""
+    out, model = _ask(system, user)
+    if harfsiz(out):
+        try:
+            iki = _ask(system, user + "\n\nÖNEMLİ: Bütün metinleri Türkçe harflerle (ç, ğ, ı, ö, ş, ü) yaz.")
+            print("  Türkçe harf eksikti, yeniden yazdırıldı", flush=True)
+            return iki
+        except RuntimeError:
+            pass
+    return out, model
+
+
+def _ask(system, user):
     key = gemini_key()
     last = None
     modeller = [m for m in MODELS if _mola.get(m, 0) < time.time()] or MODELS[-1:]
