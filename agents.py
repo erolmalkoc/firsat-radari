@@ -36,17 +36,38 @@ AGENTS = [
     },
     {
         "id": "banka", "name": "Banka & Kredi", "emoji": "🏦",
-        "focus": "Sıfır/düşük faizli kredi kampanyaları, kredi kartı ve puan kampanyaları, "
-                 "en yüksek mevduat faizi, yeni müşteri ve maaş taşıma promosyonları, "
-                 "faizsiz taksit/nakit avans fırsatları. Ayrıca AZ BİLİNEN PARA TAKTİKLERİ çok "
+        "focus": "Düşük faizli konut/taşıt/ihtiyaç kredileri, kredi kartı ve puan kampanyaları, "
+                 "en yüksek mevduat faizi. (Yeni müşteriye faizsiz nakit, bonus ve promosyonlar "
+                 "başka ajanda, onları alma.) Ayrıca AZ BİLİNEN PARA TAKTİKLERİ çok "
                  "değerlidir: kartı iptal ettirmek isteyene bankanın sunduğu elde tutma "
                  "kampanyaları (bonus puan, aidat iadesi), kart aidatı iadesi nasıl alınır, "
-                 "hoş geldin bonusları, davet et kazan — forum başlıklarında bunları ara.",
-        "queries": ["sıfır faizli kredi", "0 faizli kredi kampanyası", "banka kampanyası",
-                    "mevduat faizi en yüksek", "maaş promosyonu", "kredi kartı kampanya puan",
-                    "kredi kartı iptal kampanya teklif", "kart aidatı iadesi",
-                    "yeni müşteri hoş geldin bonusu banka"],
+                 "limit ve puan püf noktaları — forum başlıklarında bunları ara.",
+        "queries": ["sıfır faizli taşıt kredisi", "ihtiyaç kredisi faiz oranları", "banka kampanyası",
+                    "mevduat faizi en yüksek", "konut kredisi faiz", "kredi kartı kampanya puan",
+                    "kredi kartı iptal kampanya teklif", "kart aidatı iadesi"],
         "days": 5,
+        "extra": ["dh"],
+    },
+    {
+        "id": "kazan", "name": "Para Kazan", "emoji": "💰",
+        "focus": "Okurun cebine doğrudan para koyan, yasal ve şu an geçerli teklifler: bankaların "
+                 "yeni müşteriye SIFIR FAİZLİ nakit kredisi, faizsiz taksitli nakit avans ve faizsiz "
+                 "ek hesap; hoş geldin bonusu ve chip-para; davet et kazan nakit ödülleri; ilk hesaba "
+                 "yüksek hoş geldin mevduat faizi; maaş taşıma promosyonu; komisyonsuz hisse/fon; "
+                 "nakit iade; genç ve öğrenciye burs, hibe ve devlet destekleri. "
+                 "Banka banka liste haberlerinde her bankayı AYRI kart yapma: en iyi teklifleri "
+                 "karşılaştıran TEK kart yaz, detay maddelerinde banka adı + tutar + vade + şart ver. "
+                 "Haber bu ayın kampanyasını anlatıyorsa birkaç gün eski olması sorun değil, AL. "
+                 "Kredinin borç olduğunu, sıfır faizin yalnız belirtilen tutar ve vadede geçtiğini ve "
+                 "kaynakta varsa sigorta, tahsis ücreti, kampanya kodu gibi gizli şartları belirt. "
+                 "Faizli kısmı faizsizmiş gibi yazma. KESİNLİKLE ALMA: bahis, şans oyunu, garantili "
+                 "kazanç vaadi, saadet zinciri, kripto airdrop, ücretli anket/görev siteleri.",
+        "queries": ["faizsiz kredi veren bankalar", "sıfır faizli nakit yeni müşteri",
+                    "faizsiz taksitli nakit avans kampanya", "yeni müşteri hoş geldin bonusu banka",
+                    "davet et kazan nakit ödül banka", "hoş geldin faizi mevduat yeni müşteri",
+                    "maaş promosyonu banka nakit", "sıfır komisyon hisse kampanya",
+                    "genç destek hibe başvuru", "burs başvurusu öğrenci"],
+        "days": 14,
         "extra": ["dh"],
     },
     {
@@ -508,6 +529,10 @@ def is_fresh(c, max_hours=None):
     age = datetime.now(timezone.utc) - news_date(c)
     if max_hours is not None:
         return age <= timedelta(hours=max_hours)
+    if c.get("agent") == "kazan" and c.get("kind") == "firsat" and not c.get("deadline"):
+        # banka kampanyaları aylıktır: tarih yazmıyorsa yalnız haberin çıktığı ay içinde geçerli say
+        ayni_ay = news_date(c).astimezone(TR).strftime("%Y-%m") == today[:7]
+        return ayni_ay and age <= timedelta(days=10)
     if c.get("deadline") and c.get("kind") == "firsat":
         return age <= timedelta(days=10)
     return age <= timedelta(hours=72 if c.get("kind") == "firsat" else 48)

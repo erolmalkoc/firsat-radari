@@ -6,7 +6,7 @@ import agents as A
 
 # Canlı kategori renkleri: (ana renk, ikinci renk) → şerit degradesi
 PALETTE = {
-    "ucus": ("#0284c7", "#22d3ee"), "banka": ("#059669", "#a3e635"),
+    "ucus": ("#0284c7", "#22d3ee"), "banka": ("#059669", "#a3e635"), "kazan": ("#b45309", "#fbbf24"),
     "alisveris": ("#ea580c", "#facc15"), "moda": ("#db2777", "#f9a8d4"),
     "ekonomi": ("#4f46e5", "#a78bfa"), "borsa": ("#047857", "#34d399"),
     "dunya": ("#b91c1c", "#fb923c"), "gundem": ("#9333ea", "#f472b6"),
