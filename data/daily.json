@@ -90,6 +90,40 @@
     "olay": "Sarıkamış Harekatı'nın Başlaması",
     "neden": "Harbiye Nazırı Enver Paşa'nın komutasında, Rus işgali altındaki toprakları geri almak amacıyla Doğu Anadolu'da başlatılan bu harekat, çetin kış şartları ve lojistik yetersizlikler nedeniyle Osmanlı tarihinin en büyük trajedilerinden biriyle sonuçlanmıştır."
    }
+  },
+  "2026-12-25-aksam": {
+   "soz": {
+    "metin": "İki şey sonsuzdur: Evren ve insan aptallığı. Ancak ikincisinden o kadar emin değilim.",
+    "sahibi": "Albert Einstein"
+   },
+   "felsefe": {
+    "dusunur": "Immanuel Kant",
+    "fikir": "Ödev Ahlakı",
+    "aciklama": "Kant'a göre bir eylemin ahlaki değeri, sonuçlarından bağımsız olarak sadece ve sadece o eylemin hangi niyetle yapıldığına dayanır. Gerçek bir ahlak, çıkar gözetmeksizin sadece ödev bilinciyle hareket etmeyi gerektirir. İyi niyet, koşullara göre değişmeyen tek saf ışıktır.",
+    "hayata": "Bugün işinde veya ilişkilerinde bir şeyi menfaatin için değil, sadece doğru olduğu için yap."
+   },
+   "merak": {
+    "baslik": "James Webb'in Yakaladığı Evrenin En Uzak Noktası",
+    "metin": "James Webb Uzay Teleskopu, evrenin en uzak noktasında yer alan ve 'Küçük Kırmızı Nokta' olarak adlandırılan antik bir galaksiyi görüntüledi. Bu galaksi, evrenin henüz bebeklik döneminde, yani Büyük Patlama'dan yalnızca birkaç yüz milyon yıl sonra oluştu. Işığı bize ulaşana kadar milyarlarca yıldır uzay boşluğunda seyahat ediyor."
+   },
+   "bilgi": {
+    "baslik": "Asgari Ücret ve Satın Alma Gücü",
+    "metin": "2027 yılı asgari ücreti net 36.521 TL olarak Resmi Gazete'de yayımlandı. Yıl içinde enflasyon karşısında paranın erimesini önlemek için nominal artışlar kadar, o parayla kaç sepet mal alınabildiği yani satın alma gücü önem kazanır. Brüt ile net tutar arasındaki fark, kesintiler ve vergiler nedeniyle çalışanın eline geçen gerçek bütçeyi belirler.",
+    "ornek": "Örneğin, aylık 36.521 TL net geliri olan bir birey, temel gıda ve kira giderlerine bu tutarın yüzde 70'ini ayırıyorsa, geriye kalan 10.956 TL'yi tasarruf veya diğer harcamalar için planlamalıdır."
+   },
+   "terim": {
+    "kelime": "Temerrüt",
+    "anlam": "Borçlunun, vadesi gelen bir borcu haklı bir neden olmaksızın zamanında ödememesi veya yerine getirmemesi durumu."
+   },
+   "taktik": {
+    "baslik": "Yıl Sonu Findeks ve Puan Kontrolü",
+    "metin": "Yıl bitmeden önce Findeks üzerinden ücretsiz kredi notu sorgulama hakkınızı son günlerde kullanın ve kredi kartı puanlarınızın geçerlilik süresini kontrol edin. Bankalardaki biriken puanlarınızı 31 Aralık son tarihinden önce harcayarak küçük de olsa bütçenize katkı sağlayın."
+   },
+   "tarihte": {
+    "yil": "1990",
+    "olay": "Tim Berners-Lee; HTML ve World Wide Web'in temellerini attı.",
+    "neden": "Bu gelişme, internetin bugünkü evrensel bilgi ağı haline gelmesinin ve dijital ekonominin doğmasının önünü açtı."
+   }
   }
  }
 }
