@@ -2,7 +2,7 @@ name: Fırsat Radarı taraması
 
 on:
   schedule:
-    - cron: "5 4,10,16 * * *"   # TR 07:05, 13:05, 19:05; PDF günde bir kez, sabah turunda
+    - cron: "10 5,17 * * *"   # TR 08:10 ve 20:10; PDF 09:30 ve 21:30'da gider
   workflow_dispatch:         # elle de başlatılabilir
 
 permissions:
@@ -17,7 +17,7 @@ concurrency:
 jobs:
   tara:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 150
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}

@@ -149,7 +149,9 @@ def scan(only=None):
 def make_for_you():
     """Taramadan sonra kişisel seçkiyi yeniler (site + PDF kapağı)."""
     status["current"] = "foryou"
-    fy = foryou.make(live_cards())
+    live = live_cards()
+    yeni = tg.unsent(live) if tg.enabled() else live
+    fy = foryou.make(yeni if len(yeni) >= 3 else live)  # önceki bültendekiler tekrar seçilmesin
     if fy:
         with lock:
             feed = load()
@@ -184,28 +186,39 @@ def send_bulletin(force=False):
         return None
     cards = fresh or live
     st = settings.load()
-    if not force and tg.enabled() and (not st["telegram_bulletin"]
-                                         or not settings.bulletin_due(load().get("last_bulletin"), st)):
-        # günde tek bülten / bülten kapalı: haberler birikir (gönderilmedi olarak kalır)
+    # bulutta tarama gönderim saatinden önce biter: PDF hazırlanır, saati beklenir
+    kalan = settings.seconds_to_bulletin(st)
+    gonder_at = now_utc() + timedelta(seconds=kalan)
+    bekle = bool(os.environ.get("FIRSAT_BEKLE")) and not force and kalan <= 90 * 60
+    if not force and tg.enabled() and (not st["telegram_bulletin"] or not (
+            bekle or settings.bulletin_due(load().get("last_bulletin"), st))):
+        # saati gelmedi / bülten kapalı: haberler birikir (gönderilmedi olarak kalır)
         with lock:
             feed = load()
             feed["bulletin_pending"] = bool(st["telegram_bulletin"])
             save(feed)
         print(f"[{datetime.now():%H:%M}] Bülten bekletildi ({len(fresh)} yeni başlık"
-              f"{', günlük bülten saatini bekliyor' if st['telegram_bulletin'] else ', bülten kapalı'})", flush=True)
+              f"{', bülten saatini bekliyor' if st['telegram_bulletin'] else ', bülten kapalı'})", flush=True)
         return None
     try:
         status["current"] = "pdf"
-        corner = daily.get(live)  # günde bir kez üretilir, sonra önbellekten
+        corner = daily.get(live)  # sabah ve akşam için birer kez üretilir
         fy = for_you_live()
-        if fy:
-            fy["cards"] = live
+        if fy:  # kapakta yalnız bu bültendeki haberler
+            ids = {c["id"] for c in cards}
+            fy["cards"], fy["picks"] = cards, [p for p in fy["picks"] if p["id"] in ids]
+            fy = fy if fy["picks"] else None
         pdf = report.make_pdf(cards, corner=corner, for_you=fy)
         print(f"[{datetime.now():%H:%M}] PDF hazır: {pdf.name} ({len(cards)} başlık)", flush=True)
         if tg.enabled():
-            today = datetime.now(A.TR).date()
-            reminders = [c for c in live if c not in cards and c.get("deadline")
-                         and (datetime.strptime(c["deadline"], "%Y-%m-%d").date() - today).days <= 1]
+            if bekle:
+                kalan = (gonder_at - now_utc()).total_seconds()
+                print(f"  gönderim saatine {max(0, kalan) / 60:.0f} dk var, bekleniyor", flush=True)
+                time.sleep(max(0, kalan))
+            # yarın biten eski fırsat yalnız akşam bülteninde, bir kez hatırlatılır
+            now = datetime.now(A.TR)
+            yarin = (now + timedelta(days=1)).strftime("%Y-%m-%d")
+            reminders = [c for c in live if c not in cards and c.get("deadline") == yarin] if now.hour >= 17 else []
             tg.send_report(pdf, cards, reminders, corner)
             tg.mark_sent(cards)
             print("  → Telegram: bülten gönderildi", flush=True)

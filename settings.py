@@ -8,13 +8,14 @@ from pathlib import Path
 
 FILE = Path(__file__).parent / "data" / "settings.json"
 _lock = threading.Lock()
+TR = timezone(timedelta(hours=3))
 
 DEFAULTS = {
     "auto_scan": True,            # 2 saatlik otomatik tarama açık mı
     "interval_hours": 2,          # tarama sıklığı (1-12 saat)
     "telegram_bulletin": True,    # tur sonunda PDF bülten gönder
     "urgent_alerts": False,       # tekli "acil fırsat" mesajları (varsayılan kapalı)
-    "bulletin_hour": 7,           # günde TEK bülten: bu saatten (TR) sonraki ilk taramada gider
+    "bulletin_times": ["09:30", "21:30"],  # günde iki bülten (TR saati)
     "quiet_start": 0,             # bu saatler arasında Telegram'a gönderme (0-23, TR saati)
     "quiet_end": 7,               #   — haberler birikir, sessizlik bitince tek PDF gider
     "watchlist": [],              # siteden ya da FIRSAT_SETTINGS ile doldurulur
@@ -59,7 +60,7 @@ def save(patch):
                 s[k] = bool(patch[k])
         if "interval_hours" in patch:
             s["interval_hours"] = min(12, max(1, float(patch["interval_hours"])))
-        for k in ("bulletin_hour", "quiet_start", "quiet_end"):
+        for k in ("quiet_start", "quiet_end"):
             if k in patch:
                 s[k] = int(patch[k]) % 24
         if "watchlist" in patch:
@@ -84,14 +85,31 @@ def save(patch):
         return s
 
 
+def _slots(s, now):
+    """Dün, bugün ve yarının gönderim anları (TR), sıralı."""
+    out = []
+    for g in (-1, 0, 1):
+        for t in s["bulletin_times"]:
+            h, m = map(int, t.split(":"))
+            out.append((now + timedelta(days=g)).replace(hour=h, minute=m, second=0, microsecond=0))
+    return sorted(out)
+
+
 def bulletin_due(last, s=None, now=None):
-    """Bugünün (TR) bülteni henüz gitmediyse ve saati geldiyse True."""
+    """Son gönderim saatinin bülteni henüz gitmediyse True (geciken tur da yakalar)."""
     s = s or load()
-    tr = timezone(timedelta(hours=3))
-    now = now or datetime.now(tr)
-    if quiet_now(s, now) or now.hour < s["bulletin_hour"]:
+    now = now or datetime.now(TR)
+    if quiet_now(s, now):
         return False
-    return not last or datetime.fromisoformat(last).astimezone(tr).date() < now.date()
+    slot = max(x for x in _slots(s, now) if x <= now)
+    return not last or datetime.fromisoformat(last) < slot
+
+
+def seconds_to_bulletin(s=None, now=None):
+    """Bir sonraki gönderim saatine kalan saniye."""
+    s = s or load()
+    now = now or datetime.now(TR)
+    return (min(x for x in _slots(s, now) if x > now) - now).total_seconds()
 
 
 def agent_enabled(aid, s=None):

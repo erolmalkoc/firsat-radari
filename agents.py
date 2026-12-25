@@ -417,10 +417,15 @@ def gemini_key():
     raise RuntimeError("GEMINI_API_KEY bulunamadı (.env)")
 
 
+_mola = {}  # yoğun/kotası dolu model → bu ana kadar atla (her çağrıda 90 sn beklememek için)
+
+
 def ask_gemini(system, user):
     key = gemini_key()
     last = None
-    for model in MODELS:
+    modeller = [m for m in MODELS if _mola.get(m, 0) < time.time()] or MODELS[-1:]
+    for model in modeller:
+        yogun = 0
         for attempt in range(3):
             try:
                 r = requests.post(
@@ -436,6 +441,11 @@ def ask_gemini(system, user):
                 )
                 if r.status_code == 429 or r.status_code >= 500:
                     last = f"{model}: HTTP {r.status_code}"
+                    yogun += 1
+                    if yogun == 3:
+                        if model != MODELS[-1]:
+                            _mola[model] = time.time() + 20 * 60
+                        break
                     time.sleep(15 * (attempt + 1))  # Gemini yoğun: 15, 30, 45 sn bekle
                     continue
                 r.raise_for_status()

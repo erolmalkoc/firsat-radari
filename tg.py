@@ -1,4 +1,4 @@
-"""Telegram gönderici: 2 saatlik PDF bülten + acil fırsat bildirimi.
+"""Telegram gönderici: günde iki PDF bülten + acil fırsat bildirimi.
 
 .env:
   TELEGRAM_BOT_TOKEN=123456:ABC...   (@BotFather'dan)
@@ -9,6 +9,7 @@ import io
 import json
 import os
 import re
+from datetime import datetime
 from pathlib import Path
 
 import requests
@@ -134,12 +135,13 @@ def _gorunen(t):
 def caption(cards, reminders=(), corner=None, limit=1024):
     """PDF'in altındaki kısa özet: günün en önemlileri + bugün/yarın bitenler + günün sözü."""
     tarih = lambda c: f"{c['deadline'][8:10]}.{c['deadline'][5:7]}"
-    bas = [f"📡 <b>Günün özeti</b> · {len(cards)} yeni başlık"]
+    vakit = "🌙 <b>Akşam özeti</b>" if datetime.now(A.TR).hour >= 17 else "☀️ <b>Sabah özeti</b>"
+    bas = [f"{vakit} · {len(cards)} yeni haber"]
     son = ["", "📄 Tamamı PDF'te."]
     if corner:
         son = ["", f"💬 <i>“{e(_kisa(corner['soz']['metin'], 140))}”</i> — {e(corner['soz']['sahibi'])}"] + son
     if reminders:
-        son = ["", "⏰ <b>Son günü gelenler:</b>"] + [
+        son = ["", "⏰ <b>Yarın bitiyor:</b>"] + [
             f"• {e(_kisa(c['title'], 70))} ({tarih(c)})" for c in list(reminders)[:2]] + son
     orta = []
     for c in sorted(cards, key=lambda c: -c["score"])[:6]:

@@ -7,11 +7,14 @@ sonra GitHub Pages için statik siteyi (site/) üretir.
     python run_once.py --temizle  # kişisel seçkiyi feed.json'dan sil
 """
 import json
+import os
 import shutil
 import sys
 from pathlib import Path
 
 import app
+
+os.environ.setdefault("FIRSAT_BEKLE", "1")  # PDF 09:30 / 21:30 saatini bekler
 
 ROOT = Path(__file__).parent
 SITE = ROOT / "site"
@@ -24,7 +27,7 @@ def build_site():
     # site ve depo herkese açık: kişisel seçki, ilgi alanları ve takip listesi yayınlanmaz
     payload.pop("for_you", None)
     payload["settings"] = {k: payload["settings"][k] for k in ("auto_scan", "interval_hours")}
-    payload["settings"]["interval_hours"] = 6  # tarama.yml zamanlaması
+    payload["settings"]["interval_hours"] = 12  # tarama.yml zamanlaması
     payload["status"] = {"running": False, "current": None, "done": [], "error": None}
     (SITE / "feed.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
     (SITE / ".nojekyll").write_text("")
