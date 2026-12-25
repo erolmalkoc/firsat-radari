@@ -1,0 +1,12 @@
+venv/
+.env
+__pycache__/
+data/reports/
+data/*.tmp
+site/
+data/settings.tmp
+data/tmp/
+data/index-eski.html
+data/settings.json
+.claude/
+data/bulut.json

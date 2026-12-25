@@ -1,0 +1,62 @@
+name: Fırsat Radarı taraması
+
+on:
+  schedule:
+    - cron: "5 */2 * * *"   # 2 saatte bir (UTC)
+  workflow_dispatch:         # elle de başlatılabilir
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: tarama
+  cancel-in-progress: false
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Kurulum
+        run: |
+          pip install -r requirements.txt
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji fonts-noto-core >/dev/null
+
+      - name: Tara, bülten gönder, site üret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FIRSAT_SETTINGS: ${{ secrets.FIRSAT_SETTINGS }}
+          PYTHONIOENCODING: utf-8
+        run: python -u run_once.py
+
+      - name: Durumu kaydet (tekrar gönderim olmasın)
+        if: always()
+        run: |
+          python run_once.py --temizle
+          git config user.name "firsat-radari-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/*.json
+          git diff --cached --quiet || git commit -m "tarama: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -q
+          git push -q
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

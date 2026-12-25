@@ -1,0 +1,17 @@
+[Unit]
+Description=Firsat Radari (haber ajanlari + Telegram bulteni)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=__USER__
+WorkingDirectory=__DIR__
+EnvironmentFile=__DIR__/.env
+Environment=PYTHONIOENCODING=utf-8
+Environment=TZ=Europe/Istanbul
+ExecStart=__DIR__/venv/bin/python -u app.py
+Restart=always
+RestartSec=20
+
+[Install]
+WantedBy=multi-user.target

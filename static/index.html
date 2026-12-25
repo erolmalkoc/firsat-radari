@@ -1,0 +1,624 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fırsat Radarı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("fr_theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+<style>
+:root{
+  --bg:#f6f1e9; --bg2:#efe8dc; --panel:#ffffff; --panel2:#f3ede4; --line:#e5dccd; --text:#1f1a17; --muted:#7a7068;
+  --drawer:#fbf8f3; --input:#ffffff; --swoff:#d6cec2; --shadow:0 1px 2px #3b2a1a0f,0 8px 24px #3b2a1a12;
+  --hot:#f97316; --pink:#ec4899; --violet:#7c3aed; --amber:#d97706; --red:#dc2626; --green:#16a34a;
+}
+[data-theme=dark]{
+  --bg:#0f0d16; --bg2:#151221; --panel:#191626; --panel2:#211d31; --line:#2c2742; --text:#f2f0f8; --muted:#9c97b6;
+  --drawer:#120f1d; --input:#0c0a13; --swoff:#3a3658; --shadow:0 1px 2px #0006,0 10px 30px #0005;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--text);font:15px/1.55 Inter,system-ui,sans-serif;background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.serif{font-family:Fraunces,Georgia,serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px 70px}
+
+/* Üst bar */
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1240px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}
+.logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:19px;background:conic-gradient(from 200deg,#f59e0b,#ec4899,#8b5cf6,#06b6d4,#f59e0b);box-shadow:0 4px 14px #ec489944}
+.brand b{font:900 21px Fraunces,serif;letter-spacing:-.01em}
+.brand small{display:block;color:var(--muted);font-size:12px;margin-top:-2px}
+.status{font:500 12px "JetBrains Mono",monospace;color:var(--muted);display:flex;align-items:center;gap:7px}
+.status .dot{width:8px;height:8px;border-radius:50%;background:var(--green)}
+.status.run .dot{background:var(--amber);animation:p 1s infinite} .status.run{color:var(--amber)}
+@keyframes p{50%{opacity:.25}}
+button{font:700 13px Inter;cursor:pointer;border-radius:11px;border:1px solid var(--line);background:var(--panel);color:var(--text);padding:8px 13px;box-shadow:0 1px 0 #0000000a}
+button:hover{border-color:color-mix(in srgb,var(--text) 30%,transparent)}
+button.primary{background:linear-gradient(135deg,#f97316,#ec4899);border:0;color:#fff}
+button:disabled{opacity:.55;cursor:wait}
+button.icon{padding:8px 10px}
+
+/* Selam */
+.hello{padding:34px 0 10px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.hello .date{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--hot)}
+.hello h1{margin:4px 0 6px;font:900 clamp(30px,4.6vw,48px)/1.05 Fraunces,serif;letter-spacing:-.02em}
+.hello p{margin:0;color:var(--muted);font-size:16px;max-width:720px}
+.stats{display:flex;gap:8px;flex-wrap:wrap}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px 14px;box-shadow:var(--shadow);min-width:96px}
+.stat b{display:block;font:900 22px Fraunces,serif}
+.stat span{font-size:12px;color:var(--muted)}
+
+.shead{display:flex;align-items:baseline;gap:12px;margin:34px 0 14px}
+.shead h2{margin:0;font:800 24px Fraunces,serif;letter-spacing:-.01em}
+.shead span{color:var(--muted);font-size:13.5px}
+
+/* Senin için */
+.fy{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+.lead{position:relative;border-radius:22px;overflow:hidden;min-height:400px;cursor:pointer;box-shadow:var(--shadow);background:linear-gradient(135deg,var(--c1),var(--c2));color:#fff}
+.lead img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lead::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 25%,#0009 60%,#000d)}
+.lead .tx{position:absolute;left:0;right:0;bottom:0;padding:22px;z-index:1}
+.lead h3{margin:8px 0 8px;font:800 28px/1.15 Fraunces,serif}
+.why{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.45}
+.why::before{content:"💬";flex:none}
+.lead .why{background:#ffffff22;backdrop-filter:blur(6px);border-radius:12px;padding:9px 12px}
+.fylist{display:flex;flex-direction:column;gap:12px}
+.fyi{display:flex;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:10px;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s}
+.fyi:hover,.lead:hover,.card:hover,.dlc:hover{transform:translateY(-2px)}
+.fyi .th{width:112px;flex:none;border-radius:12px;background:linear-gradient(135deg,var(--c1),var(--c2)) center/cover;min-height:84px}
+.fyi h4{margin:3px 0 5px;font:700 16px/1.25 Fraunces,serif}
+.fyi .why{color:var(--muted);font-size:13px}
+.pill{display:inline-flex;align-items:center;gap:5px;font:800 11px Inter;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px;color:#fff;background:var(--c1);box-shadow:0 1px 6px #0003}
+.pill.soft{background:color-mix(in srgb,var(--c1) 14%,transparent);color:var(--c1)}
+[data-theme=dark] .pill.soft{color:color-mix(in srgb,var(--c2) 85%,white)}
+
+/* Günün köşesi (bento) */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{border-radius:20px;padding:18px 18px 16px;background:var(--panel);border:1px solid var(--line);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.tile .lbl{font:800 11px Inter;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;display:flex;gap:6px;align-items:center}
+.tile h3{margin:0 0 7px;font:800 19px/1.25 Fraunces,serif}
+.tile p{margin:0 0 8px;font-size:14px;line-height:1.6;color:color-mix(in srgb,var(--text) 82%,transparent)}
+.tile .box{border-radius:12px;padding:9px 12px;font-size:13.5px;line-height:1.5;margin-top:6px}
+.t-quote{grid-column:span 2;color:#fff;background:linear-gradient(135deg,#4c1d95,#be185d 60%,#ea580c);border:0;display:flex;flex-direction:column;justify-content:center;padding:26px 28px}
+.t-quote::before{content:"“";position:absolute;right:18px;top:-24px;font:900 150px Fraunces,serif;color:#ffffff22}
+.t-quote .lbl{color:#fde68a}
+.t-quote q{font:600 italic clamp(20px,2.2vw,26px)/1.35 Fraunces,serif;quotes:none}
+.t-quote span{margin-top:10px;font-weight:800;color:#fde68a;font-size:13.5px}
+.t-fikir{grid-column:span 2;color:#ede9fe;background:linear-gradient(135deg,#1e1b4b,#4c1d95);border:0}
+.t-fikir .lbl{color:#fde68a} .t-fikir h3{color:#fff;font-size:22px} .t-fikir p{color:#ddd6fe}
+.t-fikir .box{background:#ffffff18;color:#f5f3ff} .t-fikir .box b{color:#fde68a}
+.t-merak{border-top:6px solid #4f46e5} .t-merak .lbl{color:#4f46e5}
+.t-tarih{border-top:6px solid #d97706} .t-tarih .lbl{color:#d97706} .t-tarih .yil{font:900 34px Fraunces,serif;color:#d97706;line-height:1}
+.t-bilgi{grid-column:span 2;border-top:6px solid #7c3aed} .t-bilgi .lbl{color:#7c3aed}
+.t-bilgi .box{background:color-mix(in srgb,#7c3aed 10%,transparent);border:1px solid color-mix(in srgb,#7c3aed 25%,transparent)}
+.t-terim{border-top:6px solid #0891b2} .t-terim .lbl{color:#0891b2}
+.t-taktik{border-top:6px solid #16a34a} .t-taktik .lbl{color:#16a34a}
+[data-theme=dark] .t-merak .lbl{color:#a5b4fc} [data-theme=dark] .t-bilgi .lbl{color:#c4b5fd} [data-theme=dark] .t-terim .lbl{color:#67e8f9} [data-theme=dark] .t-taktik .lbl{color:#86efac}
+.more{background:none;border:0;padding:0;color:var(--hot);font-size:13px;box-shadow:none}
+
+/* Kaçırma şeridi */
+.dlrow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:12px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.dlc{scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--c1);border-radius:16px;padding:12px 14px;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s}
+.dlc h4{margin:6px 0 4px;font:700 15px/1.3 Fraunces,serif}
+.dlc .sum{color:var(--muted);font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cd{font:800 12px "JetBrains Mono";padding:3px 9px;border-radius:999px;background:#d9770622;color:var(--amber)}
+.cd.urgent{background:#dc262622;color:var(--red)}
+.lead .cd{background:#fff;color:#c2410c}.lead .cd.urgent{color:#dc2626}
+
+/* Filtre + kartlar */
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.chip{display:inline-flex;gap:6px;align-items:center;padding:7px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);font-weight:700;font-size:13px;cursor:pointer;user-select:none}
+.chip .n{font:500 11px "JetBrains Mono";opacity:.7}
+.chip.on{background:linear-gradient(135deg,var(--c1,#1f1a17),var(--c2,#57534e));color:#fff;border-color:transparent}
+[data-theme=dark] .chip[data-cat=all].on{--c1:#f2f0f8;--c2:#c4c0d8;color:#0f0d16}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+input[type=search],select{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:11px;padding:8px 11px;font:14px Inter}
+input[type=search]{min-width:230px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;cursor:pointer;box-shadow:var(--shadow);transition:transform .15s,box-shadow .15s;display:flex;flex-direction:column}
+.card:hover{box-shadow:0 14px 34px color-mix(in srgb,var(--c1) 22%,transparent)}
+.vis{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,var(--c1),var(--c2));overflow:hidden}
+.vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vis .ph{position:absolute;inset:0;display:grid;place-items:center;font-size:44px;background:radial-gradient(circle at 80% 15%,#ffffff44,transparent 55%)}
+.vis .pill{position:absolute;left:10px;top:10px;box-shadow:0 2px 8px #0004}
+.score{position:absolute;right:10px;top:10px;font:800 12px "JetBrains Mono";padding:3px 8px;border-radius:999px;background:#000a;color:#fff}
+.score.hi{background:linear-gradient(135deg,#f97316,#dc2626)}
+.cbody{padding:13px 15px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.meta{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:11.5px;color:var(--muted)}
+.kind{font:800 10.5px Inter;letter-spacing:.05em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--c1) 14%,transparent);color:var(--c1)}
+[data-theme=dark] .kind{color:color-mix(in srgb,var(--c2) 85%,white)}
+.new{font:800 10.5px Inter;padding:2px 8px;border-radius:999px;background:var(--green);color:#fff}
+.card h3{margin:0;font:700 18px/1.28 Fraunces,serif;letter-spacing:-.005em}
+.card p{margin:0;color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.card .learnhint{margin-top:auto;padding-top:6px;font-size:12px;color:var(--amber);font-weight:700}
+.empty{color:var(--muted);text-align:center;padding:60px 0;grid-column:1/-1}
+.disc{color:var(--muted);font-size:12px;text-align:center;margin-top:40px}
+
+/* Detay penceresi */
+.modal-bg{position:fixed;inset:0;background:#0009;backdrop-filter:blur(3px);z-index:50;display:none;align-items:flex-start;justify-content:center;overflow-y:auto;padding:40px 14px}
+.modal-bg.on{display:flex}
+.modal{width:min(760px,100%);background:var(--panel);border-radius:24px;overflow:hidden;box-shadow:0 30px 80px #0008;position:relative}
+.modal .vis{aspect-ratio:2/1}
+.modal .x{position:absolute;right:12px;top:12px;z-index:2;background:#000a;color:#fff;border:0;border-radius:50%;width:36px;height:36px;padding:0;font-size:16px}
+.mbody{padding:20px 24px 24px}
+.mbody h2{margin:8px 0 8px;font:800 28px/1.2 Fraunces,serif}
+.mbody .sum{font-size:16px;color:color-mix(in srgb,var(--text) 80%,transparent);margin:0 0 14px}
+.mbody ul{margin:0 0 14px;padding-left:20px} .mbody li{margin:6px 0;font-size:15px} .mbody li::marker{color:var(--c1)}
+.learn{background:linear-gradient(135deg,#fde68a55,#f59e0b22);border:1px solid #f59e0b55;border-radius:14px;padding:12px 14px;font-size:14.5px;margin-bottom:14px}
+[data-theme=dark] .learn{color:#fde68a}
+.learn b{display:block;font-size:12px;letter-spacing:.08em;color:var(--amber);margin-bottom:3px}
+.mwhy{background:color-mix(in srgb,var(--c1) 10%,transparent);border-radius:12px;padding:10px 12px;margin:0 0 14px;font-size:14.5px}
+.srcs{display:flex;flex-direction:column;gap:6px;font-size:13.5px}
+.srcs a{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#2563eb;text-decoration:none}
+[data-theme=dark] .srcs a{color:#7dd3fc}
+.srcs a:hover{text-decoration:underline}
+.srcs span{color:var(--muted)}
+
+/* Ayarlar paneli */
+.drawer-bg{position:fixed;inset:0;background:#0008;backdrop-filter:blur(2px);z-index:40;display:none}
+.drawer-bg.on{display:block}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(520px,100%);background:var(--drawer);border-left:1px solid var(--line);z-index:41;
+  transform:translateX(105%);transition:transform .22s;overflow-y:auto;padding:18px 18px 90px}
+.drawer.on{transform:none}
+.drawer h2{margin:0;font-size:20px;font-weight:900}
+.dhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.sec{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.sec h3{margin:0 0 4px;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:#fb923c}
+.sec .hint{color:var(--muted);font-size:12.5px;margin:0 0 10px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row .l{font-weight:700;font-size:14px} .row .l small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.sw{position:relative;width:44px;height:25px;flex:none}
+.sw input{opacity:0;width:0;height:0}
+.sw span{position:absolute;inset:0;border-radius:999px;background:var(--swoff);transition:.15s;cursor:pointer}
+.sw span::before{content:"";position:absolute;width:19px;height:19px;left:3px;top:3px;border-radius:50%;background:#fff;transition:.15s}
+.sw input:checked+span{background:linear-gradient(135deg,#22c55e,#16a34a)}
+.sw input:checked+span::before{transform:translateX(19px)}
+.tick{display:inline-flex;gap:6px;align-items:center;font:700 12.5px "JetBrains Mono";padding:5px 6px 5px 10px;border-radius:999px;background:#1d4ed833;border:1px solid #3b82f655;margin:0 6px 6px 0}
+.tick button{padding:0 6px;border:0;background:transparent;color:var(--muted);font-size:14px}
+.inl{display:flex;gap:6px} .inl input{flex:1}
+.drawer input[type=text],.drawer textarea{width:100%;background:var(--input);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 10px;font:13px Inter}
+.drawer textarea{min-height:54px;resize:vertical;margin-top:6px}
+.ag{border-top:1px solid var(--line);padding:10px 0}
+.ag:first-of-type{border-top:0}
+.ag .hd{display:flex;align-items:center;gap:10px}
+.ag .nm{flex:1;font-weight:800}
+.ag .nm small{display:block;font-weight:500;color:var(--muted);font-size:11.5px}
+.ag details summary{cursor:pointer;color:#7dd3fc;font-size:12.5px;margin-top:4px}
+.ag .base{color:var(--muted);font-size:12px;margin-top:4px}
+.mini{padding:5px 9px;font-size:12px}
+.runs{font:500 12px "JetBrains Mono";color:#cfcbe6}
+.runs div{padding:5px 0;border-top:1px solid var(--line)}
+.runs .err{color:#fca5a5}
+.savebar{position:fixed;right:0;bottom:0;width:min(520px,100%);padding:12px 18px;background:var(--drawer);border-top:1px solid var(--line);z-index:42;
+  display:none;gap:10px;align-items:center;justify-content:space-between}
+.savebar.on{display:flex}
+.savebar span{color:var(--muted);font-size:13px}
+.pill{font:700 11.5px Inter;padding:3px 9px;border-radius:999px;background:#22c55e22;color:#86efac}
+.pill.off{background:#ef444422;color:#fca5a5}
+
+.drawer h4{margin:10px 0 4px;font-size:13px}
+
+@media (max-width:980px){.fy{grid-template-columns:1fr}.bento{grid-template-columns:1fr 1fr}.t-quote,.t-fikir,.t-bilgi{grid-column:span 2}}
+@media (max-width:620px){.bento{grid-template-columns:1fr}.t-quote,.t-fikir,.t-bilgi{grid-column:auto}.lead{min-height:320px}.lead h3{font-size:22px}
+  .tools{margin-left:0;width:100%} input[type=search]{min-width:0;flex:1}.brand small{display:none}.top .in{gap:8px}.status{order:3;width:100%}}
+</style>
+</head>
+<body>
+<div class="top"><div class="in">
+  <div class="brand"><div class="logo">📡</div><div><b>Fırsat Radarı</b><small id="subint">günlük haber ve öğrenme dergin</small></div></div>
+  <span class="status" id="status"><span class="dot"></span><span id="statusTxt">—</span></span>
+  <button id="pdfBtn" title="Bülteni hazırla (Telegram bağlıysa gönderir)">📄 PDF</button>
+  <button class="primary" id="scanBtn">⟳ Şimdi tara</button>
+  <button id="setBtn" title="Programı yönet">⚙ Ayarlar</button>
+  <button class="icon" id="themeBtn" title="Açık / koyu tema">🌙</button>
+</div></div>
+
+<div class="drawer-bg" id="dbg"></div>
+  <aside class="drawer" id="drawer" aria-label="Ayarlar">
+    <div class="dhead"><h2>⚙ Radar Ayarları</h2><button id="dClose">✕</button></div>
+
+    <div class="sec">
+      <h3>⏱ Çalışma</h3>
+      <div class="row"><div class="l">Otomatik tarama<small id="sAutoTxt">—</small></div>
+        <label class="sw"><input type="checkbox" data-k="auto_scan"><span></span></label></div>
+      <div class="row"><div class="l">Tarama sıklığı<small>Bir tam tarama ~15 dk sürer</small></div>
+        <select data-k="interval_hours"><option value="1">1 saatte bir</option><option value="2">2 saatte bir</option><option value="3">3 saatte bir</option><option value="4">4 saatte bir</option><option value="6">6 saatte bir</option><option value="12">12 saatte bir</option></select></div>
+    </div>
+
+    <div class="sec">
+      <h3>✈ Telegram</h3>
+      <p class="hint" id="tgTxt">—</p>
+      <div class="row"><div class="l">PDF bülten<small>Her tur sonunda yalnız yeni başlıklarla tek PDF</small></div>
+        <label class="sw"><input type="checkbox" data-k="telegram_bulletin"><span></span></label></div>
+      <div class="row"><div class="l">Tekli acil mesajlar<small>9-10 puanlı fırsatlar ayrı mesaj olarak da gelir</small></div>
+        <label class="sw"><input type="checkbox" data-k="urgent_alerts"><span></span></label></div>
+      <div class="row"><div class="l">Sessiz saatler<small>Bu aralıkta gönderilmez; haberler birikip sonra tek PDF gelir</small></div>
+        <div class="inl" style="flex:none"><select data-k="quiet_start" id="qs"></select><span style="align-self:center">→</span><select data-k="quiet_end" id="qe"></select></div></div>
+    </div>
+
+    <div class="sec">
+      <h3>👤 Profilim</h3>
+      <p class="hint">"Bugün ilgini çekebilir" seçkisi bu bilgilere göre yapılır. Yeni ilgi alanları ekle, istemediklerini sil.</p>
+      <h4>Adın</h4><input type="text" id="pfName" maxlength="30">
+      <h4>İlgi alanların (virgülle ayır)</h4><textarea id="pfInt" style="min-height:90px"></textarea>
+    </div>
+
+    <div class="sec">
+      <h3>📈 Borsa takip listesi</h3>
+      <p class="hint">Bu hisselerle ilgili her somut gelişme (KAP, hedef fiyat, temettü, bilanço) Borsa ajanına öncelikli aranır.</p>
+      <div id="wl"></div>
+      <div class="inl"><input type="text" id="wlIn" placeholder="Hisse kodu ekle: THYAO" maxlength="10"><button class="mini" id="wlAdd">+ Ekle</button></div>
+    </div>
+
+    <div class="sec">
+      <h3>🤖 Ajanlar</h3>
+      <p class="hint">Kapalı ajan taranmaz. "Ek arama kelimeleri" ile ajana kendi konularını ekle (virgülle ayır).</p>
+      <div id="agList"></div>
+    </div>
+
+    <div class="sec">
+      <h3>🩺 Son taramalar</h3>
+      <div class="runs" id="runs"></div>
+    </div>
+  </aside>
+  <div class="savebar" id="saveBar"><span id="saveTxt">Kaydedilmemiş değişiklik var</span><span><button id="undoBtn">Vazgeç</button> <button class="primary" id="saveBtn">💾 Kaydet</button></span></div>
+
+<div class="modal-bg" id="mbg"><div class="modal" id="modal" role="dialog" aria-modal="true"></div></div>
+
+<div class="wrap">
+  <section class="hello">
+    <div><div class="date" id="today">—</div><h1 id="greet">Merhaba</h1><p id="selam">Bugünün haberleri hazırlanıyor…</p></div>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <section id="fySec" hidden>
+    <div class="shead"><h2 id="fyTitle">Bugün senin için</h2><span id="fySub">ilgi alanlarına göre seçildi</span></div>
+    <div class="fy" id="fy"></div>
+  </section>
+
+  <section id="cornerSec" hidden>
+    <div class="shead"><h2>Günün Köşesi</h2><span>her gün yeni bir söz, fikir, merak ve bilgi</span></div>
+    <div class="bento" id="bento"></div>
+  </section>
+
+  <section id="dlSec" hidden>
+    <div class="shead"><h2>⏳ Kaçırma</h2><span>son günü yaklaşan fırsatlar</span></div>
+    <div class="dlrow" id="dlrow"></div>
+  </section>
+
+  <section>
+    <div class="shead"><h2>Tüm haberler</h2><span id="cnt"></span></div>
+    <div class="bar"><div id="chips" style="display:contents"></div>
+      <div class="tools">
+        <input type="search" id="q" placeholder="Ara: pegasus, TSKB, SpaceX, yapay zekâ…">
+        <select id="sort"><option value="score">Önem sırası</option><option value="new">En yeni</option><option value="deadline">Son tarihe göre</option></select>
+        <label class="chip"><input type="checkbox" id="onlyDeals" style="margin:0"> Sadece fırsatlar</label>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <div class="disc">Kartlar yapay zekâ ile haber/forum kaynaklarından özetlenir; yatırım tavsiyesi değildir. Harekete geçmeden önce kaynağı kontrol et.</div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const KIND = {firsat:"FIRSAT", karar:"KARAR", gelisme:"GELİŞME", gundem:"GÜNDEM"};
+const PAL = {ucus:["#0284c7","#22d3ee"], banka:["#059669","#84cc16"], alisveris:["#ea580c","#facc15"], moda:["#db2777","#f9a8d4"],
+  ekonomi:["#4f46e5","#a78bfa"], borsa:["#047857","#34d399"], dunya:["#b91c1c","#fb923c"], gundem:["#9333ea","#f472b6"],
+  siber:["#0f766e","#2dd4bf"], teknoloji:["#1d4ed8","#60a5fa"], bilim:["#4338ca","#a78bfa"]};
+let state = {cards:[], agents:[], latest:null, daily:null, forYou:null}, cat = "all", polling = null, openId = null;
+try { cat = localStorage.getItem("fr_cat") || "all"; } catch(e){}
+
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pal = id => PAL[id] || ["#475569","#94a3b8"];
+const vars = id => `--c1:${pal(id)[0]};--c2:${pal(id)[1]}`;
+const today = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
+const daysLeft = dl => dl ? Math.round((new Date(dl+"T00:00:00") - today())/86400000) : null;
+function ago(iso){
+  const m = Math.round((Date.now() - new Date(iso))/60000);
+  if (m < 1) return "az önce"; if (m < 60) return m+" dk önce";
+  const h = Math.round(m/60); return h < 24 ? h+" sa önce" : Math.round(h/24)+" gün önce";
+}
+const hhmm = iso => iso ? new Date(iso).toLocaleString("tr-TR",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"}) : "—";
+const agent = id => state.agents.find(a => a.id === id) || {emoji:"•", name:id};
+const isNew = c => c.scan === state.latest && c.first_seen === c.found_at;
+const imgUrl = c => c.image ? c.image.replace(/^http:/, "https:") : "";
+const img = c => c.image ? `<img src="${esc(imgUrl(c))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : "";
+const byId = id => state.cards.find(c => c.id === id);
+
+function cd(c){
+  const n = daysLeft(c.deadline);
+  if (n === null || n > 60 || n < 0) return "";
+  const t = n === 0 ? "⏳ bugün son gün" : n === 1 ? "⏳ yarın son" : `⏳ ${n} gün kaldı`;
+  return `<span class="cd ${n<=2?"urgent":""}">${t}</span>`;
+}
+
+/* --- tema --- */
+function setThemeIcon(){ $("#themeBtn").textContent = document.documentElement.dataset.theme === "dark" ? "☀️" : "🌙"; }
+$("#themeBtn").addEventListener("click", () => {
+  const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = t; try{localStorage.setItem("fr_theme", t)}catch(e){} setThemeIcon();
+});
+setThemeIcon();
+
+/* --- selam --- */
+function renderHello(){
+  const now = new Date(), h = now.getHours();
+  const name = feedData?.settings?.profile?.name || state.forYou?.name || "";
+  const g = h < 5 ? "İyi geceler" : h < 12 ? "Günaydın" : h < 18 ? "İyi günler" : "İyi akşamlar";
+  $("#today").textContent = now.toLocaleDateString("tr-TR",{weekday:"long", day:"numeric", month:"long", year:"numeric"});
+  $("#greet").textContent = name ? `${g}, ${name}` : g;
+  $("#selam").textContent = state.forYou?.selam || (state.cards.length ? "Bugünün en önemli gelişmeleri ve öğrenmeye değer şeyler aşağıda." : "Henüz kart yok — tarama sürüyor olabilir.");
+  const newN = state.cards.filter(isNew).length, deals = state.cards.filter(c => c.kind === "firsat").length;
+  const soon = state.cards.filter(c => { const n = daysLeft(c.deadline); return n !== null && n >= 0 && n <= 3; }).length;
+  $("#stats").innerHTML = [[state.cards.length,"haber"],[newN,"son taramada yeni"],[deals,"fırsat"],[soon,"3 gün içinde bitiyor"]]
+    .map(([n,t]) => `<div class="stat"><b>${n}</b><span>${t}</span></div>`).join("");
+}
+
+/* --- senin için --- */
+function renderForYou(){
+  let items = (state.forYou?.picks || []).map(p => ({c: byId(p.id), why: p.neden})).filter(x => x.c);
+  const personal = items.length > 0;
+  if (!personal) items = [...state.cards].sort((a,b) => b.score-a.score).slice(0,5).map(c => ({c, why:""}));
+  $("#fySec").hidden = !items.length;
+  if (!items.length) return;
+  $("#fyTitle").textContent = personal ? `Bugün ilgini çekebilir` : "Günün öne çıkanları";
+  $("#fySub").textContent = personal ? "ilgi alanlarına göre seçildi" : "en yüksek puanlı haberler";
+  const li = items.findIndex(x => x.c.image);  // büyük kartta resimli haber olsun
+  if (li > 0) items.unshift(items.splice(li, 1)[0]);
+  const [L, ...rest] = items, a = agent(L.c.agent);
+  $("#fy").innerHTML = `<article class="lead" data-open="${esc(L.c.id)}" style="${vars(L.c.agent)}">${img(L.c)}
+      <div class="tx"><span class="pill">${a.emoji} ${esc(a.name)}</span> ${cd(L.c)}<h3>${esc(L.c.title)}</h3>
+      ${L.why ? `<div class="why">${esc(L.why)}</div>` : `<div class="why">${esc(L.c.summary)}</div>`}</div></article>
+    <div class="fylist">${rest.slice(0,4).map(({c, why}) => { const ag = agent(c.agent); return `
+      <article class="fyi" data-open="${esc(c.id)}" style="${vars(c.agent)}">
+        <div class="th" style="${c.image ? `background-image:url('${esc(imgUrl(c))}')` : ""}"></div>
+        <div><span class="pill soft">${ag.emoji} ${esc(ag.name)}</span> ${cd(c)}<h4>${esc(c.title)}</h4>
+        <div class="why">${esc(why || c.summary)}</div></div></article>`; }).join("")}</div>`;
+}
+
+/* --- günün köşesi --- */
+const clip = (t, n) => { t = String(t || ""); return t.length > n ? t.slice(0, t.lastIndexOf(" ", n)) + "…" : t; };
+function renderCorner(){
+  const d = state.daily;
+  $("#cornerSec").hidden = !d;
+  if (!d) return;
+  const T = [];
+  T.push(`<div class="tile t-quote"><div class="lbl">Günün sözü</div><q>${esc(d.soz.metin)}</q><span>— ${esc(d.soz.sahibi)}</span></div>`);
+  if (d.felsefe) T.push(`<div class="tile t-fikir"><div class="lbl">🏛 Günün fikri · ${esc(d.felsefe.dusunur)}</div><h3>${esc(d.felsefe.fikir)}</h3>
+    <p>${esc(d.felsefe.aciklama)}</p>${d.felsefe.hayata ? `<div class="box"><b>Hayata geçir:</b> ${esc(d.felsefe.hayata)}</div>` : ""}</div>`);
+  if (d.merak) T.push(`<div class="tile t-merak"><div class="lbl">🔭 Bilim merakı</div><h3>${esc(d.merak.baslik)}</h3><p>${esc(d.merak.metin)}</p></div>`);
+  if (d.tarihte) T.push(`<div class="tile t-tarih"><div class="lbl">📜 Tarihte bugün</div><div class="yil">${esc(d.tarihte.yil)}</div>
+    <h3 style="margin-top:6px">${esc(d.tarihte.olay)}</h3><p>${esc(d.tarihte.neden)}</p></div>`);
+  T.push(`<div class="tile t-bilgi"><div class="lbl">📚 Para bilgisi</div><h3>${esc(d.bilgi.baslik)}</h3><p>${esc(d.bilgi.metin)}</p>
+    ${d.bilgi.ornek ? `<div class="box"><b>🧮 Örnek hesap:</b> ${esc(d.bilgi.ornek)}</div>` : ""}</div>`);
+  T.push(`<div class="tile t-terim"><div class="lbl">🔤 Günün terimi</div><h3>${esc(d.terim.kelime)}</h3><p>${esc(d.terim.anlam)}</p></div>`);
+  T.push(`<div class="tile t-taktik"><div class="lbl">💰 Para taktiği</div><h3>${esc(d.taktik.baslik)}</h3><p>${esc(d.taktik.metin)}</p></div>`);
+  $("#bento").innerHTML = T.join("");
+}
+
+/* --- kaçırma --- */
+function renderDeadlines(){
+  const cs = state.cards.filter(c => { const n = daysLeft(c.deadline); return c.kind === "firsat" && n !== null && n >= 0 && n <= 10; })
+    .sort((a,b) => daysLeft(a.deadline) - daysLeft(b.deadline) || b.score - a.score).slice(0, 12);
+  $("#dlSec").hidden = !cs.length;
+  $("#dlrow").innerHTML = cs.map(c => `<div class="dlc" data-open="${esc(c.id)}" style="${vars(c.agent)}">
+    ${cd(c)} <span class="pill soft">${agent(c.agent).emoji} ${esc(agent(c.agent).name)}</span>
+    <h4>${esc(c.title)}</h4><div class="sum">${esc(c.summary)}</div></div>`).join("");
+}
+
+/* --- kartlar --- */
+function cardHTML(c){
+  const a = agent(c.agent);
+  return `<article class="card" data-open="${esc(c.id)}" style="${vars(c.agent)}">
+    <div class="vis"><div class="ph">${a.emoji}</div>${img(c)}
+      <span class="pill">${a.emoji} ${esc(a.name)}</span><span class="score ${c.score>=8?"hi":""}">${c.score>=9?"🔥 ":""}${c.score}/10</span></div>
+    <div class="cbody">
+      <div class="meta"><span class="kind">${KIND[c.kind]||"HABER"}</span>${isNew(c)?'<span class="new">YENİ</span>':""}${cd(c)}<span>📰 ${ago(c.news_date||c.first_seen||c.found_at)}</span></div>
+      <h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p>
+      ${c.learn ? `<div class="learnhint">💡 öğrenilecek bir şey var</div>` : ""}
+    </div></article>`;
+}
+function filtered(){
+  const q = $("#q").value.trim().toLocaleLowerCase("tr");
+  let cs = state.cards.filter(c => cat === "all" || c.agent === cat);
+  if ($("#onlyDeals").checked) cs = cs.filter(c => c.kind === "firsat");
+  if (q) cs = cs.filter(c => (c.title+" "+c.summary+" "+(c.details||[]).join(" ")+" "+(c.tags||[]).join(" ")).toLocaleLowerCase("tr").includes(q));
+  const srt = $("#sort").value;
+  cs.sort((a,b) =>
+    srt === "new" ? new Date(b.news_date||b.found_at) - new Date(a.news_date||a.found_at) :
+    srt === "deadline" ? (daysLeft(a.deadline) ?? 999) - (daysLeft(b.deadline) ?? 999) || b.score - a.score :
+    b.score - a.score || new Date(b.found_at) - new Date(a.found_at));
+  return cs;
+}
+function renderGrid(){
+  const counts = {}; state.cards.forEach(c => counts[c.agent] = (counts[c.agent]||0) + 1);
+  if (cat !== "all" && !counts[cat]) cat = "all";
+  $("#chips").innerHTML = [`<span class="chip ${cat==="all"?"on":""}" data-cat="all">Tümü <span class="n">${state.cards.length}</span></span>`]
+    .concat(state.agents.filter(a => counts[a.id]).map(a => `<span class="chip ${cat===a.id?"on":""}" data-cat="${a.id}" style="${vars(a.id)}">${a.emoji} ${esc(a.name)} <span class="n">${counts[a.id]}</span></span>`)).join("");
+  const cs = filtered();
+  $("#cnt").textContent = `${cs.length} haber`;
+  $("#grid").innerHTML = cs.length ? cs.map(cardHTML).join("") :
+    `<div class="empty">${state.cards.length ? "Bu filtreye uyan haber yok." : "Henüz haber yok — tarama sürüyor olabilir. Birkaç dakika içinde dolacak."}</div>`;
+}
+function render(){ renderHello(); renderForYou(); renderCorner(); renderDeadlines(); renderGrid(); if (openId) openCard(openId, true); }
+
+/* --- detay penceresi --- */
+function openCard(id, refresh){
+  const c = byId(id);
+  if (!c) { if (refresh) closeCard(); return; }
+  openId = id;
+  const a = agent(c.agent), why = (state.forYou?.picks || []).find(p => p.id === id)?.neden;
+  $("#modal").style.cssText = vars(c.agent);
+  $("#modal").innerHTML = `<button class="x" id="mx" aria-label="Kapat">✕</button>
+    <div class="vis"><div class="ph">${a.emoji}</div>${img(c)}<span class="pill">${a.emoji} ${esc(a.name)}</span></div>
+    <div class="mbody">
+      <div class="meta"><span class="kind">${KIND[c.kind]||"HABER"}</span>${cd(c)}<span>📰 ${ago(c.news_date||c.first_seen||c.found_at)}</span><span>· önem ${c.score}/10</span></div>
+      <h2>${esc(c.title)}</h2><p class="sum">${esc(c.summary)}</p>
+      ${why ? `<div class="mwhy"><b>💬 Neden senin için:</b> ${esc(why)}</div>` : ""}
+      <ul>${(c.details||[]).map(d => `<li>${esc(d)}</li>`).join("")}</ul>
+      ${c.learn ? `<div class="learn"><b>💡 ÖĞREN</b>${esc(c.learn)}</div>` : ""}
+      <div class="srcs">${(c.sources||[]).map(s => `<a href="${esc(s.link)}" target="_blank" rel="noopener">↗ ${esc(s.title)} <span>· ${esc(s.source)}</span></a>`).join("")}</div>
+    </div>`;
+  $("#mbg").classList.add("on"); document.body.style.overflow = "hidden";
+}
+function closeCard(){ openId = null; $("#mbg").classList.remove("on"); document.body.style.overflow = ""; }
+$("#mbg").addEventListener("click", e => { if (e.target.id === "mbg" || e.target.closest("#mx")) closeCard(); });
+
+/* --- durum --- */
+function renderMeta(d){
+  const st = d.status, on = st && st.running;
+  $("#status").classList.toggle("run", !!on);
+  $("#scanBtn").disabled = !!on;
+  if (on) {
+    const a = agent(st.current);
+    $("#statusTxt").textContent = st.current === "pdf" ? "📄 bülten hazırlanıyor…" : st.current === "foryou" ? "✨ kişisel seçki hazırlanıyor…"
+      : `${a.emoji} ${a.name} taranıyor (${st.done.length}/${state.agents.length})`;
+  } else {
+    $("#statusTxt").textContent = d.last_scan ? `son ${hhmm(d.last_scan)}${d.next_scan ? " · sonraki " + hhmm(d.next_scan) : ""}` : "ilk tarama bekleniyor";
+  }
+}
+
+// GitHub Pages'te sunucu yok: hazır feed.json okunur, tarama/PDF/ayar düğmeleri gizlenir
+const STATIC = !["localhost","127.0.0.1"].includes(location.hostname);
+if (STATIC) { ["#scanBtn","#pdfBtn","#setBtn"].forEach(s => $(s).style.display = "none"); }
+
+// ---------------- Ayarlar paneli ----------------
+let feedData = null, saved = null, draft = null;
+const clone = o => JSON.parse(JSON.stringify(o));
+for (const id of ["#qs","#qe"]) $(id).innerHTML = Array.from({length:24}, (_,h) => `<option value="${h}">${String(h).padStart(2,"0")}:00</option>`).join("");
+
+function openDrawer(on){ $("#drawer").classList.toggle("on", on); $("#dbg").classList.toggle("on", on); if (on) renderSettings(); }
+$("#setBtn").addEventListener("click", () => openDrawer(true));
+$("#dClose").addEventListener("click", () => openDrawer(false));
+$("#dbg").addEventListener("click", () => openDrawer(false));
+document.addEventListener("keydown", e => { if (e.key === "Escape") openDrawer(false); });
+
+function dirty(){ const d = JSON.stringify(draft) !== JSON.stringify(saved); $("#saveBar").classList.toggle("on", d && $("#drawer").classList.contains("on")); }
+
+function renderSettings(){
+  if (!draft || !feedData) return;
+  if (document.activeElement !== $("#pfName")) $("#pfName").value = draft.profile?.name || "";
+  if (document.activeElement !== $("#pfInt")) $("#pfInt").value = (draft.profile?.interests || []).join(", ");
+  document.querySelectorAll("#drawer [data-k]").forEach(el => {
+    const v = draft[el.dataset.k];
+    if (el.type === "checkbox") el.checked = !!v; else el.value = String(v);
+  });
+  const nx = feedData.next_scan;
+  $("#sAutoTxt").textContent = draft.auto_scan ? (nx ? `Sonraki: ${hhmm(nx)}` : "Bekliyor") : "Kapalı — yalnız elle tarama";
+  const quiet = draft.quiet_start === draft.quiet_end ? "sessiz saat yok" : `sessiz: ${String(draft.quiet_start).padStart(2,"0")}:00–${String(draft.quiet_end).padStart(2,"0")}:00`;
+  $("#tgTxt").innerHTML = feedData.telegram
+    ? `<span class="pill">bağlı</span> Son bülten: <b>${feedData.last_bulletin ? hhmm(feedData.last_bulletin) : "—"}</b> · ${quiet}${feedData.bulletin_pending ? ' · <span class="pill off">bekleyen bülten var</span>' : ""}`
+    : `<span class="pill off">bağlı değil</span> .env içine TELEGRAM_BOT_TOKEN ekle`;
+  $("#wl").innerHTML = draft.watchlist.map(t => `<span class="tick">${esc(t)}<button data-rm="${esc(t)}" title="Çıkar">×</button></span>`).join("") || '<p class="hint">Liste boş</p>';
+  const counts = {}; (feedData.cards||[]).forEach(c => counts[c.agent] = (counts[c.agent]||0) + 1);
+  const lastRun = (feedData.runs||[])[0], lastBy = {}; (lastRun?.agents||[]).forEach(a => lastBy[a.agent] = a);
+  $("#agList").innerHTML = (feedData.agents_all||[]).map(a => {
+    const cfg = draft.agents[a.id] || {}, on = cfg.enabled !== false, lr = lastBy[a.id];
+    const last = lr ? (lr.error ? `<span style="color:#fca5a5">son tur: hata</span>` : `son tur: ${lr.count} kart`) : "son turda yok";
+    return `<div class="ag"><div class="hd">
+        <label class="sw"><input type="checkbox" data-ag="${a.id}" ${on?"checked":""}><span></span></label>
+        <div class="nm">${a.emoji} ${esc(a.name)}<small>${counts[a.id]||0} aktif kart · ${last}</small></div>
+        <button class="mini" data-scan="${a.id}" title="Yalnız bu ajanı şimdi tara">⟳</button></div>
+      <details><summary>Arama kelimeleri (${a.queries.length}${a.watchlist ? " + takip listesi" : ""}${(cfg.extra_queries||[]).length ? " + " + cfg.extra_queries.length + " ek" : ""})</summary>
+        <div class="base">${a.queries.map(esc).join(" · ")}</div>
+        <textarea data-eq="${a.id}" placeholder="Ek arama kelimeleri, virgülle: ör. Trendyol kupon, Hepsiburada indirim">${esc((cfg.extra_queries||[]).join(", "))}</textarea>
+      </details></div>`;
+  }).join("");
+  const nm = id => { const a = (feedData.agents_all||[]).find(x => x.id === id); return a ? a.emoji : id; };
+  $("#runs").innerHTML = (feedData.runs||[]).slice(0,5).map(r => {
+    const tot = r.agents.reduce((s,a) => s + (a.count||0), 0), errs = r.agents.filter(a => a.error);
+    return `<div><b>${hhmm(r.at)}</b> · ${tot} kart · ${r.agents.map(a => `${nm(a.agent)}${a.count||0}`).join(" ")}${errs.length ? `<div class="err">⚠ ${errs.map(a => nm(a.agent) + " " + esc(a.error).slice(0,60)).join(" | ")}</div>` : ""}</div>`;
+  }).join("") || "Henüz tarama yok";
+  dirty();
+}
+
+$("#drawer").addEventListener("change", e => {
+  const el = e.target;
+  if (el.dataset.k) { draft[el.dataset.k] = el.type === "checkbox" ? el.checked : Number(el.value); renderSettings(); }
+  else if (el.dataset.ag) { (draft.agents[el.dataset.ag] ||= {}).enabled = el.checked; dirty(); }
+});
+$("#drawer").addEventListener("input", e => {
+  const el = e.target;
+  if (el.dataset.eq) { (draft.agents[el.dataset.eq] ||= {}).extra_queries = el.value.split(",").map(x => x.trim()).filter(Boolean); dirty(); }
+});
+$("#drawer").addEventListener("click", async e => {
+  const rm = e.target.closest("[data-rm]");
+  if (rm) { draft.watchlist = draft.watchlist.filter(t => t !== rm.dataset.rm); renderSettings(); return; }
+  const sc = e.target.closest("[data-scan]");
+  if (sc) { sc.disabled = true; sc.textContent = "…";
+    const r = await fetch("/api/scan?agent=" + sc.dataset.scan, {method:"POST"}).then(x => x.json()).catch(() => ({}));
+    sc.textContent = r.ok ? "✓" : "✗"; setTimeout(load, 800); }
+});
+function addTick(){
+  const v = $("#wlIn").value.trim().toUpperCase().replace(/[^A-Z0-9]/g, "");
+  if (v && !draft.watchlist.includes(v)) draft.watchlist.push(v);
+  $("#wlIn").value = ""; renderSettings();
+}
+$("#wlAdd").addEventListener("click", addTick);
+$("#wlIn").addEventListener("keydown", e => { if (e.key === "Enter") addTick(); });
+$("#undoBtn").addEventListener("click", () => { draft = clone(saved); renderSettings(); });
+$("#saveBtn").addEventListener("click", async () => {
+  $("#saveBtn").disabled = true;
+  try {
+    const r = await (await fetch("/api/settings", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(draft)})).json();
+    if (!r.ok) throw new Error(r.error);
+    saved = clone(r.settings); draft = clone(r.settings);
+    $("#saveTxt").textContent = "✓ Kaydedildi"; await load();
+  } catch(err) { $("#saveTxt").textContent = "✗ Kaydedilemedi: " + err.message; }
+  $("#saveBtn").disabled = false;
+});
+
+
+$("#pfName").addEventListener("input", e => { draft.profile = {...(draft.profile||{}), name: e.target.value}; dirty(); });
+$("#pfInt").addEventListener("input", e => { draft.profile = {...(draft.profile||{}), interests: e.target.value.split(",").map(x => x.trim()).filter(Boolean)}; dirty(); });
+
+
+async function load(){
+  try {
+    const d = await (await fetch(STATIC ? "feed.json?t=" + Date.now() : "/api/feed")).json();
+    state = {cards: d.cards, agents: d.agents, latest: d.latest_scan, daily: d.daily, forYou: d.for_you};
+    feedData = d;
+    if (d.settings) {
+      const unsaved = draft && JSON.stringify(draft) !== JSON.stringify(saved);
+      saved = clone(d.settings); if (!unsaved) draft = clone(d.settings);
+      $("#subint").textContent = d.settings.auto_scan ? `günlük dergin · ${d.settings.interval_hours} saatte bir güncellenir` : "günlük dergin · otomatik tarama kapalı";
+      if ($("#drawer").classList.contains("on")) renderSettings();
+      if (location.hash === "#ayarlar" && !STATIC) { history.replaceState(null, "", "/"); openDrawer(true); }
+    }
+    renderMeta(d); render();
+    clearTimeout(polling);
+    polling = setTimeout(load, STATIC ? 300000 : (d.status.running ? 5000 : 60000));
+  } catch(e) { $("#statusTxt").textContent = "sunucuya ulaşılamıyor"; polling = setTimeout(load, 10000); }
+}
+
+document.addEventListener("click", e => {
+  const chip = e.target.closest("[data-cat]");
+  if (chip) { cat = chip.dataset.cat; try{localStorage.setItem("fr_cat", cat)}catch(e){} renderGrid(); return; }
+  if (e.target.closest("a") || e.target.closest("#drawer")) return;
+  const o = e.target.closest("[data-open]");
+  if (o) openCard(o.dataset.open);
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeCard(); });
+["#q","#sort","#onlyDeals"].forEach(s => $(s).addEventListener("input", renderGrid));
+$("#scanBtn").addEventListener("click", async () => {
+  $("#scanBtn").disabled = true;
+  await fetch("/api/scan", {method:"POST"}); setTimeout(load, 800);
+});
+$("#pdfBtn").addEventListener("click", async () => {
+  const b = $("#pdfBtn"); b.disabled = true; b.textContent = "⏳ hazırlanıyor…";
+  try {
+    const j = await (await fetch("/api/bulletin", {method:"POST"})).json();
+    if (j.ok) { window.open("/api/report/" + j.pdf, "_blank"); b.textContent = j.telegram ? "✓ Telegram'a gitti" : "✓ PDF hazır"; }
+    else b.textContent = "✗ hata";
+  } catch(e) { b.textContent = "✗ hata"; }
+  setTimeout(() => { b.textContent = "📄 PDF"; b.disabled = false; }, 4000);
+});
+load();
+</script>
+</body>
+</html>
