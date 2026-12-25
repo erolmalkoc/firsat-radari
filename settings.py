@@ -14,6 +14,7 @@ DEFAULTS = {
     "interval_hours": 2,          # tarama sıklığı (1-12 saat)
     "telegram_bulletin": True,    # tur sonunda PDF bülten gönder
     "urgent_alerts": False,       # tekli "acil fırsat" mesajları (varsayılan kapalı)
+    "bulletin_hour": 7,           # günde TEK bülten: bu saatten (TR) sonraki ilk taramada gider
     "quiet_start": 0,             # bu saatler arasında Telegram'a gönderme (0-23, TR saati)
     "quiet_end": 7,               #   — haberler birikir, sessizlik bitince tek PDF gider
     "watchlist": [],              # siteden ya da FIRSAT_SETTINGS ile doldurulur
@@ -58,7 +59,7 @@ def save(patch):
                 s[k] = bool(patch[k])
         if "interval_hours" in patch:
             s["interval_hours"] = min(12, max(1, float(patch["interval_hours"])))
-        for k in ("quiet_start", "quiet_end"):
+        for k in ("bulletin_hour", "quiet_start", "quiet_end"):
             if k in patch:
                 s[k] = int(patch[k]) % 24
         if "watchlist" in patch:
@@ -81,6 +82,16 @@ def save(patch):
         tmp.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
         tmp.replace(FILE)
         return s
+
+
+def bulletin_due(last, s=None, now=None):
+    """Bugünün (TR) bülteni henüz gitmediyse ve saati geldiyse True."""
+    s = s or load()
+    tr = timezone(timedelta(hours=3))
+    now = now or datetime.now(tr)
+    if quiet_now(s, now) or now.hour < s["bulletin_hour"]:
+        return False
+    return not last or datetime.fromisoformat(last).astimezone(tr).date() < now.date()
 
 
 def agent_enabled(aid, s=None):

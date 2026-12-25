@@ -24,6 +24,7 @@ def build_site():
     # site ve depo herkese açık: kişisel seçki, ilgi alanları ve takip listesi yayınlanmaz
     payload.pop("for_you", None)
     payload["settings"] = {k: payload["settings"][k] for k in ("auto_scan", "interval_hours")}
+    payload["settings"]["interval_hours"] = 6  # tarama.yml zamanlaması
     payload["status"] = {"running": False, "current": None, "done": [], "error": None}
     (SITE / "feed.json").write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
     (SITE / ".nojekyll").write_text("")

@@ -184,14 +184,15 @@ def send_bulletin(force=False):
         return None
     cards = fresh or live
     st = settings.load()
-    if not force and tg.enabled() and (not st["telegram_bulletin"] or settings.quiet_now(st)):
-        # sessiz saat / bülten kapalı: haberler birikir (gönderilmedi olarak kalır)
+    if not force and tg.enabled() and (not st["telegram_bulletin"]
+                                         or not settings.bulletin_due(load().get("last_bulletin"), st)):
+        # günde tek bülten / bülten kapalı: haberler birikir (gönderilmedi olarak kalır)
         with lock:
             feed = load()
             feed["bulletin_pending"] = bool(st["telegram_bulletin"])
             save(feed)
         print(f"[{datetime.now():%H:%M}] Bülten bekletildi ({len(fresh)} yeni başlık"
-              f"{', sessiz saat' if st['telegram_bulletin'] else ', bülten kapalı'})", flush=True)
+              f"{', günlük bülten saatini bekliyor' if st['telegram_bulletin'] else ', bülten kapalı'})", flush=True)
         return None
     try:
         status["current"] = "pdf"
@@ -235,7 +236,7 @@ def scheduler():
         nxt = next_scan_at(feed, st)
         due = nxt is not None and now_utc() >= nxt
         # sessiz saat bitti ve bekleyen bülten var → hemen gönder
-        if (not due and feed.get("bulletin_pending") and not settings.quiet_now(st)
+        if (not due and feed.get("bulletin_pending") and settings.bulletin_due(feed.get("last_bulletin"), st)
                 and not status["running"]):
             try:
                 send_bulletin()

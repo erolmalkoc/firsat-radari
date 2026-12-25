@@ -8,6 +8,7 @@ import html
 import io
 import json
 import os
+import re
 from pathlib import Path
 
 import requests
@@ -120,29 +121,42 @@ def mark_sent(cards):
     _save_state(st)
 
 
-def send_report(pdf_path, cards, reminders=(), corner=None):
-    """PDF bülteni TEK dosya mesajı olarak gönderir; açıklamada yeni başlıklar + son gün
-    hatırlatmaları."""
-    cid = chat_id()
-    top = sorted(cards, key=lambda c: -c["score"])[:6]
-    lines = [f"📡 <b>Fırsat Radarı — {len(cards)} YENİ başlık</b>", ""]
-    for c in top:
-        dl = f" ⏳ son: {c['deadline'][8:10]}.{c['deadline'][5:7]}" if c.get("deadline") else ""
-        lines.append(f"• {e(c['title'])}{dl}")
-    if reminders:
-        lines += ["", "⏰ <b>Son günü yaklaşanlar (daha önce gönderildi):</b>"]
-        for c in reminders[:4]:
-            lines.append(f"• {e(c['title'])} — son: {c['deadline'][8:10]}.{c['deadline'][5:7]}")
+def _kisa(t, n):
+    t = " ".join(str(t or "").split())
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
+
+
+def _gorunen(t):
+    """Telegram sınırı, etiketler ayıklandıktan sonraki uzunluğa (UTF-16) bakar."""
+    return len(html.unescape(re.sub(r"<[^>]+>", "", t)).encode("utf-16-le")) // 2
+
+
+def caption(cards, reminders=(), corner=None, limit=1024):
+    """PDF'in altındaki kısa özet: günün en önemlileri + bugün/yarın bitenler + günün sözü."""
+    tarih = lambda c: f"{c['deadline'][8:10]}.{c['deadline'][5:7]}"
+    bas = [f"📡 <b>Günün özeti</b> · {len(cards)} yeni başlık"]
+    son = ["", "📄 Tamamı PDF'te."]
     if corner:
-        lines += ["", f"💬 <i>“{e(corner['soz']['metin'])}”</i> — {e(corner['soz']['sahibi'])}",
-                  f"🎓 Günün bilgisi: <b>{e(corner['bilgi']['baslik'])}</b>"]
-    lines += ["", "📄 Görselli tam bülten PDF'te."]
-    caption = "\n".join(lines)
-    if len(caption) > 1024:
-        caption = caption[:1000].rsplit("\n", 1)[0] + "\n…"
+        son = ["", f"💬 <i>“{e(_kisa(corner['soz']['metin'], 140))}”</i> — {e(corner['soz']['sahibi'])}"] + son
+    if reminders:
+        son = ["", "⏰ <b>Son günü gelenler:</b>"] + [
+            f"• {e(_kisa(c['title'], 70))} ({tarih(c)})" for c in list(reminders)[:2]] + son
+    orta = []
+    for c in sorted(cards, key=lambda c: -c["score"])[:6]:
+        dl = f" ⏳ {tarih(c)}" if c.get("deadline") else ""
+        ek = ["", f"▪️ <b>{e(_kisa(c['title'], 80))}</b>{dl}", e(_kisa(c.get("summary"), 95))]
+        if _gorunen("\n".join(bas + orta + ek + son)) > limit:
+            break
+        orta += ek
+    return "\n".join(bas + orta + son)
+
+
+def send_report(pdf_path, cards, reminders=(), corner=None):
+    """Günlük PDF'i, altında kısa özetle TEK mesaj olarak gönderir."""
     with open(pdf_path, "rb") as f:
         return _call("sendDocument",
-                     data={"chat_id": cid, "caption": caption, "parse_mode": "HTML"},
+                     data={"chat_id": chat_id(), "caption": caption(cards, reminders, corner),
+                           "parse_mode": "HTML"},
                      files={"document": (Path(pdf_path).name, f, "application/pdf")})
 
 

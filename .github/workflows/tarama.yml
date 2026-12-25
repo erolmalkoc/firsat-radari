@@ -2,7 +2,7 @@ name: Fırsat Radarı taraması
 
 on:
   schedule:
-    - cron: "5 */2 * * *"   # 2 saatte bir (UTC)
+    - cron: "5 4,10,16 * * *"   # TR 07:05, 13:05, 19:05; PDF günde bir kez, sabah turunda
   workflow_dispatch:         # elle de başlatılabilir
 
 permissions:
