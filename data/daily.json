@@ -124,6 +124,41 @@
     "olay": "Tim Berners-Lee; HTML ve World Wide Web'in temellerini attı.",
     "neden": "Bu gelişme, internetin bugünkü evrensel bilgi ağı haline gelmesinin ve dijital ekonominin doğmasının önünü açtı."
    }
+  },
+  "2026-12-26": {
+   "soz": {
+    "metin": "Bilgi, inancın öncüsüdür; önce bilmek gerekir, sonra inanmak.",
+    "sahibi": "Farabi",
+    "eser": "İlimlerin Sayımı"
+   },
+   "felsefe": {
+    "dusunur": "Baruch Spinoza",
+    "fikir": "Neden-Sonuç Ağı ve Özgürlük",
+    "aciklama": "Spinoza'ya göre evrende her şey kesin bir nedensellik zinciriyle birbirine bağlıdır ve tesadüf diye bir şey yoktur. İnsan, başına gelen olayların arkasındaki nedenleri ne kadar iyi anlarsa, duygularının kölesi olmaktan o kadar kurtulur ve gerçek anlamda özgürleşir. Bilgi sahibi olmak, olayları duygusal bir öfkeyle değil, sakin bir akılla karşılamamızı sağlar.",
+    "hayata": "Bugün karşılaştığın beklenmeyen bir aksilikte hemen sinirlenmek yerine, kök sebebini sakince araştır."
+   },
+   "merak": {
+    "baslik": "Radyumun Karanlıkta Kendi Kendine Işık Saçması",
+    "metin": "Marie ve Pierre Curie'nin 1898 yılında keşfettiği radyum elementinin bir gramı, çevresine sürekli olarak saatte yaklaşık 80 kalori ısı yayar. Bu enerji üretimi o kadar kesintisizdir ki radyum, hiçbir dış enerji kaynağına ihtiyaç duymadan karanlıkta kendi kendine maviye çalan zayıf bir ışık yayar. Bu olağanüstü özellik, atomaltı dünyanın görünmez ve devasa enerjisinin ilk somut kanıtlarından biri olmuştur."
+   },
+   "bilgi": {
+    "baslik": "2027 Yılı Asgari Ücreti ve Enflasyon Karşısında Korunma",
+    "metin": "Yeni yılda net asgari ücret 36 bin 521 TL olarak belirlendi. Yıl içinde fiyatlar artarken sabit gelirli bir çalışanın satın alma gücünü koruması için enflasyon beklentilerini yakından izlemesi gerekir. Enflasyon oranı, elinizdeki paranın erime hızını belirler. Birikimlerinizi enflasyonun altında kalan getirilere mahkum etmemek için faiz, bono veya yatırım fonu gibi enstrümanları doğru değerlendirmelisiniz. Paranın zaman değerini anlamak, gelecekte aynı sepeti daha pahalıya almamak için atılacak ilk adımdır.",
+    "ornek": "Örneğin, 36 bin 521 TL'lik bir gelirin yüzde 10'unu (3 bin 652 TL) her ay düzenli olarak yıllık yüzde 45 bileşik getirili bir enstrümanda değerlendirdiğinizde, paranız enflasyon karşısında değerini koruma şansı yakalar."
+   },
+   "terim": {
+    "kelime": "Temerrüt",
+    "anlam": "Borçlunun, vadesi gelen borcunu haklı bir mazeret olmaksızın zamanında ödememesi veya yükümlülüğünü yerine getirmemesi durumu."
+   },
+   "taktik": {
+    "baslik": "Yıl Sonu Kredi Kartı Puanı Denetimi",
+    "metin": "Yılın son günlerine yaklaşırken banka kartlarınızda ve sadakat programlarınızda biriken puanların silinme riski bulunur. Birbirinden bağımsız cüzdanlarınızdaki tüm puanları kontrol edin, süresi dolacak olanları 31 Aralık'a kadar harcayın veya akaryakıt, market gibi temel ihtiyaçlarınızda indirim olarak kullanın."
+   },
+   "tarihte": {
+    "yil": "1898",
+    "olay": "Marie Curie ve Pierre Curie, radyumu keşfettiklerini ilan ettiler.",
+    "neden": "Bu keşif, modern nükleer fizik ve tıp alanında çığır açarak kanser tedavisinden enerji üretimine kadar insanlık tarihini kökten değiştiren bilimsel devrimlerin kapısını araladı."
+   }
   }
  }
 }

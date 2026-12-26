@@ -574,5 +574,284 @@
   "summary": "FIFA, aralarında Süper Lig ekiplerinin de bulunduğu 6 Türk kulübüne transfer yasağı ve ağır yaptırımlar getirdi.",
   "learn": "",
   "at": "2026-12-25T20:09:44.213750+03:00"
+ },
+ {
+  "id": "kazan-d18938479f",
+  "agent": "kazan",
+  "score": 8,
+  "title": "Yıl Sonu Mevduat Faizleri %45 Bandında: 32 Günlük Getiriler",
+  "summary": "Bankalar yıl sonu mevduat yarışında TL faizlerini %43-45 aralığına taşıdı, stopaj düzenlemesi uzatıldı.",
+  "learn": "Günlük vadeli hesaplarda tabela faizi yüksek görünse de paranın bir kısmı faiz işletilmeyen vadesiz hesapta tutulduğu için efektif getiri ilan edilen orandan daha düşük gerçekleşebilir.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "dunya-8c6d8c3726",
+  "agent": "dunya",
+  "score": 7,
+  "title": "Rusya ile Ukrayna arasında geçici Noel ateşkesi sona erdi",
+  "summary": "Katoliklerin Noel tatili dolayısıyla ilan edilen 48 saatlik geçici ateşkes sona ererken, taraflar birbirini çok sayıda ihlalle suçladı.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "siber-8080f69e60",
+  "agent": "siber",
+  "score": 9,
+  "title": "PaperCut sunucularında yapay zeka destekli sıfır gün alarmı",
+  "summary": "PaperCut, internete açık NG/MF sunucularının yapay zeka destekli çok adımlı saldırılarla hedef alındığını duyurdu.",
+  "learn": "Siber saldırganlar güvenlik yamalarını tersine mühendislikle analiz etmek için artık otomatize botlar ve yapay zeka araçları kullanıyor; bu da yamalar yayınlandıktan sonraki ilk 24-48 saati kritik hale getiriyor.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "siber-da1706e705",
+  "agent": "siber",
+  "score": 7,
+  "title": "Adminer veritabanı yönetim aracında kritik kod çalıştırma açığı",
+  "summary": "Adminer 6.3.4 sürümü, giriş sayfasından sunucuda uzaktan kod çalıştırılmasına olanak tanıyan kritik açığı kapattı.",
+  "learn": "Programlama dillerinde veri işleme sırasındaki mantık hataları (örneğin giriş doğrulanmadan veritabanı bağlantısının açılması), kimlik doğrulama duvarlarını tamamen atlayabilir.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "gundem-f340403b8e",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Sosyal medyada fon krizi tepkisi: Tam anapara talebi",
+  "summary": "Yatırım fonlarıyla ilgili yaşanan tartışmalar ve mağduriyet iddiaları X platformunda ilk sıralara yükseldi.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "gundem-fb565a0adc",
+  "agent": "gundem",
+  "score": 7,
+  "title": "2027 yatırım fonu stopaj oranları merak ediliyor",
+  "summary": "Önümüzdeki dönemde hangi fonun ne kadar vergi ödeyeceği yatırımcıların gündeminde yer alıyor.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "gundem-0072eb48da",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Sivil Havacılık Genel Müdürü görevden alındı",
+  "summary": "Resmî Gazete'de yayımlanan Cumhurbaşkanı kararıyla Sivil Havacılık Genel Müdürlüğü'ne Cengiz Paşaoğlu atandı.",
+  "learn": "3 sayılı Cumhurbaşkanlığı Kararnamesi, üst kademe kamu yöneticilerinin atanması ve görevden alınmasına ilişkin usul ve esasları düzenleyen temel idari çerçevedir.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "banka-a1604d2a04",
+  "agent": "banka",
+  "score": 8,
+  "title": "Aidatsız Kredi Kartı Sunmayan Bankalara 127 Milyon TL Ceza",
+  "summary": "Müşterisine ücretsiz kredi kartı sunmayan bankalara 127 milyon TL ceza uygulanacak; mevcut kart aidatını ödemek istemeyenler limitini koruyarak aidatsız karta geçebilecek.",
+  "learn": "Bankacılık mevzuatına göre yıllık aidatlı kredi kartınızı ücretsiz bir kartla değiştirmek istediğinizde banka mevcut kart limitinizi düşüremez veya kartınızı kapatmaya zorlayamaz.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "kazan-49bce8563f",
+  "agent": "kazan",
+  "score": 9,
+  "title": "Bankalarda faizsiz nakit limiti 165 bin TL'ye ulaştı",
+  "summary": "Bankaların yeni müşteri kampanyalarında faizsiz kredi ve nakit avans toplam limiti QNB ile 165 bin TL, Akbank ile 140 bin TL seviyesine çıktı.",
+  "learn": "Kredi kartı veya ek hesap nakit avanslarındaki faizsiz kampanyalar genellikle 3 ay gibi kısa vadelerle ve sadece yeni müşterilere özel olarak sunulur.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "kazan-566b967dfe",
+  "agent": "kazan",
+  "score": 8,
+  "title": "Emekli maaş promosyonları ek ödüllerle 40 bin TL'ye ulaştı",
+  "summary": "Bankaların emekli maaşını taşıyanlara sunduğu promosyon ödemeleri ek kampanya ve şartlarla birlikte 40 bin TL seviyesine dayandı.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "kazan-4bf5ed426e",
+  "agent": "kazan",
+  "score": 8,
+  "title": "Tarımsal yatırımlara 30 milyon TL'ye kadar %70 hibe desteği",
+  "summary": "2027 kırsal kalkınma destekleri kapsamında 30 milyon TL'ye kadar olan tarımsal projelere %50 ile %70 arasında geri ödemesiz hibe sağlanacak.",
+  "learn": "Kırsal kalkınma hibeleri peşin nakit ödeme şeklinde verilmez; yatırımcı harcamayı kendi yapar ve faturalandırdığı tutarın onaylanan yüzdesini geri alır.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "alisveris-078b7179d7",
+  "agent": "alisveris",
+  "score": 8,
+  "title": "539 TL Değerindeki Deathloop Oyunu Epic Games'te Ücretsiz Oldu",
+  "summary": "Normal değeri 539 TL olan aksiyon ve zaman döngüsü oyunu DEATHLOOP, Epic Games Store yılbaşı kampanyası kapsamında ücretsiz erişime açıldı.",
+  "learn": "Epic Games Store yılbaşı etkinliklerinde her gün tek bir oyunu 24 saatliğine ücretsiz sunar; bu süre içinde kütüphaneye eklenen oyunlar kalıcı olarak oyuncunun olur.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "alisveris-6ca06f089d",
+  "agent": "alisveris",
+  "score": 7,
+  "title": "HBO Max Türkiye Fiyatları Belli Oldu, Hepsiburada Hediyesi Bitti",
+  "summary": "HBO Max paketleri 199,90 TL'den başlayan fiyatlarla satışa çıkarken, Hepsiburada Premium kapsamındaki ücretsiz üyelik 16 Aralık 2026'da sona erdi.",
+  "learn": "Dijital platform iş birliklerinde yıllık abonelik alsanız dahi platform ortaklıkları sona erdiğinde hediye erişim hakkı Premium süreniz bitmeden kesilebilir.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "moda-9c744bd26c",
+  "agent": "moda",
+  "score": 7,
+  "title": "Zara 2027 Kış İndirimi: Mobil İçin 1 Ocak, Mağazalar İçin 2 Ocak Bekleniyor",
+  "summary": "Zara Türkiye'nin 2027 kış sezonu indirimi için mobil ve web kanallarında 1 Ocak 2027, fiziksel mağazalarda ise 2 Ocak 2027 başlangıç tarihleri öne çıkıyor.",
+  "learn": "Küresel perakende markalarında kampanya takvimleri ülkelere göre değişebilir; Avrupa'da Noel sonrası (26 Aralık) başlayan kış indirimleri Türkiye'de Ocak ayının ilk günlerine sarkabilir.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "ekonomi-be40aae910",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "İzmir'de Kentsel Dönüşüme 875 Bin TL Hibe ve Kredi Desteği",
+  "summary": "İzmir'de kentsel dönüşüm kapsamında ilk konut için 875 bin TL hibe ve 875 bin TL kredi, ek konutlar için 1,75 milyon TL'ye kadar kredi Resmi Gazete'de yayımlandı.",
+  "learn": "Kentsel dönüşüm desteklerinde yeni projenin inşaat alanının veya bağımsız bölüm sayısının mevcut yapının 1,5 katını aşması halinde tüm hibe ve kredi hakkı düşer.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "ekonomi-b5d8af1973",
+  "agent": "ekonomi",
+  "score": 7,
+  "title": "Rekabet Kurulu'ndan Franchise Devlerine 27 Firmalık Soruşturma",
+  "summary": "Rekabet Kurulu, yiyecek-içecek sektöründe franchise veren ve bayi satış fiyatını merkezden belirleyen 27 teşebbüs hakkında soruşturma başlattı.",
+  "learn": "Franchise veren ana firmanın bayilere nihai satış fiyatını dayatması ve bunu merkezi yazılımlarla zorunlu kılması, rekabeti kısıtladığı için soruşturma konusudur.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "ekonomi-db24487652",
+  "agent": "ekonomi",
+  "score": 6,
+  "title": "26 Aralık Altın Fiyatları: Gram Altın 6.035 TL, Çeyrek 9.868 TL",
+  "summary": "26 Aralık 2026 itibarıyla küresel piyasalarda ons altın 3.636 dolardan işlem görürken, yurt içinde gram altın 6.035 TL ve çeyrek altın 9.868 TL seviyesinde.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "ekonomi-ec274ba57f",
+  "agent": "ekonomi",
+  "score": 7,
+  "title": "Çiğ Süt Satışında Aracılar Kaldırıldı: Net Fiyatlı Yeni Sözleşme",
+  "summary": "Tarım ve Orman Bakanlığı'nın 20 Aralık'tan itibaren geçerli yeni çiğ süt tip sözleşmeleriyle süt toplayıcıları devre dışı bırakıldı, net fiyat zorunluluğu getirildi.",
+  "learn": "Tarımsal üretim sözleşmelerinde aracıların devre dışı bırakılması ve fiyata net taahhüt konulması, arzın çoğaldığı bahar dönemlerinde üreticinin fiyat baskısıyla mağdur olmasını önler.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "borsa-aac910bd84",
+  "agent": "borsa",
+  "score": 8,
+  "title": "Ford Otomotiv'den 10,77 Milyar TL Nakit Temettü Kararı",
+  "summary": "Ford Otomotiv ortaklarına 10,77 milyar TL nakit kar payı dağıtma kararı alırken, ARDYZ ise temettü ödeme tarihini 30 Aralık 2026 olarak duyurdu.",
+  "learn": "Temettü ödemelerinde hak kazanmak için hisse senedinin nakit kar payı dağıtım tarihinden bir iş günü önce portföyde bulunması gerekir.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "borsa-a80ae83d77",
+  "agent": "borsa",
+  "score": 6,
+  "title": "Bitcoin 2 haftanın zirvesinde: Fiyat 50 bin dolara dayandı",
+  "summary": "Teknoloji hisselerindeki toparlanma ve kuantum endişelerinin azalmasıyla Bitcoin yeniden 50 bin dolar sınırına yaklaştı.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "dunya-715af84f32",
+  "agent": "dunya",
+  "score": 8,
+  "title": "Finlandiya Rus füzesini vurdu: NATO doğu kanadını güçlendiriyor",
+  "summary": "Finlandiya hava sahasını ihlal eden patlayıcı yüklü Rus seyir füzesi düşürüldü; Cumhurbaşkanı Stubb olayı çok ciddi olarak niteledi, NATO alarm verdi.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "dunya-6adb904ccb",
+  "agent": "dunya",
+  "score": 7,
+  "title": "İsrail'den Hamas'a silahsızlanma şartı: 15 Nisan 2027 son tarih",
+  "summary": "İsrail basını, hükümetin Hamas'ın silahsızlandırılması için Barış Kurulu'na 15 Nisan 2027 tarihini sunduğunu ve şart sağlanmazsa operasyonların süreceğini bildirdi.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "siber-9e18bc6258",
+  "agent": "siber",
+  "score": 9,
+  "title": "KVKK açıkladı: Beykent Üniversitesi, EVE Online ve StarPay'de sızıntı",
+  "summary": "KVKK; Beykent Üniversitesi, EVE Online, StarPay (Loop Ödeme) ve LR Health kullanıcılarını etkileyen peş peşe veri ihlali bildirimleri yayımladı.",
+  "learn": "Dijital cüzdan ihlallerinde şifreler sızmasa bile işlem geçmişi ve bakiye bilgilerinin ele geçirilmesi, oltalama (phishing) saldırılarında hedeflenmiş dolandırıcılık için doğrudan kullanılır.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "siber-506ce1bbcf",
+  "agent": "siber",
+  "score": 8,
+  "title": "Samsung Türkiye'de 55 Galaxy modeli için güvenlik güncellemesi",
+  "summary": "Samsung, Türkiye'deki 38 telefon ve 17 tablet modeline Google kaynaklı 49 ve Samsung'a özgü 48 açığı kapatan Aralık 2026 güncellemesini dağıtıyor.",
+  "learn": "Güvenlik yamaları yeni arayüz özellikleri getirmez; kritik çekirdek açıklarını kapatarak sıfır gün (zero-day) istismarlarının cihazda çalışmasını engeller.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "siber-e8df98bd6c",
+  "agent": "siber",
+  "score": 7,
+  "title": "Yapay zeka destekli siber saldırılar arttı: Apple'a fidye şantajı",
+  "summary": "Kasım ayında fidye yazılımı vakaları %54 artarken, SafePay çetesi Apple'ın 14 Ocak 2027'ye kadar fidye ödememesi durumunda gizli ürün belgelerini sızdırmakla tehdit ediyor.",
+  "learn": "Fidye çeteleri verileri şifrelemenin ötesine geçerek sızdırma (data exfiltration) taktiği uygular; veriler yedeklenmiş olsa bile ifşa şantajıyla şirketler baskı altına alınır.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "teknoloji-8642a3afaa",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "Lossless Scaling LSFG 4 Yayınlandı: Yeni Kare Üretme Modeli",
+  "summary": "Lossless Scaling LSFG 4 çıktı; büyük kamera hareketlerini daha iyi tanıyor, hayalet görüntüyü azaltıyor ve daha az ekran kartı gücü harcıyor.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "bilim-b7c0b10250",
+  "agent": "bilim",
+  "score": 9,
+  "title": "Ötegezegenden ilk kez doğrudan radyo sinyali alındı",
+  "summary": "Gökbilimciler Güneş Sistemi dışındaki bir gezegenden kaynaklanan radyo dalgalarını ilk kez doğrudan tespit etti.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "gundem-2703bdc3b7",
+  "agent": "gundem",
+  "score": 9,
+  "title": "Starbucks, Burger King ve Simit Sarayı'na Rekabet Soruşturması",
+  "summary": "Rekabet Kurumu, aralarında Starbucks, Burger King, Simit Sarayı ve Tavuk Dünyası'nın da bulunduğu 27 restoran ve kahve zinciri hakkında soruşturma başlattı.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "gundem-9d27c24d2b",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Garanti BBVA Aralık 2026 Emekli Promosyon Tutarları",
+  "summary": "Garanti BBVA, 1-31 Aralık 2026 tarihleri arasında maaşını taşıyan SGK emeklilerine 15.000 TL'ye varan nakit promosyon ve ek bonus fırsatları sunuyor.",
+  "learn": "Banka promosyonlarında 3 yıllık taahhüt süresi, ilk ödemenin müşteri hesabına aktarıldığı gün başlar ve süre bitmeden değişiklik yapılması durumunda kalan sürenin cayma bedeli kesilir.",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "gundem-eab6cde89e",
+  "agent": "gundem",
+  "score": 7,
+  "title": "Para Piyasası Fonlarından 22,4 Milyar TL Çıktı",
+  "summary": "Yatırımcıların gözdesi para piyasası fonlarından kısa sürede milyarlarca liralık çıkış yaşanırken, yatırım fonlarındaki hareketlilik gündem yarattı.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "gundem-dac324b8b7",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Kocaeli'deki Kuyumcuda Sahte Altın ve Vurgun İddiası",
+  "summary": "Kocaeli'nin Gölcük ilçesindeki bir kuyumcuda vitrin dolusu sahte altın olduğu iddiası ve yüzlerce milyonluk vurgun iddiaları arama motorlarında zirveye çıktı.",
+  "learn": "",
+  "at": "2026-12-26T14:58:01.398716+03:00"
  }
 ]
