@@ -159,6 +159,41 @@
     "olay": "Marie Curie ve Pierre Curie, radyumu keşfettiklerini ilan ettiler.",
     "neden": "Bu keşif, modern nükleer fizik ve tıp alanında çığır açarak kanser tedavisinden enerji üretimine kadar insanlık tarihini kökten değiştiren bilimsel devrimlerin kapısını araladı."
    }
+  },
+  "2026-12-27": {
+   "soz": {
+    "metin": "İlim kendin bilmektir.",
+    "sahibi": "Yunus Emre",
+    "eser": "Risaletü'n-Nushiyye"
+   },
+   "felsefe": {
+    "dusunur": "Farabi",
+    "fikir": "Erdemli Toplum ve Mutluluk",
+    "aciklama": "Farabi'ye göre insanın varoluş gayesi en üst düzey mutluluğa ulaşmaktır ve bu ancak bilgi, erdem ile toplumsal yardımlaşma sayesinde mümkündür. Bilgisizlik eksikliktir; erdemli bireylerden oluşan bir toplum ise hem bireysel huzuru hem de adil düzeni kurar. Akıl ve ahlak el ele vermediği sürece gerçek bir kalkınmadan söz edilemez.",
+    "hayata": "Bugün kişisel gelişimine yatırım yaparken çevrendeki insanların da öğrenmesine destek ol."
+   },
+   "merak": {
+    "baslik": "Ötegezegenden Alınan İlk Doğrudan Radyo Sinyali",
+    "metin": "Gökbilimciler, dünyaya yaklaşık 20 ışıkyılı uzaklıktaki bir ötegezegenden ilk kez doğrudan bir radyo sinyali aldılar. Bu sinyal, gezegenin kendi yıldızıyla olan güçlü manyetik etkileşimleri sayesinde uzaya yayılıyor. Karşılaştırma yapmak gerekirse, bu tür sinyaller galaktik gürültünün arasında iğne aramak gibidir ve ötegezegenlerin manyetik alanlarını incelememize devrim niteliğinde kapılar aralar."
+   },
+   "bilgi": {
+    "baslik": "Asgari Ücret Artışı ve Bağ-Kur Primlerine Etkisi",
+    "metin": "Yeni asgari ücretin 36.521 TL olarak belirlenmesi, çalışanların eline geçecek net tutarı artırırken işveren maliyetlerini ve bireysel borçlanma primlerini de doğrudan yukarı çekti. Örneğin, isteğe bağlı sigorta veya doğum/askerlik borçlanması gibi prim ödemeleri asgari ücret artış oranında zamlanır. Brüt asgari ücret üzerinden hesaplanan bu kalemler, cebinizden çıkacak aylık en düşük prim tutarını doğrudan etkiler. Bu nedenle yıl sonu bütçenizi yaparken borçlanma hamlelerinizi yeni tarifeye göre gözden geçirmelisiniz.",
+    "ornek": "Brüt asgari ücret üzerinden hesaplanan günlük prim borçlanması tutarı, yeni asgari ücret artışıyla birlikte yaklaşık yüzde 30 oranında zamlanmıştır."
+   },
+   "terim": {
+    "kelime": "Stopaj",
+    "anlam": "Gelir veya kazanç sahibine ödenme aşamasında, verginin kaynakta kesilerek doğrudan devlet adına ödenmesidir."
+   },
+   "taktik": {
+    "baslik": "Kredi Kartı Puanı ve Aidat Kontrolü",
+    "metin": "Yılın son günlerine girerken bankaların kart aidat politikalarını ve biriken puanlarınızı kontrol edin. Aidatsız kart sunmayan bankaların yasal yükümlülüklerini hatırlayın ve kartınızda biriken puanların 31 Aralık'ta silinme riskine karşı bugün harcama yaparak değerlendirin."
+   },
+   "tarihte": {
+    "yil": "1919",
+    "olay": "Mustafa Kemal Paşa ve Heyet-i Temsiliye üyelerinin Sivas'tan Ankara'ya gelmesi.",
+    "neden": "Ankara, Millî Mücadele'nin idare merkezi ve stratejik karargâhı haline getirilmiştir."
+   }
   }
  }
 }

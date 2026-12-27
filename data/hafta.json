@@ -853,5 +853,311 @@
   "summary": "Kocaeli'nin Gölcük ilçesindeki bir kuyumcuda vitrin dolusu sahte altın olduğu iddiası ve yüzlerce milyonluk vurgun iddiaları arama motorlarında zirveye çıktı.",
   "learn": "",
   "at": "2026-12-26T14:58:01.398716+03:00"
+ },
+ {
+  "id": "kazan-a93ed2082b",
+  "agent": "kazan",
+  "score": 6,
+  "title": "Özel okullardan yüzlerce öğrenciye Ocak ayında burs sınavı",
+  "summary": "İhlas Koleji ve Denizli Çözüm Koleji, Ocak 2027'de 4-11. sınıf öğrencilerine yönelik yüzde 100'e varan burs sınavları düzenliyor.",
+  "learn": "Özel okulların düzenlediği bursluluk sınavları sadece indirim kazandırmaz; aynı zamanda öğrencilerin ülke genelindeki akademik sıralarını ve eksik konularını görmeleri için erken bir prova niteliği taşır.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "ekonomi-6d588acd97",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "Halkbank'tan esnafa 11 ayda 194 milyar TL kredi desteği",
+  "summary": "Ticaret Bakanı Ömer Bolat, yılın ilk 11 ayında Halkbank'ın 211 bin esnafa toplam 194 milyar lira finansman sağladığını açıkladı.",
+  "learn": "Esnaf ve sanatkarlara sağlanan finansal destekler, Ticaret Bakanlığı, TESK, TESKOMB ve Halkbank arasındaki yakın koordinasyon ve stratejik belgeler çerçevesinde yürütülüyor.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "borsa-be1a050a91",
+  "agent": "borsa",
+  "score": 8,
+  "title": "İş Bankası (ISCTR) Zirvede: 9 Hissenin Kısıtlaması Kalkıyor",
+  "summary": "Borsa İstanbul'da 9 hissenin kısıtlaması kalkarken, İş Bankası haftalık bazda zirvede yer aldı.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "dunya-d59924c9e4",
+  "agent": "dunya",
+  "score": 8,
+  "title": "Noel ateşkesi bitti: Rusya Kiev'e füze yağdırdı",
+  "summary": "Rusya ile Ukrayna arasında ilan edilen 48 saatlik Noel ateşkesi sona erdi; Rus ordusu başkent Kiev dahil 10 bölgeyi yeniden hedef aldı.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "dunya-a91af745c2",
+  "agent": "dunya",
+  "score": 6,
+  "title": "Endonezya'dan S-400 iddiasına yalanlama",
+  "summary": "Endonezya Dışişleri Bakanlığı, Türkiye'den Rus yapımı S-400 hava savunma sistemlerini satın alacakları yönündeki haberleri resmi olarak yalanladı.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "teknoloji-71d55e1314",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Paribu'dan siber saldırı açıklaması: Çalışanın oturum çerezi çalındı",
+  "summary": "Paribu ön bulgu raporuna göre bir çalışanın GitHub oturum çerezi ele geçirilerek canlı ortama sızıldı. Kayıp varlıkların yarısından fazlası şirket kaynaklarıyla karşılandı.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "teknoloji-6d893ac42f",
+  "agent": "teknoloji",
+  "score": 6,
+  "title": "BYD T5 tanıtıldı: 15 dakikada şarj ve 800 bin km menzil güvencesi",
+  "summary": "Shenzhen'de tanıtılan hafif ticari araç BYD T5, 1.000V mimari ve ikinci nesil Blade bataryasıyla 15 dakikada şarj olup 800 bin km güvence sunuyor.",
+  "learn": "1.000 voltluk elektrik mimarileri, kabloların aşırı ısınmasını engeller ve çok daha yüksek amper iletilmesine imkan tanıyarak ağır ticari araçların bile binek araçlar kadar hızlı şarj olmasını sağlar.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "bilim-0ac7683ed7",
+  "agent": "bilim",
+  "score": 7,
+  "title": "Yaban Mersini Tüketimi Beyin Kan Akışını Yüzde 7 Artırdı",
+  "summary": "Üç ay boyunca düzenli yaban mersini tüketiminin beyin kan akışını yüzde 7 oranında artırdığı bilimsel olarak kanıtlandı.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "bilim-12eeda71a1",
+  "agent": "bilim",
+  "score": 8,
+  "title": "Çin'in Çang'ı 7 Aracı Ay'ın Güney Kutbu İçin 2027'de Fırlatılacak",
+  "summary": "Çin Ulusal Uzay İdaresi, su kristalleri arayacak Çang'ı 7 aracını uygun koşul oluşmadığı için ertelenen fırlatışla 2027'de uzaya gönderecek.",
+  "learn": "Ay'ın güney kutbu, Güneş ışığı almayan derin kraterlerinde barındırdığı su buzu ve kristaller nedeniyle hem insanlı üsler için hayatidir hem de roket yakıtı üretimine yarayabilecek hidrojen kaynağı sunar.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "gundem-736b44e953",
+  "agent": "gundem",
+  "score": 9,
+  "title": "İzmir'de kentsel dönüşüm için 'Yarısı Bizden' kampanyası başladı",
+  "summary": "İzmir'de evini yenilemek isteyenler için başlatılan Yarısı Bizden kampanyası ile maliyetin yarısı devlet tarafından karşılanacak ve uzun vadeli ödeme kolaylığı sunulacak.",
+  "learn": "Kentsel dönüşümde devlet destekli hibe ve kredi modelleri, riskli yapıların maliyet yükünü azaltarak dönüşüm sürecini hızlandırmayı amaçlar.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "gundem-7502bb7ae9",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Yapay zeka modellerini kandırıp 400 milyon dolar çaldılar",
+  "summary": "Amerika'da Gemini ve ChatGPT gibi yapay zeka sistemleri hedef alınarak gerçekleştirilen siber operasyonda 400 milyon dolar vurgun yapıldı.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "ucus-e8c49e3b23",
+  "agent": "ucus",
+  "score": 8,
+  "title": "THY'den ABD-İstanbul Uçuşlarında %30 Mil İndirimi",
+  "summary": "THY, Miles&Smiles üyelerine özel Dallas, Detroit, Houston ve Seattle-İstanbul arası ekonomi sınıfı ödül biletlerini 40 bin yerine 28 bin mille sunuyor.",
+  "learn": "Ödül biletlerde promosyon sınıfları sınırlı kontenjana sahip olduğundan mil indirimlerinden yararlanabilmek için erken rezervasyon yapmak kritiktir.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "ucus-4495edaabd",
+  "agent": "ucus",
+  "score": 7,
+  "title": "Ryanair 20 Milyon Koltuğu 39,99 Eurodan Satışa Çıkardı",
+  "summary": "Ryanair, 2027 yılı seyahatleri için 235'ten fazla destinasyondaki 20 milyondan fazla koltuğu 39,99 eurodan başlayan fiyatlarla 4 Ocak'a kadar satışa sundu.",
+  "learn": "Düşük maliyetli hava yolları temel bilet fiyatını düşük tutup bagaj ve koltuk seçimi gibi ek hizmetleri ayrıştırarak sattığı 'unbundling' modeliyle çalışır.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "kazan-df46b44ec3",
+  "agent": "kazan",
+  "score": 7,
+  "title": "ON Dijital'de Davet Koduyla Kaydolanlara 500 TL Nakit Ödül",
+  "summary": "ON Dijital'e 31 Aralık 2026'ya kadar davet koduyla üye olup hesap hareketi yapan yeni müşteriler ve davet edenler 500'er TL nakit ödül kazanıyor.",
+  "learn": "Arkadaşını getir kampanyalarında nakit ödülün hesaba yatması için sadece üyelik açmak yetmez; genellikle ilk harcama veya vadesiz hesap hareketi şartı aranır.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "moda-f2b12e95f2",
+  "agent": "moda",
+  "score": 8,
+  "title": "Decathlon Yıl Sonu İndirimi: Seçili Ürünlerde %56'ya Varan Fırsat",
+  "summary": "Decathlon yıl sonu kampanyasında Adidas, Asics ve Quechua gibi markaların spor ürünlerinde %56'ya varan indirimler ve 2.000 TL'ye varan avantajlar sunuyor.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "moda-bce04e297c",
+  "agent": "moda",
+  "score": 8,
+  "title": "Boyner'de Kartlara Özel 1.000 TL İndirim ve 750 TL Bonus Fırsatı",
+  "summary": "Boyner'de 31 Aralık'a kadar geçerli kampanyayla 5.000 TL üzeri alışverişlerde 1.000 TL'ye varan kart indirimi ve GarantiPay ile 750 TL bonus kazanma şansı sunuluyor.",
+  "learn": "Anında indirimler toplam faturayı doğrudan düşürürken, kazanılan bonuslar bir sonraki harcamada kullanılma zorunluluğu ve son kullanım tarihi kısıtı taşır.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "ekonomi-3fe13e0554",
+  "agent": "ekonomi",
+  "score": 9,
+  "title": "Asgari ücret 36.521 TL oldu: Bağ-Kur ve borçlanma primleri yükseliyor",
+  "summary": "2027 yılı asgari ücreti 36 bin 521 TL olarak belirlendi; yeni ücretle birlikte Bağ-Kur ve askerlik/doğum borçlanma tutarları artacak.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "ekonomi-2d8305241b",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "2B Arazilerinde 5 Milyon Hak Sahibinin Tapu Engeli Kaldırıldı",
+  "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 2026'da 57 bin 798 kişiyi daha tapusuna kavuşturarak 2B arazilerinde toplam 5 milyon vatandaşın tapu engelini çözdü.",
+  "learn": "2B arazisi terimi, Orman Kanunu'nun 2. maddesinin B fıkrasından gelir ve 31 Aralık 1981 öncesinde bilimsel olarak orman niteliğini kaybetmiş arazilerin Hazine adına tescil edilip kullanıcılarına satılması sürecini ifade eder.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "ekonomi-7493148ffc",
+  "agent": "ekonomi",
+  "score": 7,
+  "title": "EPDK 2027 Elektrik Serbest Tüketici Limitini 300 kWh'e Düşürdü",
+  "summary": "EPDK kararıyla 2026'da 500 kWh olan yıllık elektrik serbest tüketici limiti 2027 yılı için 300 kilovatsaate düşürülerek kapsam genişletildi.",
+  "learn": "Serbest tüketici limitini aşan aboneler, elektrik dağıtım şirketine bağımlı kalmayıp farklı tedarikçilerle ikili anlaşma yaparak daha uygun fiyata elektrik satın alma hakkına kavuşur.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "borsa-a63698eca1",
+  "agent": "borsa",
+  "score": 9,
+  "title": "Banka Hisselerinde Hareket: HALKB %11 Yükseldi, ISCTR'ye Dev Alım",
+  "summary": "Banka hisseleri haftayı %7,1 yükselişle kapatırken HALKB %11 prim yaptı. BofA ve kurumsal yatırımcılar ISCTR ve AKBNK paylarında yüklü alımlar gerçekleştirdi.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "borsa-bae33216d6",
+  "agent": "borsa",
+  "score": 8,
+  "title": "THYAO'da Bedelsiz Potansiyeli %82.155 Seviyesine Ulaştı",
+  "summary": "13 yıldır bedelsiz sermaye artırımı yapmayan Türk Hava Yolları'nın özkaynakları 1,135 trilyon TL'ye çıkarak rekor bedelsiz potansiyeli oluşturdu.",
+  "learn": "Bedelsiz sermaye artırımında şirket özkaynaklarından sermayeye ekleme yapar; bu işlem şirketin piyasa değerini doğrudan artırmaz, sadece hisse adedini çoğaltarak fiyatı aynı oranda böler.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "borsa-7014b68e93",
+  "agent": "borsa",
+  "score": 8,
+  "title": "Yarın İki Şirket Temettü Ödeyecek: MEDTR ve ARDYZ",
+  "summary": "Meditera ve ARD Grup Bilişim, 2026 yılının son haftasında kar payı dağıtımını yarın hesaplara aktararak tamamlayacak.",
+  "learn": "Temettü ödemesi hak kazanım tarihinden (T+2 takas kuralı nedeniyle) önce hisseyi elinde bulunduran yatırımcıların hesaplarına nakit olarak yansıtılır.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "borsa-98ee74a3c7",
+  "agent": "borsa",
+  "score": 8,
+  "title": "MKK Duyurdu: Üç Şirket Borçlanma Aracı Ödemesini Yapamadı",
+  "summary": "Bulls Yatırım, Kayatur Filo ve Uşak Seramik 25 Aralık tarihli borçlanma aracı ödemeleri için gerekli tutarları MKK'ye aktarmadı.",
+  "learn": "Borçlanma araçlarında itfa ve kupon ödemelerinin MKK'ye zamanında aktarılamaması, şirketlerin likidite sıkıntısı yaşadığının ve temerrüde düştüğünün resmi göstergesidir.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "borsa-7f361c9289",
+  "agent": "borsa",
+  "score": 7,
+  "title": "Borsa İstanbul Yılbaşı Takvimi: 1 Ocak'ta İşlem Yapılmayacak",
+  "summary": "31 Aralık'ta tam gün açık olacak Borsa İstanbul, 1 Ocak 2027 resmi tatili nedeniyle kapalı kalacak ve takas süreleri uzayacak.",
+  "learn": "Borsa İstanbul'da T+2 olarak uygulanan takas süresinin hesabına resmi tatiller ve hafta sonları dahil edilmez; bu nedenle yılbaşı gibi tatillerde nakde erişim süresi uzar.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "dunya-b3a5fa56cf",
+  "agent": "dunya",
+  "score": 6,
+  "title": "İran: ABD ile ateşkes konusunda ciddi bir müzakere yok",
+  "summary": "İran Dışişleri Bakanı Abbas Arakçi, ABD'nin askeri eylemlerden sonuç alamadığı için yaptırımlara yöneldiğini ve şu an ciddi bir ateşkes müzakeresi olmadığını açıkladı.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "siber-a6be783a49",
+  "agent": "siber",
+  "score": 8,
+  "title": "Kripto devi Coinbase'e siber saldırı: Şirket fonları hedef alındı",
+  "summary": "Coinbase platformundaki bir yazılım hatasından yararlanan korsanlar şirket fonlarından nakit çaldı, müşteri varlıkları etkilenmedi.",
+  "learn": "Sıfır gün (zero-day) açıklar, yazılım geliştiricilerin henüz haberdar olmadığı ve dolayısıyla yama bulunmayan güvenlik açıklarıdır; bu yüzden tespit edildiklerinde anında müdahale gerektirir.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "siber-b7ebc668e6",
+  "agent": "siber",
+  "score": 7,
+  "title": "Chrome ve Edge şifrelerini hedefleyen yeni Lazarus zararlısı",
+  "summary": "Kuzey Kore bağlantılı Lazarus grubu, tarayıcılarda kayıtlı şifreleri çözebilen güncellenmiş BLINDINGCAN zararlısını devreye soktu.",
+  "learn": "Arka kapı (backdoor), normal kimlik doğrulama mekanizmalarını atlayarak bir sisteme gizli ve sürekli uzaktan erişim sağlamak için tasarlanmış kötü amaçlı yazılım bileşenidir.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "teknoloji-6712e6bfa0",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Coinbase'de yazılım hatası: Nakit varlığın bir bölümü çalındı",
+  "summary": "ABD merkezli kripto para borsası Coinbase, para yatırma işlemlerindeki bir yazılım açığının kötüye kullanılmasıyla nakit varlığının küçük bir kısmını kaybetti.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "teknoloji-db78d42a53",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Kuzey Koreli hackerlar yapay zeka araçlarını hedefte kullanıyor",
+  "summary": "Güvenlik raporlarına göre Kuzey Koreli hackerlar, 1400'den fazla kişiyi etkileyen saldırılarda Google, Anthropic, OpenAI ve xAI modellerini kötüye kullandı.",
+  "learn": "Yapay zeka destekli siber saldırılar (AOF) genellikle üretime geçilmemiş test, geliştirme ve kalite güvence ortamlarını hedefler; çünkü bu alanlar ana sistemlere kıyasla daha zayıf izleme ve erişim kontrolüne sahiptir.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "bilim-f91d46bf9f",
+  "agent": "bilim",
+  "score": 8,
+  "title": "Levent Alpöge yapay zeka ile Riemann hipotezi için kanıt duyurdu",
+  "summary": "Türk asıllı matematikçi Levent Alpöge, 20 Kasım'da web sitesinde yayınladığı dört sayfalık açıklama ile yapay zeka destekli bir Riemann hipotezi kanıtı sundu.",
+  "learn": "Riemann hipotezi, asal sayıların sayı doğrusunda nasıl dağıldığını tahmin etmeyi sağlar; hipoteze göre zeta fonksiyonunun sıfırlarının tümü dikey bir doğru üzerindedir.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "bilim-b8ebb2c116",
+  "agent": "bilim",
+  "score": 7,
+  "title": "Makine öğrenimi ile dışkı örneklerinden kolorektal kanser tespiti",
+  "summary": "Cenevre Üniversitesi araştırmacıları, dışkı örneklerindeki bağırsak bakterilerini inceleyerek kolorektal kanser tespiti için makine öğrenimi tabanlı bir yöntem geliştirdi.",
+  "learn": "Aynı bakteri türüne ait alt gruplar bile genetik olarak farklı işlevler görebilir; bazıları kanser gelişimine katkıda bulunurken bazıları etkisiz kalabilir.",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "gundem-8c240a639b",
+  "agent": "gundem",
+  "score": 9,
+  "title": "Mevduat faizinde yıl sonu yarışı: Oranlar %45'e dayandı",
+  "summary": "Bankalarda yıl sonu mevduat yarışı hızlandı ve 1 milyon liranın faiz getirisi ile güncel oranlar netleşti.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "gundem-7fcac5b0a9",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Euro ve dolar paritesi: 2027 beklentileri netleşti",
+  "summary": "Euro, 2026 yılında dolar karşısında değer kaybetti; küresel bankaların 2027 parite tahminleri açıklandı.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "gundem-30389ed1f0",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Melissa Vargas 2026'nın en iyi kadın voleybolcusu seçildi",
+  "summary": "Milli voleybolcu Melissa Vargas, uluslararası alanda yılın en iyi oyuncusu unvanını kazandı.",
+  "learn": "",
+  "at": "2026-12-27T15:05:01.529082+03:00"
  }
 ]
