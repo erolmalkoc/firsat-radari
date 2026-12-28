@@ -194,6 +194,41 @@
     "olay": "Mustafa Kemal Paşa ve Heyet-i Temsiliye üyelerinin Sivas'tan Ankara'ya gelmesi.",
     "neden": "Ankara, Millî Mücadele'nin idare merkezi ve stratejik karargâhı haline getirilmiştir."
    }
+  },
+  "2026-12-28": {
+   "soz": {
+    "metin": "İki şey aklımı sürekli hayranlıkla dolduruyor: Üzerimdeki yıldızlı gökyüzü ve içimdeki ahlak yasası.",
+    "sahibi": "Immanuel Kant",
+    "eser": "Pratik Aklın Eleştirisi"
+   },
+   "felsefe": {
+    "dusunur": "Sokrates",
+    "fikir": "Sorgulanmamış Yaşam Yaşamaya Değer Değildir",
+    "aciklama": "Sokrates, insan hayatının ezbere kabullerle değil, akıl ve sürekli sorgulama yoluyla anlam kazanacağını savunur. Ona göre erdem, bilgiden gelir ve insan neyi bilmediğini fark ettiği an öğrenmeye başlar. Hayatın derinliği, ezberlerimizi bozma cesaretimizle ölçülür.",
+    "hayata": "Bugün aldığın finansal veya kişisel bir kararın arkasındaki 'gerçek nedeni' sorgula; başkaları öyle söylediği için mi yapıyorsun?"
+   },
+   "merak": {
+    "baslik": "Galileo'nun Yıldız Sandığı Gezegen: Neptün",
+    "metin": "Galileo Galilei, 1612 yılında teleskobuyla gökyüzünü incelerken Neptün'ü gözlemleyen ilk insan oldu; ancak onu yavaş hareket eden bir sabit yıldız olarak kaydetti. Neptün, Güneş etrafındaki bir tam turunu yaklaşık 165 Dünya yılında tamamlar. Yani Galileo'nun onu gördüğü andan itibaren Neptün henüz bir turunu bile tamamlamamıştır."
+   },
+   "bilgi": {
+    "baslik": "Faizsiz Kredi Kampanyalarını Okuryazar Gibi Kullanmak",
+    "metin": "Bankaların yıl sonuna özel sunduğu sıfır faizli nakit avanslar ve krediler, doğru yönetildiğinde nakit akışını rahatlatır. Ancak burada dikkat edilmesi gereken en önemli unsur, ek masraflar ve geri ödeme disiplinidir. Kredi kartı üzerinden çekilen faizsiz taksitli avanslar, genellikle nakit avans komisyonu veya sigorta gibi gizli maliyetler içerebilir. Parayı kullanırken vade sonundaki tek seferlik ödeme yükümlülüğünü bütçenize göre planlamalısınız.",
+    "ornek": "Örneğin, bankadan çekilen 20 bin TL'lik 6 ay vadeli sıfır faizli kredide, eğer varsa kesilen 200 TL'lik dosya veya sigorta masrafını dikkate almalısınız. Parayı vadesi gelene kadar %45 faiz veren bir likit fonda tutarsanız, anapara taksitlerini öderken küçük bir faiz getirisi de elde edebilirsiniz."
+   },
+   "terim": {
+    "kelime": "Likidite",
+    "anlam": "Bir varlığın değer kaybetmeden nakde çevrilebilme kolaylığı ve hızıdır."
+   },
+   "taktik": {
+    "baslik": "Yıl Bitmeden Kredi Kartı Puanı Denetimi",
+    "metin": "Yılın son günlerinde banka kartınızda ve mobil uygulamalarınızda biriken ama kullanılmayan puanlar silinebilir. Bugün bankanızın mobil uygulamasını açarak 'Puanlarım' veya 'Mil' sekmesini kontrol edin, silinmek üzere olan puanlarınızı akaryakıt, market veya kafe harcamalarınızda anında değerlendirin."
+   },
+   "tarihte": {
+    "yil": "1895",
+    "olay": "Lumière kardeşler, Paris'te Boulevard des Capucines'deki Grand Café'de izleyiciden ücret alınan ilk gösterimlerini yaparak dünyanın ilk gerçek sinema gösterisini gerçekleştirmiş oldular.",
+    "neden": "Bu gösterim, sadece sinema sanatının doğuşunu simgelemekle kalmamış, aynı zamanda eğlencenin endüstrileşip küresel bir ekonomik sektöre dönüşmesinin de ilk adımı olmuştur."
+   }
   }
  }
 }

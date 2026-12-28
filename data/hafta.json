@@ -1159,5 +1159,347 @@
   "summary": "Milli voleybolcu Melissa Vargas, uluslararası alanda yılın en iyi oyuncusu unvanını kazandı.",
   "learn": "",
   "at": "2026-12-27T15:05:01.529082+03:00"
+ },
+ {
+  "id": "ucus-d05602dd86",
+  "agent": "ucus",
+  "score": 6,
+  "title": "THY'den Tokyo, Singapur ve Uzak Rotalarda Kış Fırsatları",
+  "summary": "THY; Tokyo, Singapur, Hong Kong, Hanoi ve Melbourne uçuşlarında bilet fırsatları sunarken Economy biletler için Business Upgrade imkanını hatırlattı.",
+  "learn": "Ücretli kabin yükseltmelerde (Business Upgrade) koltuk konforu artsa da bagaj hakkı, lounge erişimi ve mil kazanımı ilk satın alınan bilet sınıfının kurallarına tabi kalmaya devam eder.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "banka-947f83c447",
+  "agent": "banka",
+  "score": 7,
+  "title": "İzmir'de Yarısı Bizden Kampanyası: 1,87 Milyon TL Dönüşüm Desteği",
+  "summary": "İzmir'de kentsel dönüşüm kapsamındaki konut sahiplerine 875 bin TL hibe ve 875 bin TL kredi olmak üzere toplam 1 milyon 875 bin TL destek verilecek.",
+  "learn": "Kentsel dönüşümde devlet destekleri hibe ve kredi olarak ikiye ayrılır; hibe geri ödemesiz nakit desteğiyken kredi kısmı uygun koşullu geri ödemeli finansman sağlar.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "borsa-b085738ee6",
+  "agent": "borsa",
+  "score": 7,
+  "title": "Borsada 12 şirket geri alım yaptı",
+  "summary": "Borsa İstanbul'daki fon kaynaklı sert düşüşün ardından şirketler hisselerindeki satış baskısını azaltmak için geri alım programı açıkladı.",
+  "learn": "Şirketlerin hisse geri alım programı açıklaması, piyasa değerinin altında işlem gören payları destekleyerek yatırımcılara güven verme amacı taşır.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "dunya-40ef4debdd",
+  "agent": "dunya",
+  "score": 6,
+  "title": "Çin, ABD'nin ticaret engellerine yönelik iki soruşturmasını tamamladı",
+  "summary": "Çin Ticaret Bakanlığı, ABD'nin 301. Madde soruşturmalarına karşı başlattığı iki ayrı soruşturmayı sonuçlandırdığını duyurdu.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "dunya-be218921a3",
+  "agent": "dunya",
+  "score": 6,
+  "title": "İsrail'de Netanyahu yanlısı protestolarda çatışma: 31 polis yaralandı",
+  "summary": "Eski Başbakan Netanyahu'nun çağrısıyla sokağa çıkan destekçilerinin Tel Aviv'de ana otoyolu kapatmasıyla çıkan olaylarda 31 polis yaralandı.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "teknoloji-21132a9113",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "Nvidia RTX 3060 kartlardaki yapay zeka hesaplama sınırı kaldırıldı",
+  "summary": "Açık kaynaklı gpu-unlock aracı, GeForce kartlardaki Tensor çekirdeği sınırını kaldırarak RTX 3060'ın yapay zeka hesaplamalarında yüzde 87 hızlanmasını sağlıyor.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "teknoloji-0af6bb54f6",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "SK hynix yeni nesil yapay zeka bellek çipi HBM4E üretiminde",
+  "summary": "SK Hynix, yapay zeka sistemleri için sekiz katmanlı mimari ve 32 GB kapasiteye sahip HBM4E bellek çiplerinin seri üretimine planlanandan erken başladı.",
+  "learn": "Yüksek bant genişlikli bellekler (HBM), işlemciler ile bellek arasındaki veri darboğazını aşmak için çipleri alt alta (katmanlı mimari) dikey olarak bağlar; bu sayede veri iletim yolu devasa ölçüde genişler.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "teknoloji-b04ec5fd91",
+  "agent": "teknoloji",
+  "score": 6,
+  "title": "Android telefonda Windows 11 programları çalıştırma imkanı sunuldu",
+  "summary": "Açık kaynaklı PocketNT uygulaması, Intel ve AMD işlemciler için yazılan programların Windows 11 çeviricisiyle Android telefonlarda açılmasına olanak tanıyor.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "bilim-a000820531",
+  "agent": "bilim",
+  "score": 8,
+  "title": "Yutulabilen Spagetti Batarya Kalp Pilini Çalıştırdı",
+  "summary": "Bilim insanları, 17 Aralık'ta Science dergisinde yayımlanan çalışmayla sıçan ve domuzlarda test edilen yutulabilir spagetti batarya geliştirdi.",
+  "learn": "Yıllarca yetecek büyük bir pili vücuda ameliyatla yerleştirmek yerine, düzenli yutulan küçük pillerin sindirim yoluyla yenilenmesi fikri biyolojik sistemlerden ilham alır.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "gundem-a7bd0e5523",
+  "agent": "gundem",
+  "score": 7,
+  "title": "Resmi Gazete: 9 kişi ve 11 kuruluşun mal varlığı donduruldu",
+  "summary": "Hazine ve Maliye Bakanlığı kararıyla, FETÖ, DHKP/C ve DEAŞ bağlantılı 9 gerçek ile 11 tüzel kişinin mal varlığı donduruldu, 11 kişinin kararı kaldırıldı.",
+  "learn": "Mal varlığı dondurma kararları, terörizmin finansmanı suçunu işledikleri hususunda makul sebeplerin varlığına dayanılarak Hazine ve Maliye Bakanlığı tarafından alınır ve Resmi Gazete'de yayımlanır.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "gundem-a97a5eb7b3",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Teoman'dan asgari ücret açıklaması",
+  "summary": "Sanatçı Teoman'ın asgari ücret üzerine yaptığı açıklamalar sosyal medyada ve haber sitelerinde en çok konuşulanlar arasında yer aldı.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "banka-b0ec26e848",
+  "agent": "banka",
+  "score": 6,
+  "title": "Konut Kredisi Faizleri Yüzde 41.44'e Yükseldi",
+  "summary": "TL bazlı konut kredisi faizleri %41.44'e çıkarken, 2 milyon TL kredi için VakıfBank 60 ay vadede %2.84 faiz oranı sundu.",
+  "learn": "BDDK düzenlemelerine göre konut kredisinde azami kullandırım oranları (LTV), satın alınacak konutun enerji kimlik sınıfına ve alıcının mevcut tapu durumuna göre doğrudan kademelendirilmektedir.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "kart-8dd331aab3",
+  "agent": "kart",
+  "score": 10,
+  "title": "Maximum Genç ile Kafe, Restoran ve Odi Harcamalarında %20 İndirim",
+  "summary": "Maximum Genç Kredi Kartı ile kafe ve restoranlarda %20, Odi'de ise 200 TL üzeri siparişlerde %50 indirim kazan.",
+  "learn": "Kredi kartı kampanyalarında indirimlerin 'müşteri bazlı' olması, birden fazla kartınız olsa bile toplam kazanabileceğiniz üst sınırın değişmediği anlamına gelir.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "kart-c61140af55",
+  "agent": "kart",
+  "score": 9,
+  "title": "Maximum Kart ile Bershka, Pull&Bear, Zara ve Zara Home İndirimi",
+  "summary": "Seçili giyim mağazalarından Maximum Kart ile yapılacak fiziki alışverişlerde %10 indirim fırsatını kaçırma.",
+  "learn": "Fiziki mağaza kampanyalarında internet üzerinden yapılan harcamaların geçersiz sayılmasının temel sebebi, markaların e-ticaret altyapıları ile banka pos anlaşmalarının ayrı operasyonel sözleşmelere tabi olmasıdır.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "kart-98590dc6c3",
+  "agent": "kart",
+  "score": 9,
+  "title": "İş Bankası Arkadaşını Öner Kampanyası ile 500 TL MaxiPuan",
+  "summary": "İş Bankası'nı arkadaşına öner, İşCep'ten müşteri olmasını sağla, ikiniz de 500 TL MaxiPuan kazanın.",
+  "learn": "Banka referans kampanyalarında ödülün hem davet edene hem de edilene verilmesi, iki taraflı kazanım yaratarak müşteri edinme maliyetini geleneksel reklamlara göre çok daha verimli hale getirir.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "kart-76ac68c2ee",
+  "agent": "kart",
+  "score": 9,
+  "title": "Maximum Genç ile Dijital, Gaming ve Yapay Zeka Harcamalarına Puan",
+  "summary": "Dijital platformlarda %50 MaxiPuan, yapay zeka ve tasarım platformlarında ise %20 indirim fırsatı seni bekliyor.",
+  "learn": "Dijital abonelik kampanyalarında puanların işlem yapıldıktan haftalar sonra yüklenmesinin nedeni, olası iade ve iptal süreçlerinin (cayma hakkı) banka tarafından denetlenmesi için gereken süre tanponudur.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "kart-5b260d2b30",
+  "agent": "kart",
+  "score": 8,
+  "title": "Maximum Genç ile Eğitim, Sınav ve Kariyer Ödemelerinde Puan",
+  "summary": "Yabancı dil sınavlarında 500 TL MaxiPuan, eğitim platformlarında ise kademeli olarak 200 TL'ye varan puan fırsatı.",
+  "learn": "Kademeli ödül sistemleri (harcama arttıkça puan oranının artması), tüketicileri sepete ek ürün eklemeye teşvik ederek ortalama sepet tutarını yukarı çekmeyi amaçlar.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "kart-8bfb4c7b2a",
+  "agent": "kart",
+  "score": 8,
+  "title": "MediaMarkt'ta Yeni Müştilere 5.000 TL'ye Varan MaxiPuan",
+  "summary": "İlk kez İş Bankası bireysel kredi kartı alacaklara özel MediaMarkt alışverişlerinde her 10.000 TL'ye 500 TL MaxiPuan.",
+  "learn": "Bankaların belirli bir tarihe kadar kartını kapatmış eski müşterileri 'yeni müşteri' kategorisine alması, aktif olmayan müşteri tabanını yeniden kazanmak için kullanılan standart bir geri kazanım stratejisidir.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "kart-3aa99976ae",
+  "agent": "kart",
+  "score": 8,
+  "title": "Amazon.com.tr'de Maximum Kart'a 500 TL MaxiPuan Fırsatı",
+  "summary": "Amazon.com.tr'den tek seferde yapılacak 5.000 TL ve üzeri ilk alışverişte 500 TL MaxiPuan kazan.",
+  "learn": "Hediye kartı ve altın gibi nakit eşdeğeri yatırımlık ürünlerin kampanya kapsamı dışında tutulması, kullanıcıların finansal araçları kötüye kullanarak nakit akışı yaratmasını (arbitraj) engellemek içindir.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "alisveris-39f660caec",
+  "agent": "alisveris",
+  "score": 7,
+  "title": "A101'de yıl sonu indirimleri başladı: Yüzde 60'a varan fırsat",
+  "summary": "A101'in 26 Aralık 2026 - 1 Ocak 2027 tarihleri arasında geçerli kampanyası gıda ve temizlik ürünlerinde yüzde 60'a varan indirim sunuyor.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "moda-160d7f8a6e",
+  "agent": "moda",
+  "score": 8,
+  "title": "Trendyol ve Hepsiburada yıl sonu kampanyaları",
+  "summary": "Trendyol'da 3.000 TL'ye varan kuponlar, Hepsiburada'da 635 TL'ye varan Worldpuan fırsatı 31 Aralık 2026'ya kadar sürecek.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "borsa-5bd8cdbe6d",
+  "agent": "borsa",
+  "score": 8,
+  "title": "ISCTR ve Akbank'ta Yabancı Alımı: ISCTR Haftalıkta %22 Yükseldi",
+  "summary": "Yabancı kurumların yoğun ilgi gösterdiği İş Bankası (ISCTR) ve Akbank (AKBNK) hisseleri, bankacılık endeksinin öncülüğünde güçlü bir ralli yaptı.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "borsa-eec700b489",
+  "agent": "borsa",
+  "score": 6,
+  "title": "Aracı Kurumlardan Hisse İşlemleri ve Hedef Fiyat Açıklamaları",
+  "summary": "Yılın son haftasında aracı kurumların net lot alım satım işlemleri netleşirken, Yapı Kredi Yatırım'ın en çok işlem yaptığı hisseler açıklandı.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "dunya-2c80906b92",
+  "agent": "dunya",
+  "score": 8,
+  "title": "Ukrayna'dan savaşta ilk: Rusya'daki füze fabrikası yerli füzeyle vuruldu",
+  "summary": "Ukrayna ordusu, Rusya'nın Bryansk bölgesindeki İskender ve Kinjal füzelerine parça üreten Elektrodetal tesisini FP-7 ve Neptune gibi yerli füzelerle vurdu.",
+  "learn": "Yerli balistik füze geliştirme kapasitesi, ülkelerin dışa bağımlılığını azaltırken uzun menzilli caydırıcılık stratejilerinin merkezinde yer alır.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "dunya-0f811100f0",
+  "agent": "dunya",
+  "score": 7,
+  "title": "Trump'tan çip kısıtlamasında geri adım: Tasarıyı imzalamayacak",
+  "summary": "ABD Başkanı Donald Trump, Çin'in yapay zeka çip erişimini kısıtlayan ve Asya piyasalarında gerilim yaratan yasa tasarısını onaylamayacağını duyurdu.",
+  "learn": "Yapay zeka çipi kısıtlamaları, iki süper güç arasındaki teknoloji rekabetinde küresel yarı iletken tedarik zincirlerinin ne kadar kırılgan olduğunu gösterir.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "dunya-b184b78751",
+  "agent": "dunya",
+  "score": 7,
+  "title": "İsrail'in Lübnan saldırısında Hizbullah komutanı Muhammed Ali Şeref öldürüldü",
+  "summary": "İsrail ordusunun Cebel-i Lübnan bölgesine düzenlediği hava saldırısında Hizbullah'ın askeri komutanlarından Muhammed Ali Şeref hayatını kaybetti.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "siber-9c816e9838",
+  "agent": "siber",
+  "score": 8,
+  "title": "Vodafone Müşteri Veri İhlali: Banka Bilgileri Risk Altında",
+  "summary": "İngiltere'nin telekom devi Vodafone'un 22 Aralık'taki siber saldırıda 25 binden az müşterisinin banka hesap ve kart bilgilerine erişildiği bildirildi.",
+  "learn": "Telekomünikasyon devlerine düzenlenen siber saldırılarda sadece hat bilgileri değil, entegre dijital hizmetler ve ödeme altyapıları üzerinden hassas bankacılık verileri de sızdırılabilir.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "teknoloji-e2178edd6e",
+  "agent": "teknoloji",
+  "score": 9,
+  "title": "Nvidia kendi yapay zeka temel modelini geliştiriyor",
+  "summary": "Jensen Huang, Nvidia'nın temel yapay zeka modelini doğrudan kendisinin geliştireceğini, uzmanlaştırma işini ise iş ortaklarına bırakacağını açıkladı.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "teknoloji-78cd4a0486",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "Windows 3.1 kaynak kodu Internet Archive'da yayınlandı",
+  "summary": "IBM OS/2 için hazırlanan eski bir CD'den çıkan orijinal Windows 3.1 kaynak kodu internete sızdırıldı ve derlenebilir durumda paylaşıldı.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "teknoloji-d322e0cf56",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Google'dan Gemini modellerine kriptografik kısıtlama kararı",
+  "summary": "Google, ABD hükümeti ve savunmacılarla yapılan görüşmeler sonucunda, Carbon ve Neon sürümleri başta olmak üzere Gemini modellerine şifreleme şemalarını zayıflatmayı önleyecek korumalar ekledi.",
+  "learn": "Post-kuantum kriptografi, mevcut şifreleme algoritmalarının kuantum bilgisayarlar tarafından kırılma riskine karşı geliştirilen yeni nesil güvenlik standartlarıdır; büyük teknoloji devlerinin geçişi hızlandırmasının temel sebebi budur.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "teknoloji-2354b8f9d3",
+  "agent": "teknoloji",
+  "score": 6,
+  "title": "Torrent sitesi EZTV hacklendi: Dosyalar zararlı yazılım dağıtıyor",
+  "summary": "Popüler dizi torrent sitesi EZTV'nin veritabanı ele geçirildi; siteden indirilen binlerce kayıt dizi yerine Windows zararlı yazılımı içermeye başladı.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "teknoloji-3804ef4377",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Singapur'da Nvidia çip kaçakçılığı skandalında ilk dava",
+  "summary": "Singapur savcılığı, Megaspeed şirketine yaklaşık 162 milyon dolar değerindeki 576 adet Nvidia çipli sunucunun Çin'e yasa dışı transferi nedeniyle iki suçlama yöneltti.",
+  "learn": "İhracat kontrollerinde 'son kullanıcı' denetimi, yüksek teknolojili çip ve donanımların yasaklı ülkelere (Çin gibi) üçüncü ülkeler üzerinden kaçırılmasını engellemek için uygulanan en kritik uluslararası denetim mekanizmalarından biridir.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "bilim-6116c9b898",
+  "agent": "bilim",
+  "score": 8,
+  "title": "Türkiye'deki 4.700 yıllık batık yılın keşifleri arasında",
+  "summary": "Türkiye'de keşfedilen 4 bin 400 ila 4 bin 700 yıllık gemi batığı, 2026 yılının en büyük yedi bilimsel keşfi arasında gösterildi.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "gundem-d7fd35ebe6",
+  "agent": "gundem",
+  "score": 7,
+  "title": "Fonzedelerden X'te Tepki: Ödeme ve Kriz Çağrısı Gündemde",
+  "summary": "Sosyal medyada fon krizine yönelik mağduriyet paylaşımları ve ödeme talepleri ilk sıralarda yer alıyor.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "gundem-dfcdf8e6b0",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Doğalgazda Sınır Aşaması: Faturada Yüzde 53'lük Artış",
+  "summary": "Doğalgazda tüketim sınırının aşılması faturayı yüzde 53 artırırken, sosyal medyada paylaşılan faturalar 12 bin TL'ye ulaşıyor.",
+  "learn": "Kademeli tarifelerde belirlenen tüketim sınırını aştığınızda, sadece aşan miktar değil kademeli fiyatlandırma mekanizması nedeniyle fatura genelinde çok daha sert bir artışla karşılaşabilirsiniz.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "gundem-134db1b3e5",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Ankara ve İzmir'de Motorin 90 TL Sınırını Aştı",
+  "summary": "22 Aralık 2026 itibarıyla motorine gelen 3,19 TL'lik zamla litre fiyatı Ankara'da 90,30 TL'ye, İzmir'de 90,50 TL'ye yükseldi.",
+  "learn": "Akaryakıt pompa fiyatları uluslararası petrol piyasası, döviz kuru, vergi düzenlemeleri ve dağıtım maliyetlerine bağlı olarak belirlenir; bu yüzden il ve ilçelere göre fiyat farklılıkları görülebilir.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "gundem-82708b5f77",
+  "agent": "gundem",
+  "score": 9,
+  "title": "İzmir'de 'Yarısı Bizden' Kampanyası Başlıyor: 1,875 Milyon TL Destek",
+  "summary": "İzmir'de kentsel dönüşüm için hayata geçirilen destek paketiyle hak sahiplerine önemli finansal katkı sağlanıyor.",
+  "learn": "",
+  "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "gundem-833378b57b",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Yargıtay'dan Emsal Karar: Boşanmada Gizli Yazışma Delili",
+  "summary": "Yargıtay, eşinin sosyal medya yazışmalarını başkalarıyla paylaşmadan sadece boşanma davasında delil kullanan eşin beraatini onadı.",
+  "learn": "Hukukta hukuka aykırı elde edilen her dijital delil otomatik olarak ceza gerektirmeyebilir; mahkemeler delilin yayılıp yayılmadığına ve amacına (örneğin hak arama hürriyeti) bakarak değerlendirme yapar.",
+  "at": "2026-12-28T09:30:01.561771+03:00"
  }
 ]
