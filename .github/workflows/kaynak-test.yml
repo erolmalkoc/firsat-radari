@@ -1,0 +1,22 @@
+name: Kaynak testi
+
+on:
+  workflow_dispatch:   # resmi kampanya sitelerine GitHub'dan ulaşılıyor mu? Mesaj göndermez.
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q requests
+          python -u -c "
+          import sources as S
+          for f in (S.maximum_genc, S.isbank, S.maximum_kart):
+              r = f(); print('KAYNAK', f.__name__, len(r), r[0]['title'] if r else 'YOK', r[0]['desc'][:40] if r else '')
+              if r: print('  METIN', len(S.article_page(r[0]['link'])[0]))
+          "

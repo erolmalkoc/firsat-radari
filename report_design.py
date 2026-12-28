@@ -7,6 +7,7 @@ import agents as A
 # Canlı kategori renkleri: (ana renk, ikinci renk) → şerit degradesi
 PALETTE = {
     "ucus": ("#0284c7", "#22d3ee"), "banka": ("#059669", "#a3e635"), "kazan": ("#b45309", "#fbbf24"),
+    "kart": ("#a21caf", "#e879f9"),
     "alisveris": ("#ea580c", "#facc15"), "moda": ("#db2777", "#f9a8d4"),
     "ekonomi": ("#4f46e5", "#a78bfa"), "borsa": ("#047857", "#34d399"),
     "dunya": ("#b91c1c", "#fb923c"), "gundem": ("#9333ea", "#f472b6"),
@@ -57,7 +58,7 @@ def visual(c, shrink, cls=""):
 def card(c, shrink):
     ag = agent_of(c)
     c1, c2 = PALETTE.get(ag["id"], ("#475569", "#94a3b8"))
-    details = "".join(f"<li>{e(d)}</li>" for d in (c.get("details") or [])[:3])
+    details = "".join(f"<li>{e(d)}</li>" for d in (c.get("details") or [])[:3 if c.get("learn") else 4])
     learn = (f'<div class="learn"><b>💡 Öğren</b>{e(c["learn"])}</div>' if c.get("learn") else "")
     src = ", ".join(dict.fromkeys(s["source"] for s in c.get("sources", [])[:3]))
     link = c["sources"][0]["link"] if c.get("sources") else ""
@@ -192,7 +193,7 @@ def build(cards, title_time, corner, shrink, for_you=None, takvim=None, pazar=No
 
     secs = []
     for ag in A.AGENTS:
-        cs = [c for c in live if c["agent"] == ag["id"] and c["score"] >= 5][:5]
+        cs = [c for c in live if c["agent"] == ag["id"] and c["score"] >= 5][:8 if ag["id"] == "kart" else 5]
         if not cs:
             continue
         c1, c2 = PALETTE.get(ag["id"], ("#475569", "#94a3b8"))

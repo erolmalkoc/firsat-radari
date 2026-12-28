@@ -71,6 +71,20 @@ AGENTS = [
         "extra": ["dh"],
     },
     {
+        "id": "kart", "name": "Kart Kampanyaları", "emoji": "💳",
+        "focus": "İş Bankası MAXIMUM GENÇ kredi kartı sahibi bir okur için bankanın resmi sitesindeki "
+                 "geçerli kampanyalar. Öncelik: (1) kaynağı 'Maximum Genç' olanlar, (2) herkesin "
+                 "kullanacağı market, yemek, giyim (Zara, Pull&Bear, Bershka, Stradivarius, Mavi), "
+                 "teknoloji, yapay zekâ üyeliği, dijital platform, ulaşım ve eğlence indirimleri ile "
+                 "MaxiPuan, (3) arkadaşını öner gibi doğrudan kazandıranlar. Aynı türdekileri (ör. giyim "
+                 "markalarında %10) TEK kartta topla. Pahalı ve niş ürünleri (klima, mobilya, lastik, "
+                 "lüks marka) ALMA. Hepsi resmi kampanyadır, tur 'firsat' olsun; son_tarih'i 'Son gün'den al.",
+        "queries": [],
+        "days": 30,
+        "extra": ["maximum_genc", "isbank", "maximum"],
+        "limit": 260,
+    },
+    {
         "id": "alisveris", "name": "İndirim & Alışveriş", "emoji": "🛒",
         "focus": "Amazon, Hepsiburada, Trendyol, n11, MediaMarkt vb. gerçek indirimler, fiyatı "
                  "düşen ürünler, indirim kodları, 1 alana 1 bedava, ücretsiz abonelik "
@@ -215,6 +229,8 @@ def collect(agent):
             raw += S.donanimhaber_firsatlar(25)
         elif e == "dh_giyim":
             raw += S.donanimhaber_giyim()
+        elif e in ("maximum_genc", "maximum", "isbank"):
+            raw += {"maximum_genc": S.maximum_genc, "maximum": S.maximum_kart, "isbank": S.isbank}[e]()
         elif e == "x_trends":
             raw += S.x_trends(30)
         elif e == "google_trends":
@@ -229,6 +245,9 @@ def collect(agent):
         for t in tops:
             raw += S.google_news(re.sub(r"(?<=[a-zçğıöşü])(?=[A-ZÇĞİÖŞÜ])", " ", t),
                                  days=1, limit=3)
+    if agent["id"] == "kart":  # bültende gitmiş kampanya yeniden seçilmesin, sıradakiler gelsin
+        import tg
+        raw = [r for r in raw if not tg.gitti(r["link"])]
     # tekrarları ayıkla
     seen, out = set(), []
     for r in raw:
@@ -237,7 +256,7 @@ def collect(agent):
             continue
         seen.add(k)
         out.append(r)
-    return out[:120]
+    return out[:agent.get("limit", 120)]
 
 
 # --------------------------------------------------------------------------
@@ -361,13 +380,14 @@ def enrich(cards):
     for n, c in enumerate(cards, 1):
         texts = []
         got_article_img = False
-        for s in c["sources"][:3]:
+        cok = 4 if c["agent"] == "kart" else 2  # aynı karttaki markaların şartları farklı olabilir
+        for s in c["sources"][:max(3, cok)]:
             t, img = S.article_page(s["link"], 2000)
             if img and not got_article_img:  # makale görseli Bing küçük resminden net
                 c["image"], got_article_img = img, True
             if t:
                 texts.append(f"  ({s['source']}) {t}")
-            if len(texts) >= 2:
+            if len(texts) >= cok:
                 break
         if not texts:
             continue

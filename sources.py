@@ -9,6 +9,7 @@ import html
 import re
 import urllib.parse
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
@@ -114,8 +115,107 @@ def bing_news(query, days=3, limit=10):
     return out[:limit]
 
 
+TR = timezone(timedelta(hours=3))
+KART_SITE = ("maximumgenc.com.tr", "maximum.com.tr", "isbank.com.tr")
+KART_NOT = ("(EDİTÖR NOTU: detayda şunları yaz: nasıl katılınır, en az harcama, en fazla kazanç, son gün, "
+            "hangi kartlar dahil ya da hariç; Maximum Genç metinde geçiyorsa mutlaka belirt. Birden çok marka varsa "
+            "alt sınır ve kazancı MARKA MARKA yaz, birinin tutarını hepsine yazma.) ")
+
+
+def _duz(t):
+    return _clean(re.sub(r"(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", t))
+
+
+def _kampanya(ad, url, bitis, img="", desc=""):
+    """Bağlantıya bitiş ayı eklenir: ay başında yenilenen kampanya yeni sayılır, aynısı tekrar gitmez."""
+    son = f"Son gün: {bitis:%d.%m.%Y}. " if bitis else ""
+    return {"title": _clean(ad), "link": url + (f"#{bitis:%Y-%m}" if bitis else ""), "date": "", "image": img,
+            "source": "Maximum Genç" if "genc" in url else "Maximum" if "maximum" in url else "İş Bankası",
+            "desc": son + _clean(desc)}
+
+
+def maximum_genc():
+    """Maximum Genç'in resmi sitesindeki güncel kampanyalar."""
+    kok = "https://www.maximumgenc.com.tr"
+    try:
+        t = _get(kok + "/kampanyalar")
+    except Exception:
+        return []
+    ay = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+
+    def bitis(url):
+        try:
+            m = re.search(r"Geçerli Tarihler .{8,25}? - (\d\d?) (\w+) (20\d\d)", _duz(_get(url)))
+            return datetime(int(m[3]), ay.index(m[2]) + 1, int(m[1]))
+        except Exception:
+            return None
+    out = []
+    for b in t.split('<div class="item ">')[1:]:
+        m = re.search(r'<h3><a href="(/[^"]+)">(.*?)</a></h3>\s*<p>(.*?)</p>', b, re.S)
+        if m and "tum-kampanyalar" not in m[1]:
+            img = re.search(r'<img src="([^"]+)"', b)
+            out.append((m[2], kok + m[1], kok + img[1] if img else "", m[3]))
+    with ThreadPoolExecutor(4) as h:
+        return [_kampanya(a, u, b, i, d) for (a, u, i, d), b in zip(out, h.map(lambda x: bitis(x[1]), out))]
+
+
+def maximum_kart():
+    """maximum.com.tr'deki geçerli kampanyalar (taksit ve özel kart kampanyaları hariç)."""
+    t = ""
+    try:  # sayfa 16 MB; geçmiş kampanyalar başlayınca indirmeyi bırak
+        with requests.get("https://www.maximum.com.tr/kampanyalar", headers=UA, timeout=45, stream=True) as r:
+            r.raise_for_status()
+            buf = bytearray()
+            for p in r.iter_content(262144):
+                buf += p
+                if "Geçmiş Kampanya".encode() in buf[-len(p) - 40:]:
+                    break
+        t = buf.decode("utf-8", "replace").split("Geçmiş Kampanya")[0]
+    except Exception:
+        return []
+    out, gorulen = [], set()
+    for b in t.split('itemprop="itemListElement"')[1:]:
+        ad = re.search(r'itemprop="name" content="([^"]+)', b)
+        url = re.search(r"""itemprop="url" content='([^']+)""", b)
+        gun = re.search(r"Son (\d+) Gün", b)
+        img = re.search(r"""itemprop="image" content='([^']+)""", b)
+        if not (ad and url and gun) or url[1] in gorulen or re.search(
+                r"(?i)taksit|pati kart|tema kart|ticari|maximiles|emeklilik", _clean(ad[1])):
+            continue
+        gorulen.add(url[1])
+        bitis = datetime.now(TR) + timedelta(days=int(gun[1]) - 1)  # "Son 1 Gün" = bugün bitiyor
+        out.append(_kampanya(ad[1], url[1], bitis, img[1] if img else ""))
+    return out
+
+
+def isbank():
+    """isbank.com.tr bireysel kampanyaları (arkadaşını öner, kredi, İşCep)."""
+    try:
+        t = _get("https://www.isbank.com.tr/kampanyalar")
+    except Exception:
+        return []
+    out = []
+    for u, x in re.findall(r'<a\b[^>]*href="(/kampanyalar/[^"]+)"[^>]*>(.*?)</a>', t, re.S):
+        m = re.match(r"(.+?) Bitiş Tarihi: (\d\d\.\d\d\.\d{4})(.*)", _clean(x))
+        if m and not re.search(r"(?i)taksit|is-black|ticari|etsde", u + m[1]):
+            out.append(_kampanya(m[1], "https://www.isbank.com.tr" + u, datetime.strptime(m[2], "%d.%m.%Y"), "", m[3]))
+    return out
+
+
+def kampanya_metni(url):
+    """Resmi kampanya sayfasının tarih ve şart bölümü (menüler hariç)."""
+    try:
+        x = _duz(_get(url.split("#")[0]))
+    except Exception:
+        return ""
+    m = re.search(r"Geçerli Tarihler|KAMPANYA TARİHLERİ|Bitiş Tarihi|Kampanya (?:Koşulları|Şartları|Detay)", x)
+    return KART_NOT + x[max(0, m.start() - 200):m.start() + 3800] if m else ""
+
+
 def article_page(url, max_chars=2500):
     """Makale sayfasından (düz metin, kapak görseli URL'si) döner."""
+    if any(k in url for k in KART_SITE) and "#" in url or "maximumgenc.com.tr" in url:
+        return kampanya_metni(url), ""
     if not url or "news.google.com" in url:
         return "", ""
     try:

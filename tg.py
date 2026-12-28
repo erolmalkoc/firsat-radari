@@ -109,6 +109,11 @@ def card_keys(c):
     return {c["id"]} | {x["link"] for x in c.get("sources", []) if x.get("link")}
 
 
+def gitti(link):
+    """Bu bağlantı daha önce bir bültende gönderildi mi?"""
+    return link in _state().get("bulletined", [])
+
+
 def unsent(cards):
     """Daha önce bültende gönderilmemiş kartlar (aynı olay = ortak kaynak linki)."""
     sent = set(_state().get("bulletined", []))
