@@ -1,0 +1,29 @@
+name: Saat bekçisi
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # her saat; gecikse de biri bülten saatinden önce yetişir
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write   # tarama.yml'yi başlatmak için
+
+concurrency:
+  group: saat
+  cancel-in-progress: false
+
+jobs:
+  bekci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 -u bekci.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          FIRSAT_SETTINGS: ${{ secrets.FIRSAT_SETTINGS }}
+          PYTHONIOENCODING: utf-8

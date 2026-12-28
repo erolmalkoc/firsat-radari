@@ -28,8 +28,8 @@ def build_site():
     # site ve depo herkese açık: kişisel seçki, ilgi alanları ve takip listesi yayınlanmaz
     payload.pop("for_you", None)
     payload["settings"] = {k: payload["settings"][k] for k in ("auto_scan", "interval_hours")}
-    payload["settings"]["interval_hours"] = 12  # tarama.yml zamanlaması
-    n = datetime.now(timezone.utc).replace(minute=10, second=0, microsecond=0)
+    payload["settings"]["interval_hours"] = 12  # bekci.py zamanlaması
+    n = datetime.now(timezone.utc).replace(minute=45, second=0, microsecond=0)
     while n <= datetime.now(timezone.utc) or n.hour not in (5, 17):
         n += timedelta(hours=1)
     payload["next_scan"] = n.isoformat()

@@ -1,9 +1,7 @@
 name: Fırsat Radarı taraması
 
 on:
-  schedule:
-    - cron: "10 5,17 * * *"   # TR 08:10 ve 20:10; PDF 09:30 ve 21:30'da gider
-  workflow_dispatch:         # elle de başlatılabilir
+  workflow_dispatch:   # saat.yml her gün 08:45 ve 20:45'te (TR) başlatır; elle de başlatılabilir
 
 permissions:
   contents: write
