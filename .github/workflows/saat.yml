@@ -2,7 +2,7 @@ name: Saat bekçisi
 
 on:
   schedule:
-    - cron: "23 * * * *"   # her saat; gecikse de biri bülten saatinden önce yetişir
+    - cron: '13,33,53 * * * *'   # her saat; gecikse de biri bülten saatinden önce yetişir
   workflow_dispatch:
 
 permissions:
