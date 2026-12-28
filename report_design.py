@@ -3,6 +3,7 @@ import html
 from datetime import datetime
 
 import agents as A
+import secki
 
 # Canlı kategori renkleri: (ana renk, ikinci renk) → şerit degradesi
 PALETTE = {
@@ -74,6 +75,21 @@ def card(c, shrink):
     <div class="src">Kaynak: <a href="{e(link)}">{e(src)}</a></div>
   </div>
 </div>"""
+
+
+def kisa_bolum(cards):
+    """Tam sayfa ayrılmayan haberler: başlık + tek cümle + bağlantı."""
+    if not cards:
+        return ""
+    sira = [a["id"] for a in A.AGENTS]
+    satir = ""
+    for c in sorted(cards, key=lambda c: (sira.index(c["agent"]) if c["agent"] in sira else 99, -c["score"])):
+        ag, link = agent_of(c), c["sources"][0]["link"] if c.get("sources") else ""
+        satir += f"""<div class="kk" style="--c1:{PALETTE.get(c['agent'], ('#475569',))[0]}">
+          <div class="tcat">{ag['emoji']} {e(ag['name'])} {dl_chip(c)}</div><h3>{e(c['title'])}</h3>
+          <p>{e(c.get('summary'))}</p><div class="src"><a href="{e(link)}">Habere git ↗</a></div></div>"""
+    return f"""<section class="sec" style="--c1:#334155;--c2:#94a3b8"><div class="band"><span class="em">⚡</span>
+      <h2>Kısa kısa</h2><span class="n">{len(cards)}</span></div>{satir}</section>"""
 
 
 def corner_page(corner):
@@ -191,9 +207,10 @@ def build(cards, title_time, corner, shrink, for_you=None, takvim=None, pazar=No
         f'<b>{sum(1 for c in live if c["agent"] == a["id"])}</b></span>'
         for a in A.AGENTS if a["id"] in PALETTE and any(c["agent"] == a["id"] for c in live))
 
+    tam, kisa = secki.ayir(live)
     secs = []
     for ag in A.AGENTS:
-        cs = [c for c in live if c["agent"] == ag["id"] and c["score"] >= 5][:8 if ag["id"] == "kart" else 5]
+        cs = [c for c in tam if c["agent"] == ag["id"]]
         if not cs:
             continue
         c1, c2 = PALETTE.get(ag["id"], ("#475569", "#94a3b8"))
@@ -222,7 +239,7 @@ def build(cards, title_time, corner, shrink, for_you=None, takvim=None, pazar=No
 </div>
 {corner_page(corner)}
 {pazar_page(pazar)}{takvim_page(takvim)}
-<div class="page">{''.join(secs)}
+<div class="page">{''.join(secs)}{kisa_bolum(kisa)}
 <div class="disc">Fırsat Radarı · {e(date_str)} · Haber/forum/sosyal medya kaynaklarından yapay zekâ ile özetlenir. Yatırım tavsiyesi değildir.</div></div>
 <script>{SIGDIR}</script>
 </body></html>"""
@@ -318,6 +335,10 @@ p, li { orphans: 3; widows: 3; }
 .cevap { break-before: page; }
 .cevap p { background: #fff; border-radius: 13px; padding: 11px 14px; margin-bottom: 3mm; font-size: 16px; line-height: 1.42; color: #1e293b; break-inside: avoid; }
 .cevap p b { color: #6d28d9; }
+
+.kk { background: #fff; border-radius: 14px; padding: 11px 13px; margin-bottom: 3mm; border-left: 6px solid var(--c1); break-inside: avoid; }
+.kk h3 { font-size: 17px; margin: 3px 0 4px; } .kk p { font-size: 15.5px; line-height: 1.42; color: #334155; }
+.kk .src { margin-top: 5px; }
 
 /* HABERLER */
 .page { padding: 7mm 5mm; -webkit-box-decoration-break: clone; box-decoration-break: clone; }

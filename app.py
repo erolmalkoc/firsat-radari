@@ -18,6 +18,7 @@ import daily
 import ekler
 import foryou
 import report
+import secki
 import settings
 import tg
 
@@ -139,12 +140,42 @@ def scan(only=None):
             feed["runs"] = ([run_log] + feed.get("runs", []))[:30]
             save(feed)
         if not only:
+            son_editor()
             make_for_you()
             send_bulletin()
         return True
     finally:
         status.update(running=False, current=None)
         scan_lock.release()
+
+
+def son_editor():
+    """Aynı konuyu tek habere indirir, harfleri onarır. Hata olursa kartlar olduğu gibi kalır."""
+    status["current"] = "editor"
+    for ad, is_ in (("Tekrar temizliği", _tekrarlar), ("Harf onarımı", _harfler)):
+        try:
+            print(f"[{datetime.now():%H:%M}] {ad}: {is_()}", flush=True)
+        except Exception as e:
+            print(f"[{datetime.now():%H:%M}] {ad} atlandı: {e}", flush=True)
+
+
+def _tekrarlar():
+    feed = load()
+    yeni = tg.unsent([c for c in feed["cards"] if A.is_fresh(c)]) if tg.enabled() else []
+    n, tekrar = secki.temizle(feed, yeni, ekler._hafta())
+    with lock:
+        save(feed)
+    if tekrar:
+        tg.mark_sent(tekrar)
+    return f"{n} kart birleştirildi, {len(tekrar)} kart önceki bültenlerde vardı"
+
+
+def _harfler():
+    feed = load()
+    n = secki.harfler([c for c in feed["cards"] if A.is_fresh(c)])
+    with lock:
+        save(feed)
+    return f"{n} metin onarıldı"
 
 
 def make_for_you():
