@@ -476,7 +476,7 @@ function renderMeta(d){
   $("#scanBtn").disabled = !!on;
   if (on) {
     const a = agent(st.current);
-    $("#statusTxt").textContent = st.current === "pdf" ? "📄 bülten hazırlanıyor…" : st.current === "foryou" ? "✨ kişisel seçki hazırlanıyor…"
+    $("#statusTxt").textContent = st.current === "pdf" ? "📄 bülten hazırlanıyor…" : st.current === "foryou" ? "✨ kişisel seçki hazırlanıyor…" : st.current === "editor" ? "🧹 tekrarlar temizleniyor…"
       : `${a.emoji} ${a.name} taranıyor (${st.done.length}/${state.agents.length})`;
   } else {
     $("#statusTxt").textContent = d.last_scan ? `son ${hhmm(d.last_scan)}${d.next_scan ? " · sonraki " + hhmm(d.next_scan) : ""}` : "ilk tarama bekleniyor";
