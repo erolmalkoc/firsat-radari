@@ -1501,5 +1501,329 @@
   "summary": "Yargıtay, eşinin sosyal medya yazışmalarını başkalarıyla paylaşmadan sadece boşanma davasında delil kullanan eşin beraatini onadı.",
   "learn": "Hukukta hukuka aykırı elde edilen her dijital delil otomatik olarak ceza gerektirmeyebilir; mahkemeler delilin yayılıp yayılmadığına ve amacına (örneğin hak arama hürriyeti) bakarak değerlendirme yapar.",
   "at": "2026-12-28T09:30:01.561771+03:00"
+ },
+ {
+  "id": "ucus-ea53921804",
+  "agent": "ucus",
+  "score": 8,
+  "title": "THY İstanbul-KKTC Uçuşları Vergiler Hariç 1.199 TL'den Başlıyor",
+  "summary": "THY, 28-29 Aralık 2026'da satın alınacak İstanbul-KKTC biletlerini vergi ve harçlar hariç 1.199 TL'den satışa sundu. Seyahat dönemi 8 Şubat - 30 Nisan 2027.",
+  "learn": "Havacılıkta uçak bileti ücreti baz fiyat, vergiler ve ek harçlardan oluşur; indirimler çoğunlukla yalnızca vergi öncesi taban fiyata uygulandığı için nihai bilet tutarı açıklanan reklam fiyatının iki katını bulabilir.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "ucus-8ef2205504",
+  "agent": "ucus",
+  "score": 8,
+  "title": "Pegasus Mobil'den Yurt İçi Uçuşlara Vergiler Hariç %40 İndirim",
+  "summary": "Pegasus BolBol üyeleri, 30 Aralık 2026'ya kadar mobil uygulamadan alacakları yurt içi direkt biletlerin taşıma ücretlerinde %40 indirim kazanıyor.",
+  "learn": "Pegasus taşıma ücreti; baz ücret, yakıt harcı, hizmet ve check-in bedellerini kapsar, havalimanı vergisi ise ayrı tutulur; bu nedenle bilet taşıma ücretindeki %40 indirim biletin toplam tutarına birebir %40 olarak yansımaz.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "banka-0e8e094ae8",
+  "agent": "banka",
+  "score": 7,
+  "title": "Bankalara Aidatsız Kart Cezası: 2027’de 127 Milyon TL Olacak",
+  "summary": "Ticaret Bakanlığı, tüketicilere yıllık aidatsız kredi kartı seçeneği sunmayan bankalara 2027 yılında 127 milyon 1.964 TL idari para cezası uygulayacak.",
+  "learn": "Aidatsız kart başvurunuz reddedilirse banka o başvuruya dayanarak size aidatlı kart veremez; ayrıca banka kartı ve sanal kartlardan aidat alınamaz.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "kazan-8c3abc12d0",
+  "agent": "kazan",
+  "score": 8,
+  "title": "Faizsiz evlilik kredisi tutarı 2027'de 300 bin TL'ye çıkıyor",
+  "summary": "Aile ve Gençlik Fonu kapsamında 18-25 yaş grubuna sağlanan sıfır faizli evlilik kredisi Ocak 2027 itibarıyla 300 bin TL'ye yükseltiliyor.",
+  "learn": "Evlilik kredisi desteğinde üst limit yaş gruplarına göre kademeli belirlenir; 18-25 yaş grubuna en yüksek tutar verilirken 30 yaşını dolduranlar kapsama giremez.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "kart-330909d751",
+  "agent": "kart",
+  "score": 10,
+  "title": "Maximum Genç Kartlara Özel Kampüs, Heltia ve Bakım İndirimleri",
+  "summary": "BANÜ Kampüs Kart yüklemelerinde 50 TL iade, Heltia'da %40 indirim, kişisel bakımda %20 iade ve CinemaPink büfelerinde %50 indirim fırsatı sunuluyor.",
+  "learn": "Kampüs bakiye yüklemeleri SoliClub altyapısı üzerinden kurum ödemesi olarak yapıldığında POS indirimi yerine ekstreye iade olarak yansır.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "kart-8f8f0d20f6",
+  "agent": "kart",
+  "score": 9,
+  "title": "Yapay Zeka Platform Harcamalarına 250 TL'ye Varan MaxiPuan",
+  "summary": "ChatGPT, Gemini ve Midjourney dahil seçili yapay zeka platformlarındaki 2026 yılı ilk ödemenize 250 TL'ye varan MaxiPuan veriliyor.",
+  "learn": "Yapay zeka platformu üyeliklerinde ödemeyi doğrudan platformun kendi web sitesinden yapmak gerekir; aracı cüzdanlar veya uygulama mağazaları üzerinden yapılan harcamalar kampanya kodlarını tetiklemez.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "kart-49d75c2686",
+  "agent": "kart",
+  "score": 8,
+  "title": "Massimo Dutti, Mavi ve Giyim Alışverişlerine MaxiPuan ve İndirim",
+  "summary": "Massimo Dutti'de %10 indirim, Mavi'de 500 TL ve giyim sektöründe 1.250 TL'ye varan MaxiPuan fırsatı sunuluyor.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "kart-3fb755bd99",
+  "agent": "kart",
+  "score": 8,
+  "title": "Amazon Prime Üyeliği ve S Sport Plus Yıllık Paket İndirimi",
+  "summary": "İş Bankası kart sahiplerine 12 aya varan Amazon Prime üyeliği hediye edilirken, S Sport Plus yıllık paketi 1.999 TL'ye sunuluyor.",
+  "learn": "Dijital abonelik indirimlerinde banka kartının platforma ana ödeme yöntemi olarak kaydedilmesi gerekir; aksi takdirde sistem indirim iadesini otomatik doğrulayamaz.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "kart-6d706b467b",
+  "agent": "kart",
+  "score": 8,
+  "title": "Market Alışverişlerine 3.550 TL MaxiPuan ve Getir İndirimleri",
+  "summary": "Süpermarket harcamalarında 3.550 TL'ye varan MaxiPuan, Mobil Temassız ödemelere 630 TL puan ve Getir'de TROY kartlara 500 TL'ye varan indirim veriliyor.",
+  "learn": "Karekod (QR) veya cihaz üzerinden yapılan mobil temassız ödemelerde fiziki kart kullanılmadığı için kağıt slip yerine dijital slip talimatı vermek ekstra puan kazandırır.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "kart-210c82014c",
+  "agent": "kart",
+  "score": 7,
+  "title": "İş Kültür Yayınları ve EuroLeague Biletlerinde %25'e Varan İndirim",
+  "summary": "İş Kültür mağazalarında etiket fiyatına %25 indirim ve Bubilet'te EuroLeague maç biletlerine %20 indirim ayrıcalığı sunuluyor.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "alisveris-aa60119875",
+  "agent": "alisveris",
+  "score": 8,
+  "title": "Samsung Galaxy S26 Ultra 256 GB Amazon'da 952,50 Dolara Düştü",
+  "summary": "Liste fiyatı 1.399,99 dolar olan Samsung Galaxy S26 Ultra 256 GB, Amazon'da 952,50 dolardan, Samsung resmi mağazasında ise 1.049,99 dolardan satışa sunuluyor.",
+  "learn": "Yurt dışı e-ticaret platformlarından cep telefonu alırken 'global varyant' ibaresi taşıyan cihazların bölgesel garanti şartlarını ve kilit durumunu önceden incelemek gerekir.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "alisveris-62e503e314",
+  "agent": "alisveris",
+  "score": 6,
+  "title": "Rabam 5'li Yıkama Paketine 2.000 TL Yakıt Hediyesi",
+  "summary": "81 ilde geçerli kampanyada Rabam 5'li araç yıkama paketi alımlarında 2.000 TL tutarında yakıt hediye ediliyor.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "ekonomi-e780c1ba96",
+  "agent": "ekonomi",
+  "score": 9,
+  "title": "1 Ocak'ta motorine indirim ve ÖTV zammı beklentisi",
+  "summary": "Küresel piyasalar nedeniyle 1 Ocak'ta motorinde 1,5-2 TL indirim beklenirken, yeni yıl ÖTV düzenlemesiyle benzin ve motorine 2 TL'yi aşan zam gündemde.",
+  "learn": "Akaryakıttaki maktu ÖTV tutarları, Ocak ve Temmuz aylarında son 6 aylık Yİ-ÜFE değişim oranına göre otomatik olarak güncellenir ve üzerine KDV eklenerek fiyatlara yansıtılır.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "ekonomi-b68efed5f6",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "4 Ocak'ta enflasyon açıklanıyor: Maaş ve kira zammı netleşecek",
+  "summary": "TÜİK, Aralık 2026 enflasyon rakamlarını 4 Ocak 2027 Pazartesi saat 10.00'da açıklayacak. Veriyle birlikte emekli, memur zamları ve Ocak 2027 kira artış tavanı netleşecek.",
+  "learn": "Konut ve iş yeri kiralarındaki yasal artış tavanı, son aylık enflasyona göre değil, TÜİK'in yayımladığı 12 aylık TÜFE ortalamasına göre hesaplanır.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "ekonomi-df3bbe5454",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "THY'den KKTC uçuşlarına özel 1.199 TL'den başlayan indirimli bilet",
+  "summary": "THY, İstanbul çıkışlı veya varışlı KKTC seferlerinde vergi hariç 1.199 TL'den başlayan biletleri satışa sundu; kampanya 29 Aralık saat 23.59'a kadar geçerli.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "ekonomi-b5fc4d65fa",
+  "agent": "ekonomi",
+  "score": 6,
+  "title": "TSB'den uyarı: Telefonla prim iadesi vaatlerine inanmayın",
+  "summary": "Türkiye Sigorta Birliği, sigorta poliçe iadesi vaadiyle kişisel ve finansal bilgileri talep eden telefon dolandırıcılarına karşı vatandaşları uyardı.",
+  "learn": "Meşru kurumlar iade veya tazminat ödemesi yaparken sizden tek kullanımlık şifre, uzaktan erişim izni veya ekran paylaşımı talep etmez.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "borsa-9f62c35476",
+  "agent": "borsa",
+  "score": 8,
+  "title": "ISCTR haftalık açığa satışta 3,97 milyar TL hacimle ilk sırada",
+  "summary": "İş Bankası (ISCTR), 21-25 Aralık haftasında 3,97 milyar TL'lik açığa satış hacmi ve 317,7 milyon lot işlem adediyle Borsa İstanbul'da ilk sırada yer aldı.",
+  "learn": "Açığa satış işleminde yatırımcı elinde bulunmayan hisseyi satıp ileride daha düşük fiyattan geri almayı hedefler; bu mekanizma fiyatların düşeceği beklentisine yatırım yapılmasıyla işler.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "borsa-9b107f6035",
+  "agent": "borsa",
+  "score": 8,
+  "title": "AKBNK için 3Ç faiz marjı baskısı: Net kâr %23,6 geriledi",
+  "summary": "Ahlatcı Yatırım değerlendirmesine göre mevduat maliyeti ve repo ihale kısıtlamaları Akbank net kârını çeyreklik %23,6 düşürdü.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "borsa-310a682dbb",
+  "agent": "borsa",
+  "score": 7,
+  "title": "Tüpraş'tan 230 milyon $'lık bakım duruşu, Tofaş üretime ara veriyor",
+  "summary": "Tüpraş İzmit tesisinde 11 Ocak 2027'de başlayacak 45 günlük bakımla 230 milyon dolar FAVÖK kaybı beklerken, Tofaş 31 Aralık-10 Ocak tarihleri arasında fabrikayı kapatacak.",
+  "learn": "FAVÖK (Faiz, Amortisman ve Vergi Öncesi Kâr), bir şirketin tamamen operasyonel faaliyetlerinden elde ettiği nakit yaratma gücünü gösterir ve finansman ya da vergi giderlerinden etkilenmez.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "dunya-1f99a016d8",
+  "agent": "dunya",
+  "score": 9,
+  "title": "ABD'den Küba'ya askeri saldırı: Trump devamının gelebileceğini söyledi",
+  "summary": "ABD Başkanı Donald Trump, Havana'daki askeri tesis ve deniz tersanesinin F-35 uçaklarıyla vurulduğunu duyurdu; saldırı uluslararası tepki topladı.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "dunya-73d2eede28",
+  "agent": "dunya",
+  "score": 7,
+  "title": "Trump: ABD'nin en büyük düşmanı Fed'dir",
+  "summary": "ABD Başkanı Trump, ülkesinin en büyük düşmanının Rusya veya Çin değil ABD Merkez Bankası Fed olduğunu iddia etti.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "dunya-5ff6d35054",
+  "agent": "dunya",
+  "score": 6,
+  "title": "Rapor: ABD'nin Çin ile olası savaşa hazırlanması 10 yılı bulabilir",
+  "summary": "ABD Hava Kuvvetleri için hazırlanan rapora göre, mühimmat stoklarını Çin'le olası bir savaşa yetecek seviyeye getirmek 5 ila 10 yıl sürebilir.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "siber-6e4c7e3162",
+  "agent": "siber",
+  "score": 7,
+  "title": "Mistral AI Vibe Sanal Alanlarında Güvenlik İhlali",
+  "summary": "Mistral AI, Kasım başındaki siber saldırıda Vibe sanal alanlarına erişildiğini belirterek kullanıcılardan kimlik bilgilerini yenilemesini istedi.",
+  "learn": "Geçici bulut çalışma alanları (sandbox) her oturum sonunda silinse bile, aktif oldukları süre zarfında sisteme yüklenen token ve anahtarlar sızdırılırsa kalıcı birer kimlik hırsızlığı vektörüne dönüşebilir.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "siber-f3f31f1a38",
+  "agent": "siber",
+  "score": 7,
+  "title": "Microsoft'tan Kritik Uyarı: Exchange Online Temel Doğrulama Kapanıyor",
+  "summary": "Microsoft, Ocak 2027 sonundan itibaren Exchange Online'da SMTP temel kimlik doğrulamasının varsayılan olarak kapatılacağını duyurdu.",
+  "learn": "Temel kimlik doğrulama (Basic Auth), kimlik bilgilerini şifrelemeden veya yeniden kullanılabilir düz metin halinde aktardığı için parola püskürtme (password-spray) saldırılarının enincil hedefidir.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "siber-ce63c1b629",
+  "agent": "siber",
+  "score": 7,
+  "title": "Apache ActiveMQ ve Vim İçin Kritik Kod Çalıştırma Açıkları",
+  "summary": "Apache ActiveMQ Classic ve Vim'de, kimlik doğrulamasız veya özel dosyalarla sistem komutu çalıştırılmasına yol açan kritik açıklar tespit edildi.",
+  "learn": "Vim modeline açığı, düzenleme talimatı içeren satırların terminal tuş kodlarını değiştirmesine izin vererek, güvenilmeyen bir metin dosyasının açılmasıyla bile yerel komutların çalıştırılabilmesine kapı aralar.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "siber-a5fdead7c0",
+  "agent": "siber",
+  "score": 7,
+  "title": "PyPI Kütüphanesine Zararlı Yazılım Sızdırıldı: adalflow Hedefte",
+  "summary": "Python paket yöneticisi PyPI üzerinde yer alan adalflow kütüphanesinin 9 sürümüne, yapay zekâ ve bulut anahtarlarını çalan zararlı kod eklendi.",
+  "learn": "Paket yöneticilerinde __init__.py dosyası boş olsa bile, paket açıklamalarındaki metin alanları (JSON API yedekleri) istismar edilerek dışarıdan zararlı kod indirip çalıştırmak mümkündür.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "teknoloji-e007908152",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Tesla FSD 15.2 yayınlandı: Grok entegrasyonu ve Tap to Go geldi",
+  "summary": "Tesla'nın yeni FSD 15.2 güncellemesi, sesli komutla Grok kullanımı ve dokunulan yere park etme özellikleri getiriyor.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "teknoloji-87b011e132",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Android 18'e kuantum sonrası şifreleme geliyor",
+  "summary": "Android 18 Beta 1 kodları, uygulama bağlantılarında hibrit kuantum sonrası anahtar değişimini varsayılan yapıyor.",
+  "learn": "",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "teknoloji-bbde455820",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Rekabet Kurumu'ndan Yapay Zeka Devlerine Erken Müdahale",
+  "summary": "Rekabet Kurumu Başkanı Birol Küle, Google hakkında 6 soruşturma yürütüldüğünü ve Meta'nın WhatsApp entegrasyonuna geçici tedbir alındığını açıkladı.",
+  "learn": "Geçici tedbir kararları, nihai karar çıkana kadar piyasada telafisi güç zararların önlenmesi için rekabet otoritelerinin uyguladığı acil durdurma veya düzenleme mekanizmasıdır.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "teknoloji-f0ce78527a",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "Claude Desktop'taki 'Umber Finch' Modülü Test Amaçlı Kapatıldı",
+  "summary": "Anthropic, Claude Desktop uygulamasında bilgisayarları tarayabilen ve 136 farklı bilgi alabilen Umber Finch modülünün test aşamasında kapatıldığını açıkladı.",
+  "learn": "Masaüstü yapay zeka istemcileri yerel dosyalara ve sistem ayarlarına erişebildiği için tarayıcı tabanlı araçlara kıyasla daha geniş yetkilere ihtiyaç duyar.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "teknoloji-31c8b7c156",
+  "agent": "teknoloji",
+  "score": 6,
+  "title": "Sony'nin Yeni PlayStation Politikası Veri Kullanımına İzin Veriyor",
+  "summary": "Sony'nin güncellenen PlayStation gizlilik politikası, oyuncu verilerinin yapay zeka modellerinin eğitimi için toplanmasını öngörüyor.",
+  "learn": "Kullanıcı sözleşmelerinde 'devre dışı bırakma' (opt-out) seçeneğinin bulunmaması, kişisel verilerin veri işleme süreçlerine onay zorunluluğunu ortadan kaldırdığı için hukuki tartışmalar yaratır.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "teknoloji-d700cb83da",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "NVIDIA Çip İhracatını Kısıtlayan Yasa 1 Ocak'ta Yürürlükte",
+  "summary": "ABD Başkanı Trump'ın veto etmeme kararıyla NVIDIA çiplerinin Çin'e ihracatını kısıtlayan tasarı 1 Ocak 2027'de yürürlüğe giriyor.",
+  "learn": "Borsa şirketlerinin hisse değerlerindeki yıllık düşüş trendleri, jeopolitik riskler ve ihracat kısıtlamaları gibi makroekonomik kararlardan doğrudan etkilenir.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "bilim-a33f7c472d",
+  "agent": "bilim",
+  "score": 7,
+  "title": "Çin'deki mağarada 140.000 yıllık Denisovalı ön kol kemiği bulundu",
+  "summary": "Çin'in güneybatısındaki mağarada ZooMS yöntemiyle tespit edilen ilk Denisovalı ön kol kemiği ve 4 nadir fosil gün yüzüne çıkarıldı.",
+  "learn": "ZooMS yöntemi, DNA'nın tamamen bozulduğu çok eski kemiklerde bile protein kalıntılarının amino asit dizilimine bakarak tür tespiti yapılmasına olanak tanır.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "gundem-25d4b9479c",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Yargıtay'dan izinsiz sanal harcama ve banka kusuru kararı",
+  "summary": "Tamirciye verilen telefonda döviz ve altınları bozdurarak 12.312 dolar harcama yapan hırsızlık vakasında, Yargıtay güvenlik teyidi vermeyen bankayı asli kusurlu buldu.",
+  "learn": "3D secure şifresi sms ile gönderilip girilse dahi, bankalar olağan dışı saatlerdeki şüpheli ve yüksek tutarlı transferlerde ek güvenlik teyidi almakla yükümlüdür; aksi halde asli kusurlu sayılabilirler.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "gundem-914f2ba486",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Meta hesap kapatma ve yaş gereksinimi mağduriyeti",
+  "summary": "Meta, yaş gereksinimi ihlali gerekçesiyle yetişkin kullanıcıların hesaplarını kapatırken, kullanıcılar CİMER ve noter ihtarnamesine rağmen muhatap bulamıyor.",
+  "learn": "Dijital platformlarda doğrulama ve destek mekanizmalarının yetersiz kalması, kullanıcıların yasal haklarını aramak için noter ihtarnamesi veya CİMER gibi resmi yollara başvurmasını zorunlu hale getirebiliyor.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "gundem-3a609bb7b3",
+  "agent": "gundem",
+  "score": 7,
+  "title": "2027 yılı TÜBİTAK proje bursları ve destek tutarları arttı",
+  "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'ın duyurusuyla 2027 yılı TÜBİTAK bursları arttı; lisans 7.500 TL, doktora toplam desteği 53.500 TL oldu.",
+  "learn": "Akademik projelerdeki performans ödemeleri, temel burs tutarlarının üzerine eklenerek araştırmacılara bilimsel çıktılarına göre esnek ve yüksek gelir imkanı sağlar.",
+  "at": "2026-12-28T21:37:23.181789+03:00"
  }
 ]

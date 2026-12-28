@@ -229,6 +229,41 @@
     "olay": "Lumière kardeşler, Paris'te Boulevard des Capucines'deki Grand Café'de izleyiciden ücret alınan ilk gösterimlerini yaparak dünyanın ilk gerçek sinema gösterisini gerçekleştirmiş oldular.",
     "neden": "Bu gösterim, sadece sinema sanatının doğuşunu simgelemekle kalmamış, aynı zamanda eğlencenin endüstrileşip küresel bir ekonomik sektöre dönüşmesinin de ilk adımı olmuştur."
    }
+  },
+  "2026-12-28-aksam": {
+   "soz": {
+    "metin": "Bin millik bir yolculuk tek bir adımla başlar.",
+    "sahibi": "Lao Tzu",
+    "eser": "Tao Te Ching"
+   },
+   "felsefe": {
+    "dusunur": "Lao Tzu",
+    "fikir": "Wu Wei (Eylemsizlik veya Akışına Bırakma)",
+    "aciklama": "Wu Wei, doğanın akışına direnmeden, gereksiz zorlamalardan kaçınarak hareket etmeyi savunur. Bu, hiçbir şey yapmamak anlamına gelmez; aksine doğru zamanda, doğru ve zahmetsiz bir çaba göstermektir. Nehir suyunun kayaları aşındırırken sertliğe karşı esnek kalması gibi, sorunları çözerken de zihinsel olarak zorlamadan çözüm bulmayı hedefler.",
+    "hayata": "Bugün karşılaştığın karmaşık bir sorunda hemen panikleyip zorlamak yerine, bir adım geri çekil ve işin doğal akışına odaklan."
+   },
+   "merak": {
+    "baslik": "Güneş'in Çekirdeğinde Üretilen Işığın Dünyaya Yolculuğu",
+    "metin": "Güneş'in çekirdeğinde nükleer füzyon tepkimeleriyle üretilen bir foton (ışık parçacığı), Güneş'in yoğun dış katmanlarından kaçıp uzay boşluğuna çıkabilmek için ortalama 100 bin yıl boyunca milyarlarca kez çarpışır. Ancak bu çetin engelli koşuyu tamamlayıp uzaya fırladıktan sonra, Dünya'ya ulaşması sadece 8 dakika 20 saniye sürer."
+   },
+   "bilgi": {
+    "baslik": "Banka Hisseleri ve Portföy Çeşitlendirmesi",
+    "metin": "Borsa İstanbul'da banka hisseleri gibi sektörel hareketler, genel piyasa trendlerini doğrudan etkiler. Tek bir şirkete yatırım yapmak yerine farklı sektörlere yayılan bir sepet oluşturmak riski azaltır. Örneğin, toplam 10 bin TL'lik bir bütçeyle tek bir banka hissesi almak yerine, bu tutarı farklı sektörlerdeki üç ayrı şirkete bölüştürmek olası dalgalanmalarda portföyü korur. Bu strateji, yatırımlarınızı tek bir sarsıntıya karşı dayanıklı hâle getirir.",
+    "ornek": "10 bin TL ile tek hisse almak yerine 3.300 TL'lik üç farklı sektör hissesi almak."
+   },
+   "terim": {
+    "kelime": "Portföy",
+    "anlam": "Bir yatırımcının riskleri dağıtmak amacıyla sahip olduğu hisse senedi, tahvil, altın ve nakit gibi tüm varlıkların toplamıdır."
+   },
+   "taktik": {
+    "baslik": "Yıl Sonu Kredi Kartı Kampanya ve Puan Kontrolü",
+    "metin": "Yılın son günlerinde cüzdanınızdaki ve mobil uygulamalardaki kredi kartı puanlarınızı kontrol edin. Bankaların sunduğu arkadaşını öner kampanyaları veya özel harcama indirimlerini inceleyerek biriken ekstre puanlarınızı silinmeden önce alışverişlerinizde kullanın."
+   },
+   "tarihte": {
+    "yil": "1895",
+    "olay": "Alman bilim insanı Wilhelm Röntgen, X ışınlarını keşfettiğini duyurdu.",
+    "neden": "Bu keşif, tıp dünyasında devrim yaratarak insan vücudunun içinin ameliyatsız incelenmesini sağladı ve modern radyolojinin temellerini attı."
+   }
   }
  }
 }
