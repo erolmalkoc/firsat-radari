@@ -127,6 +127,29 @@ def corner_page(corner):
 </section>"""
 
 
+def ing_page(ing):
+    """İngilizce köşesi: sabah yeni kelimeler, akşam tekrar testi (cevaplar ayrı sayfada)."""
+    if not ing:
+        return ""
+    bas = lambda h, p: (f'<div class="ctitle"><span>🗣</span><div><h2>{h}</h2><p>{p}</p></div></div>')
+    if ing.get("yeni"):
+        kutu = "".join(f"""<div class="kel"><div class="kb"><h3>{e(k['kelime'])}</h3><i>{e(k['tur'])}</i></div>
+          <div class="ok">🔊 {e(k['okunus'])}</div><div class="an">{e(k['anlam'])}</div>
+          <p class="en">{e(k['cumle'])}</p><p class="tr">{e(k['ceviri'])}</p>
+          <div class="ip">💡 {e(k['ipucu'])}</div></div>""" for k in ing["yeni"])
+        return (f'<section class="corner">{bas(str(len(ing["yeni"])) + " Yeni Kelime", "Sesli oku; akşam bülteninde soracağım")}'
+                f'{kutu}</section>')
+    harf = "ABCD"
+    ne = lambda y: "bu sabahtan" if y == 0 else "dünden" if y == 1 else f"{y} gün önceden"
+    soru = "".join(f"""<div class="soru"><h3>{i}. <u>{e(s['kelime'])}</u> ne demek?</h3><p class="en">{e(s['cumle'])}</p>
+        <div class="sik">{''.join(f'<span><b>{harf[j]}</b>{e(x)}</span>' for j, x in enumerate(s['siklar']))}</div></div>"""
+                   for i, s in enumerate(ing["test"], 1))
+    cevap = "".join(f"<p><b>{i}. {harf[s['dogru']]}</b> · {e(s['kelime'])}: {e(s['siklar'][s['dogru']])} <small>({ne(s['yas'])})</small></p>"
+                    for i, s in enumerate(ing["test"], 1))
+    return (f'<section class="corner">{bas("Kelime Testi", "Bakmadan cevapla, cevaplar sonraki sayfada")}{soru}'
+            f'<div class="cevap"><h2>✅ Kelime testi cevapları</h2>{cevap}</div></section>')
+
+
 def takvim_page(gunler):
     """Sabah bülteni: önümüzdeki günlerin son günleri ve olayları."""
     if not gunler:
@@ -178,7 +201,7 @@ def pazar_page(p):
     return out
 
 
-def build(cards, title_time, corner, shrink, for_you=None, takvim=None, pazar=None):
+def build(cards, title_time, corner, shrink, for_you=None, takvim=None, pazar=None, ing=None):
     now = datetime.now(A.TR)
     date_str = f"{now.day} {AYLAR[now.month - 1]} {now.year} · {GUNLER[now.weekday()]} · {title_time}"
     live = sorted(cards, key=lambda c: (-c["score"], days_left(c.get("deadline")) or 99))
@@ -238,6 +261,7 @@ def build(cards, title_time, corner, shrink, for_you=None, takvim=None, pazar=No
   <div class="top3">{top_html}</div>
 </div>
 {corner_page(corner)}
+{ing_page(ing)}
 {pazar_page(pazar)}{takvim_page(takvim)}
 <div class="page">{''.join(secs)}{kisa_bolum(kisa)}
 <div class="disc">Fırsat Radarı · {e(date_str)} · Haber/forum/sosyal medya kaynaklarından yapay zekâ ile özetlenir. Yatırım tavsiyesi değildir.</div></div>
@@ -339,6 +363,13 @@ p, li { orphans: 3; widows: 3; }
 .kk { background: #fff; border-radius: 14px; padding: 11px 13px; margin-bottom: 3mm; border-left: 6px solid var(--c1); break-inside: avoid; }
 .kk h3 { font-size: 17px; margin: 3px 0 4px; } .kk p { font-size: 15.5px; line-height: 1.42; color: #334155; }
 .kk .src { margin-top: 5px; }
+
+.kel { background: #fff; border-radius: 16px; padding: 13px 15px; margin-bottom: 4mm; border-left: 7px solid #0369a1; box-shadow: 0 3px 12px #0f172a12; break-inside: avoid; }
+.kb { display: flex; align-items: baseline; gap: 10px; } .kb h3 { font-size: 25px; color: #075985; } .kb i { font-size: 14px; color: #64748b; }
+.ok { font-size: 15px; color: #475569; } .an { font-size: 18px; font-weight: 800; margin: 3px 0 7px; }
+.en { font-size: 16.5px; font-weight: 600; color: #1e293b; } .tr { font-size: 15.5px; color: #475569; }
+.ip { background: #e0f2fe; color: #0c4a6e; border-radius: 11px; padding: 8px 11px; margin-top: 8px; font-size: 15px; line-height: 1.4; }
+.soru .en { font-weight: 500; font-style: italic; } .cevap > h2 { font-size: 23px; margin-bottom: 4mm; color: #4c1d95; }
 
 /* HABERLER */
 .page { padding: 7mm 5mm; -webkit-box-decoration-break: clone; box-decoration-break: clone; }

@@ -17,6 +17,7 @@ import agents as A
 import daily
 import ekler
 import foryou
+import ingilizce
 import report
 import secki
 import settings
@@ -247,7 +248,8 @@ def send_bulletin(force=False):
         an = datetime.now(A.TR)
         takvim = ekler.takvim(live) if an.hour < 17 else None  # sabah bülteni
         pazar = ekler.pazar(cards) if an.weekday() == 6 and an.hour >= 17 else None  # pazar akşamı
-        pdf = report.make_pdf(cards, corner=corner, for_you=fy, takvim=takvim, pazar=pazar)
+        ing = ingilizce.bolum(an)  # sabah yeni kelimeler, akşam tekrar testi
+        pdf = report.make_pdf(cards, corner=corner, for_you=fy, takvim=takvim, pazar=pazar, ing=ing)
         print(f"[{datetime.now():%H:%M}] PDF hazır: {pdf.name} ({len(cards)} başlık)", flush=True)
         if tg.enabled():
             if bekle:
@@ -259,7 +261,9 @@ def send_bulletin(force=False):
             yarin = (now + timedelta(days=1)).strftime("%Y-%m-%d")
             reminders = [c for c in live if c not in cards and c.get("deadline") == yarin] if now.hour >= 17 else []
             tg.send_report(pdf, cards, reminders, corner,
-                           "🗓 Haftanın özeti ve mini test de PDF'te." if pazar else "")
+                           "🗓 Haftanın özeti ve mini test de PDF'te." if pazar else
+                           f"🗣 {len(ing['yeni'])} yeni İngilizce kelime de PDF'te." if ing and ing.get("yeni") else
+                           "🗣 İngilizce kelime testi de PDF'te." if ing else "")
             tg.mark_sent(cards)
             ekler.hafta_kaydet(cards)
             print("  → Telegram: bülten gönderildi", flush=True)
