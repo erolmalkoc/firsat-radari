@@ -633,10 +633,14 @@ def run_agent(agent):
         c["news_date"] = news_date(c).isoformat()
     cards = [c for c in cards if is_fresh(c)]  # süresi geçmiş / bayat haber yayınlanmaz
     if cards:
-        try:
-            cards = enrich(cards)
-        except Exception as e:  # zenginleştirme olmazsa taslak kartlar yine yayınlanır
-            print(f"[{agent['id']}] zenginleştirme atlandı: {e}", flush=True)
+        for deneme in (1, 2):  # Gemini yoğunsa bir dakika sonra bir kez daha
+            try:
+                cards = enrich(cards)
+                break
+            except Exception as e:  # yine olmazsa taslak kartlar yayınlanır
+                print(f"[{agent['id']}] zenginleştirme {'atlandı' if deneme == 2 else 'tekrar denenecek'}: {e}", flush=True)
+                if deneme == 1:
+                    time.sleep(60)
         cards = [c for c in cards if is_fresh(c)]  # zenginleştirme son tarihi bulmuş olabilir
         cards = [c for c in cards if c["score"] >= MIN_SCORE]  # dolgu kartları alma
         for c in cards:  # başlık değişmiş olabilir — kimliği yeniden üret
