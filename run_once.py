@@ -29,7 +29,7 @@ def build_site():
     payload.pop("for_you", None)
     payload["settings"] = {k: payload["settings"][k] for k in ("auto_scan", "interval_hours")}
     payload["settings"]["interval_hours"] = 12  # bekci.py zamanlaması
-    n = datetime.now(timezone.utc).replace(minute=45, second=0, microsecond=0)
+    n = datetime.now(timezone.utc).replace(minute=20, second=0, microsecond=0)
     while n <= datetime.now(timezone.utc) or n.hour not in (5, 17):
         n += timedelta(hours=1)
     payload["next_scan"] = n.isoformat()

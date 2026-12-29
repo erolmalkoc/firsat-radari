@@ -153,10 +153,14 @@ def son_editor():
     """Aynı konuyu tek habere indirir, harfleri onarır. Hata olursa kartlar olduğu gibi kalır."""
     status["current"] = "editor"
     for ad, is_ in (("Tekrar temizliği", _tekrarlar), ("Harf onarımı", _harfler)):
-        try:
-            print(f"[{datetime.now():%H:%M}] {ad}: {is_()}", flush=True)
-        except Exception as e:
-            print(f"[{datetime.now():%H:%M}] {ad} atlandı: {e}", flush=True)
+        for deneme in (1, 2):  # Gemini yoğunsa bir dakika sonra bir kez daha
+            try:
+                print(f"[{datetime.now():%H:%M}] {ad}: {is_()}", flush=True)
+                break
+            except Exception as e:
+                print(f"[{datetime.now():%H:%M}] {ad} {'atlandı' if deneme == 2 else 'tekrar denenecek'}: {e}", flush=True)
+                if deneme == 1:
+                    time.sleep(60)
 
 
 def _tekrarlar():

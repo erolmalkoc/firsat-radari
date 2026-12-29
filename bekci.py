@@ -1,5 +1,6 @@
 """Saat bekçisi (.github/workflows/saat.yml): GitHub zamanlamaları saatlerce gecikebildiği için
-her saat uyanır, bülten saati yaklaştıysa bekler ve taramayı tam zamanında başlatır."""
+uyandığında sıradaki bülteni bekler ve taramayı tam zamanında başlatır. GitHub bekçiyi 5-8 saatte bir
+uyandırabiliyor; bekleme bir işin süresini aşarsa nöbeti yeni bir bekçiye devreder."""
 import json
 import os
 import subprocess
@@ -9,17 +10,21 @@ from pathlib import Path
 
 import settings
 
-ONCE = 45 * 60      # tarama, gönderimden bu kadar önce başlar
-PENCERE = 5 * 3600  # bülten saatine bundan az kaldıysa bekle (iş sınırı 6 saat)
+ONCE = 70 * 60       # tarama, gönderimden bu kadar önce başlar (Gemini yoğunken 50 dk sürebiliyor)
+YAKIN = 5 * 3600     # bülten bu kadar yakınsa kaçan bülten için ayrı tarama yapma
+PENCERE = 11 * 3600  # taramaya bundan az kaldıysa bekle
+NOBET = 5 * 3600     # tek işin en uzun beklemesi (iş sınırı 5,5 saat)
 
 
 def karar(now, last_bulletin, last_scan, s):
     """Taramaya kadar beklenecek saniye; None = şimdilik iş yok."""
     kalan = settings.seconds_to_bulletin(s, now)
-    if kalan <= PENCERE:
+    if kalan <= YAKIN:
         return max(0, kalan - ONCE)
-    taze = last_scan and now - datetime.fromisoformat(last_scan) < timedelta(hours=2)
-    return 0 if settings.bulletin_due(last_bulletin, s, now) and not taze else None
+    if settings.bulletin_due(last_bulletin, s, now):
+        taze = last_scan and now - datetime.fromisoformat(last_scan) < timedelta(hours=2)
+        return None if taze else 0
+    return kalan - ONCE if kalan - ONCE <= PENCERE else None
 
 
 def tarama_suruyor():
@@ -37,8 +42,11 @@ if __name__ == "__main__":
         print("Tarama zaten sürüyor")
     else:
         print(f"Tarama {bekle / 60:.0f} dk sonra başlatılacak", flush=True)
-        time.sleep(bekle)
-        if tarama_suruyor():
+        time.sleep(min(bekle, NOBET))
+        if bekle > NOBET:
+            subprocess.run(["gh", "workflow", "run", "saat.yml", "--ref", "main"], check=True)
+            print("Nöbet yeni bekçiye devredildi")
+        elif tarama_suruyor():
             print("Tarama zaten sürüyor")
         else:
             subprocess.run(["gh", "workflow", "run", "tarama.yml", "--ref", "main"], check=True)
