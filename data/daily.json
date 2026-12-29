@@ -264,6 +264,40 @@
     "olay": "Alman bilim insanı Wilhelm Röntgen, X ışınlarını keşfettiğini duyurdu.",
     "neden": "Bu keşif, tıp dünyasında devrim yaratarak insan vücudunun içinin ameliyatsız incelenmesini sağladı ve modern radyolojinin temellerini attı."
    }
+  },
+  "2026-12-29": {
+   "soz": {
+    "metin": "Ne ekersen onu biçersin.",
+    "sahibi": "Atasözü"
+   },
+   "felsefe": {
+    "dusunur": "Friedrich Nietzsche",
+    "fikir": "Amor Fati (Kaderini Sevmek)",
+    "aciklama": "Nietzsche, insanın başına gelen iyi ya da kötü her şeyi olduğu gibi kabul etmesini ve hatta bunu sevmesini önerir. Hayatta karşılaşılan zorluklar, acılar ve engeller birer ceza değil, bireyin karakterini şekillendiren ve onu güçlendiren kaçınılmaz deneyimlerdir. Kaderden kaçmak yerine ona sahip çıkmak gerekir.",
+    "hayata": "Bugün planlarının ters gittiği ya da beklenmeyen bir engelle karşılaştığın an, durumu şikayet etmek yerine bu engeli büyümek için bir fırsat olarak gör."
+   },
+   "merak": {
+    "baslik": "Ay'ın Kütleçekim Anomalileri",
+    "metin": "Ay'ın yüzeyindeki bazı bölgelerde yerçekimi diğer yerlere göre daha fazladır; bu gizemli bölgelere 'mascon' yani kütle konsantrasyonları denir. Bilim insanları, milyarlarca yıl önce Ay'ın altına çarpan devasa asteroitlerin yüksek yoğunluklu metalik kalıntılar bıraktığını ve bunun yerçekimini yerel olarak yaklaşık yüzde bir oranında artırdığını keşfetmiştir."
+   },
+   "bilgi": {
+    "baslik": "Kredi Kartı Puanlarını Nakite Dönüştürme Mantığı",
+    "metin": "Yıl sonu yaklaşırken bankaların kartlarında biriken puanlar ve kampanyalar sıfırlanma riski taşır veya enflasyon karşısında değer kaybeder. Puanları çöpe atmak yerine anlaşmalı kafe, restoran, giyim veya teknoloji harcamalarında indirim olarak kullanmak, doğrudan nakit tasarrufu sağlar. Örneğin, yıl içinde biriken 500 liralık MaxiPuan'ı günlük alışverişte kullanmak, cebinizden o kadar az nakit çıkması demektir.",
+    "ornek": "Aylık 5000 lira gıda harcaması yapan biri, %20 indirim sağlayan bir gençlik kampanyasını kullanarak 1000 lira tasarruf edebilir; bu indirim doğrudan net kâr anlamına gelir."
+   },
+   "terim": {
+    "kelime": "Mascon",
+    "anlam": "Ay kabuğunun altındaki yoğun kütle birikintileri nedeniyle yerçekiminin normalden daha yüksek ölçüldüğü bölgeler."
+   },
+   "taktik": {
+    "baslik": "Findeks Kredi Notu Ücretsiz Sorgulama Fırsatı",
+    "metin": "Findeks, belirli dönemlerde veya kampanyalar kapsamında ücretsiz kredi notu sorgulama hakkı sunar. Yıl sonu kapanış döneminde finansal sağlığınızı kontrol etmek için mobil bankacılık uygulamalarınızdaki ücretsiz raporlama araçlarını veya resmi kampanyaları bugün kontrol ederek kredi notunuzu öğrenin ve olası riskleri önceden görün."
+   },
+   "tarihte": {
+    "yil": "1990",
+    "olay": "1961 yılında işletmeden kaldırılan tramvay, İstiklal Caddesi'nde çalışmaya başladı.",
+    "neden": "Bu gelişme, tarihi ve nostaljik bir ulaşım aracının modern kentin kamusal alanına yeniden kazandırılması açısından kültürel bir dönüm noktasıdır."
+   }
   }
  }
 }

@@ -1825,5 +1825,248 @@
   "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır'ın duyurusuyla 2027 yılı TÜBİTAK bursları arttı; lisans 7.500 TL, doktora toplam desteği 53.500 TL oldu.",
   "learn": "Akademik projelerdeki performans ödemeleri, temel burs tutarlarının üzerine eklenerek araştırmacılara bilimsel çıktılarına göre esnek ve yüksek gelir imkanı sağlar.",
   "at": "2026-12-28T21:37:23.181789+03:00"
+ },
+ {
+  "id": "banka-8123291d0b",
+  "agent": "banka",
+  "score": 9,
+  "title": "Emekli Promosyonlarında 40 Bin TL'ye Varan Teklifler İçin Son 2 Gün",
+  "summary": "VakıfBank ve diğer bankaların sunduğu 30-40 bin TL'ye varan emekli promosyon ve ek ödül kampanyaları 31 Aralık'ta bitiyor.",
+  "learn": "Mevcut bankasında devam eden promosyon taahhüdü bulunan emeklilerin banka değiştirmesi durumunda, kalan süreye ilişkin promosyon tutarının iadesi yükümlülüğü doğabilir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "banka-c608b2336d",
+  "agent": "banka",
+  "score": 7,
+  "title": "Mevduat Faizlerinde Son Durum: 1 ve 2 Milyon TL'nin 32 Günlük Getirisi",
+  "summary": "Aralık 2026 itibarıyla bankaların TL mevduat faizleri yüzde 45 seviyesine ulaştı; 32 günlük vadeli hesap getirileri karşılaştırılıyor.",
+  "learn": "Aynı nominal faiz oranını sunan iki farklı banka, farklı vade sonu hesaplama yöntemleri veya kesintiler nedeniyle yatırımcıya farklı net getiriler ödeyebilir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "banka-b9f346f033",
+  "agent": "banka",
+  "score": 7,
+  "title": "İhtiyaç Kredilerinde Efektif Yıllık Maliyet Yüzde 131'e Ulaştı",
+  "summary": "Uzmanlar, 100 bin TL'lik ihtiyaç kredisinin vergi ve masraflar dahil efektif yıllık maliyetinin yüzde 103-131 arasında değiştiğini belirtiyor.",
+  "learn": "Kredilerin yalnızca aylık faiz oranına bakmak yanıltıcıdır; dosya masrafı, vergiler ve sigortalar dahil edilerek hesaplanan 'efektif yıllık maliyet' borcun gerçek yükünü gösterir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "kart-dc03d786c7",
+  "agent": "kart",
+  "score": 9,
+  "title": "Market harcamalarınıza 1.300 TL'ye varan MaxiPuan",
+  "summary": "Maximum Kart ile 31 Aralık 2026'ya kadar marketlerden yapılacak 15.000 TL ve üzeri harcamalarda 1.300 TL'ye varan MaxiPuan kazanabilirsiniz.",
+  "learn": "Kampanya kazançları müşteri bazındadır ve TROY logolu kart kullanımı ile yenilenen Maximum Mobil uygulamasından katılım ek avantajlar sağlar.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "kart-5a2422545e",
+  "agent": "kart",
+  "score": 8,
+  "title": "TROY kartınızla PttAVM, idefix ve D&R'da indirimler",
+  "summary": "İş Bankası TROY kart sahipleri yıl sonuna kadar PttAVM, idefix ve D&R alışverişlerinde anında indirimler kazanıyor.",
+  "learn": "Dijital platformlarda kupon kodlarının sepette manuel olarak ilgili alanlara girilmesi, indirimden yararlanmanın ön koşuludur.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "kart-251345ee14",
+  "agent": "kart",
+  "score": 8,
+  "title": "Maximum Kart ile e-ticarette 3.500 TL'ye varan MaxiPuan",
+  "summary": "Amazon, Hepsiburada, Trendyol, n11 ve Pazarama'da 31 Aralık 2026'ya kadar 3.500 TL'ye varan MaxiPuan kazanabilirsiniz.",
+  "learn": "Aynı gün içinde aynı e-ticaret firmasından yapılan alışverişlerin yalnızca biri kampanya kapsamında değerlendirilir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "kart-a252ab801e",
+  "agent": "kart",
+  "score": 8,
+  "title": "Aralık ayı MaxiPuan kampanyalarında ilave %10 kazanç",
+  "summary": "Aralık ayındaki MaxiPuan kampanyalarına Maximum Mobil'den katılanlara, kazanılan puanlar üzerinden azami 250 TL ek %10 MaxiPuan veriliyor.",
+  "learn": "Esas kampanyadan iade veya iptal yapılması durumunda, bu kampanyadan kazanılan ilave MaxiPuanlar da geri alınır.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "kart-2e994a0ea9",
+  "agent": "kart",
+  "score": 7,
+  "title": "Sabiha Gökçen Havalimanı'nda %50 indirimli lounge ve fast track",
+  "summary": "Aidatlı İş Bankası bireysel kredi kartlarıyla Sabiha Gökçen Havalimanı'nda lounge ve hızlı geçiş hizmetleri %50 indirimli.",
+  "learn": "İşCep üzerinden dijital ödeme yapılmadığı durumlarda, kart sahiplerinin kapıda görevli personele kartlarını ibraz etmesi gereklidir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "kart-ec3c5b1e17",
+  "agent": "kart",
+  "score": 6,
+  "title": "Stradivarius alışverişlerinizde %10 indirim fırsatı",
+  "summary": "Stradivarius mağazalarından yapacağınız harcamalarda %10 indirim ayrıcalığı sunuluyor.",
+  "learn": "",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "ekonomi-76a64b3a22",
+  "agent": "ekonomi",
+  "score": 9,
+  "title": "Asgari ücret zammı ile günlük brüt 1.432,20 TL oldu",
+  "summary": "Yüzde 30,08'lik asgari ücret artışıyla 1 Ocak 2027'den itibaren aylık net asgari ücret 36.521,10 TL olarak uygulanmaya başladı.",
+  "learn": "Asgari ücret sadece en düşük maaşı belirlemez; kıdem tazminatı tavanından genel sağlık sigortası primlerine kadar yüzlerce yasal parametreyi doğrudan günceller.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "ekonomi-d551b94710",
+  "agent": "ekonomi",
+  "score": 7,
+  "title": "Kuryeler için SRC-KURYE belgesi süresi uzatıldı",
+  "summary": "Ulaştırma ve Altyapı Bakanlığı, kuryelerin alması gereken mesleki yeterlilik belgesi için son tarihi 1 Temmuz 2027'ye kadar uzattı.",
+  "learn": "15 Mayıs 2025'teki yönetmelik değişikliğiyle kurye işletmeciliği ilk kez resmi olarak tanımlanmış ve kuryelere herhangi bir taşıma süresi taahhüdünde bulunma yasağı getirilmiştir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "ekonomi-3a96b5b0be",
+  "agent": "ekonomi",
+  "score": 6,
+  "title": "2027 yılı kamu lojmanları aylık kira bedelleri açıklandı",
+  "summary": "Kamu konutlarının 2027 kira bedelleri metrekare başına tipine göre 13,08 TL ile 26,81 TL arasında belirlendi.",
+  "learn": "Kamu lojmanlarında sayaçların ayrılamadığı durumlarda elektrik ve su giderleri, metrekare başına belirlenen sabit ek tarifeler üzerinden çalışanlardan tahsil edilir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "ekonomi-05457a2664",
+  "agent": "ekonomi",
+  "score": 6,
+  "title": "2027 yılı arabuluculuk asgari ücret tarifesi Resmi Gazete'de",
+  "summary": "Yeni yılda uygulanacak arabuluculuk ücretleri netleşti; parayla ölçülemeyen uyuşmazlıklarda ilk iki saat için 6 bin lira ödenecek.",
+  "learn": "Dava şartı arabuluculukta taraflara ulaşılamaması veya görüşmenin iki saatten kısa sürmesi durumunda ödenmeyen ücretler Adalet Bakanlığı bütçesinden karşılanır.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "borsa-e1bdb49225",
+  "agent": "borsa",
+  "score": 7,
+  "title": "Bankacılık sektörü için 2027 kâr ve hedef fiyatlar güncellendi",
+  "summary": "ÜNLÜ & Co, AKBNK, GARAN, ISCTR, YKBNK, HALKB, VAKBN ve TSKB'nin de dahil olduğu bankacılık sektörü için tahminlerini yeniledi.",
+  "learn": "Carry trade pozisyonlarının çözülmesi ve yüksek enflasyon gibi faktörler bankacılık sektörünün net faiz marjı artış beklentilerini yarı yarıya düşmesine yol açar.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "borsa-90893502fc",
+  "agent": "borsa",
+  "score": 6,
+  "title": "Borsa İstanbul'da GLRYH ve GENIL hisselerine VBTS tedbiri",
+  "summary": "Borsa İstanbul, Volatilite Bazlı Tedbir Sistemi kapsamında GLRYH ve GENIL paylarına bir ay süreyle kısıtlama getirdi.",
+  "learn": "Volatilite Bazlı Tedbir Sistemi (VBTS) tedbirleri, hisselerin pazar değişimlerinden bağımsız olarak 1 ay boyunca açığa satış ve kredili işlemleri kısıtlar.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "dunya-048a46dbed",
+  "agent": "dunya",
+  "score": 6,
+  "title": "İsrail ordusundan yapay zeka ve robotik muharebe birliği hamlesi",
+  "summary": "İsrail ordusu, tamamen otonom birliklere sahip olma hedefiyle 'Robotik, Otonom Sistemler ve Derinlik Harekatı Kuvveti'ni kurdu.",
+  "learn": "Otonom muharebe sistemleri, insan gücünün yetersiz kaldığı veya riskin çok yüksek olduğu operasyonlarda kayıpları azaltmak için tasarlanmış insansız araç ağlarıdır.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "dunya-b2f4f188c0",
+  "agent": "dunya",
+  "score": 7,
+  "title": "Putin, Rus füzesinin Finlandiya hava sahasını ihlal ettiğini kabul etti",
+  "summary": "Putin, Finlandiya lideri Stubb ile görüşmesinde Kh-101 seyir füzesinin hava sahasını ihlal etmesinin teknik bir arızadan kaynaklandığını belirtti.",
+  "learn": "Seyir füzeleri, jet motoru kullanarak uçak gibi alçak irtifada uçan ve rota değiştirme yeteneğine sahip güdümlü mühimmatlardır.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "siber-9a48f7c0c6",
+  "agent": "siber",
+  "score": 10,
+  "title": "Citrix Endpoint Management Bulut Veri Sızıntısı ve Kimlik Hırsızlığı",
+  "summary": "Citrix Endpoint Management bulut servisinde Noel arifesinde yaşanan veri ihlalinde müşteri verileri çalındı; tüm kimlik bilgilerinin yenilenmesi istendi.",
+  "learn": "Yazılım açıklarından kaynaklanan bulut ihlallerinde saldırganlar sadece o sistemi değil; Active Directory, VPN ve Wi-Fi şifreleri gibi sisteme bağlı tüm kurumsal köprüleri ele geçirebilir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "siber-b30bc570ed",
+  "agent": "siber",
+  "score": 10,
+  "title": "HaloPSA Sıfır Gün Açığı (Halo2Shell) Alarmı",
+  "summary": "HaloPSA platformundaki kimlik doğrulama gerektirmeyen kritik Halo2Shell sıfır gün açığı aktif olarak istismar ediliyor.",
+  "learn": "Kimlik doğrulama gerektirmeyen sıfır gün açıkları, saldırganların herhangi bir şifre kırmaya gerek kalmadan sistemin ana anahtarlarını (SYSTEM yetkisi) saniyeler içinde ele geçirmesini sağlar.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "teknoloji-9aa3ae928a",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "OpenAI, Intel Mac Desteğini Sonlandırıyor",
+  "summary": "OpenAI, Intel işlemcili Mac'lerde ChatGPT ve Codex desteğini 15 Ocak 2027'de sonlandırırken, geliştiriciler için iPhone tabanlı Codex Cloud özelliğini kullanıma sundu.",
+  "learn": "Apple silicon işlemcili Mac'lerde eski uygulamalar Rosetta aracılığıyla çalıştırılabilir; hangi sürümün yüklü olduğu Finder'daki 'Uygulamalar' klasöründen `Command + I` tuşlarına basılarak 'Tür' alanından kontrol edilebilir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "teknoloji-150c7047a1",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "VBT Yazılım'dan Banka Yazılım Sözleşmesi",
+  "summary": "VBT Yazılım, Türkiye'de yerleşik bir bankayla ana sistem yazılımlarının yenilenmesi için 1.32 milyon dolar değerinde üç yıllık sözleşme imzaladı.",
+  "learn": "",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "teknoloji-b7e39fa5c1",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "Samsung Bulut Sistemine Siber Saldırı",
+  "summary": "Samsung yarı iletken biriminin harici iş ortağından çalınan sertifikalarla bulut sistemine sızan saldırganlar, 1.625 kişisel veri kaydını indirdi.",
+  "learn": "Kurumsal siber güvenlikte en zayıf halka genellikle dışarıdan hizmet alınan harici iş ortaklarıdır; saldırganlar ana şirkete doğrudan saldırmak yerine taşeronların çaldıkları sertifikalarını ana sisteme sızmak için kullanır.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "bilim-d73e6bffd8",
+  "agent": "bilim",
+  "score": 8,
+  "title": "James Webb Uzay Teleskobu'ndan kırmızı nokta keşfi",
+  "summary": "James Webb Uzay Teleskobu verileri, 2026 yılında evrenin erken dönemlerine ait gizemli kırmızı noktaların tespitiyle gündeme geldi.",
+  "learn": "James Webb Uzay Teleskobu (JWST), insan gözünün göremediği kızılötesi dalga boylarında çalışarak milyarlarca yıl önceki uzak galaksilerin evrenin bebeklik dönemindeki ışığını yakalayabilir.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "gundem-8966e1b69c",
+  "agent": "gundem",
+  "score": 8,
+  "title": "İstanbul'da ekmeğe yüzde 35 zam talebi: 3 farklı fiyat masada",
+  "summary": "Buğday üretimindeki artışa rağmen un fiyatlarının 1.400 TL'ye çıkmasıyla fırıncılar zam talep etti; kabul edilirse 20 TL'lik ekmek 27 TL olacak.",
+  "learn": "Tarımsal rekoltenin yüksek olması her zaman hammadde fiyatlarının ucuzlayacağı anlamına gelmez; işçilik, enerji ve un gibi ara girdilerdeki artış nihai ürüne doğrudan yansır.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "gundem-8330e9edeb",
+  "agent": "gundem",
+  "score": 8,
+  "title": "2027 yılı emekli maaşı zammı: Tahmini rakamlar netleşiyor",
+  "summary": "Ocak ayında açıklanacak enflasyon rakamları beklenirken, altı aylık zam oranı senaryolarına göre en düşük emekli maaşı 25.900 TL ile 26.008 TL arasında hesaplanıyor.",
+  "learn": "Emekli ve memur maaş artışları tek bir aya değil, geride kalan 6 aylık dönemin TÜİK tarafından açıklanan resmi enflasyon farkına göre kümülatif olarak hesaplanır.",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "gundem-501c23e61a",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Nilüfer Apartmanı davası firarisi Irak'tan Türkiye'ye getirildi",
+  "summary": "Hatay'da depremde yıkılan Nilüfer Apartmanı davasının firari şüphelisi Irak'ta yakalanarak Türkiye'ye getirildi.",
+  "learn": "",
+  "at": "2026-12-29T11:29:37.869308+03:00"
+ },
+ {
+  "id": "gundem-46355f7741",
+  "agent": "gundem",
+  "score": 6,
+  "title": "ABD'nin Küba'ya müdahalesi X ve dünya gündeminin ilk sırasında",
+  "summary": "ABD Başkanı Trump'ın Küba'ya yönelik saldırı duyurusu, Türkiye ve dünya gündeminde en çok aranan başlık oldu.",
+  "learn": "",
+  "at": "2026-12-29T11:29:37.869308+03:00"
  }
 ]
