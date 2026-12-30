@@ -368,6 +368,40 @@
     "olay": "Amerikalı astronom Edwin Hubble, evrende Samanyolu'ndan başka galaksiler de olduğunu açıkladı.",
     "neden": "Bu keşif, insanlığın evrendeki yerini ve ölçeğini kökten değiştirerek modern astronominin çehresini şekillendirdi."
    }
+  },
+  "2026-12-30-aksam": {
+   "soz": {
+    "metin": "Akıl yaşta değil baştadır.",
+    "sahibi": "Atasözü"
+   },
+   "felsefe": {
+    "dusunur": "Aristoteles",
+    "fikir": "Altın Orta",
+    "aciklama": "Aristoteles'e göre erdem, aşırılık ile eksiklik arasındaki dengede, yani altın ortada bulunur. Örneğin cesaret, korkaklık ile atılganlık arasındaki doğru noktadır. Aşırı uçlar zararlıdır ve hayatın akışındaki dengeyi bozar.",
+    "hayata": "Bugün harcama yaparken veya bütçe planlarken ne aşırı kısıntı yap ne de savurgan ol, orta yolu seç."
+   },
+   "merak": {
+    "baslik": "63 Işık Yılı Uzaktaki Gezegenden Sinyal Alındı",
+    "metin": "Bilim insanları, gelişmiş bir teleskop dizisi kullanarak 63 ışık yılı uzaklıktaki uzak bir gezegenden gelen radyo sinyallerini inceledi. Bu sinyaller, evrendeki diğer gök cisimlerinin yaydığı doğal dalgaların analiz edilerek uzayın derinliklerindeki gizemlerin çözülmesine yardımcı oluyor. Işığın bile bu mesafeden bize ulaşması 63 yıl sürmektedir."
+   },
+   "bilgi": {
+    "baslik": "İhtiyaç Kredisi Maliyetleri ve Yıllık Efektif Faiz",
+    "metin": "Bankalardan çekilen ihtiyaç kredilerinin maliyeti sadece faiz oranından ibaret değildir; dosya masrafı, sigorta ve vergiler dahil edilerek hesaplanan yıllık efektif maliyet oranına bakılmalıdır. Güncel verilere göre ihtiyaç kredisinin yıllık maliyeti yüzde 103 ile yüzde 131 arasında değişmektedir. Kredi çekerken aylık taksit tutarının yanı sıra toplam geri ödemeyi ve yıllık maliyeti mutlaka hesaplamalısın.",
+    "ornek": "100.000 TL kredi çektiğinde, yıllık efektif maliyet yüzde 120 civarındaysa, bir yıl sonunda faiz ve masraflarla birlikte bankaya yapacağın toplam geri ödeme yaklaşık 220.000 TL'yi bulacaktır."
+   },
+   "terim": {
+    "kelime": "Efektif Faiz",
+    "anlam": "Bir kredinin veya yatırımın, anapara ve masraflar da dahil edilerek gerçek yıllık maliyetini veya getirisini gösteren oran."
+   },
+   "taktik": {
+    "baslik": "Yıl Sonu Kredi Kartı Puanlarını ve Kampanyaları Değerlendir",
+    "metin": "Yılın son gününde cüzdanındaki kredi kartı kampanyalarını kontrol et. Bankaların yılbaşı alışverişleri, market ve dijital platform harcamaları için sunduğu MaxiPuan veya benzeri chip-para fırsatlarını inceleyerek harcamalarını bu kampanyalarla eşleştir."
+   },
+   "tarihte": {
+    "yil": "1898",
+    "olay": "Gülhane Askerî Tıp Mektebi açıldı.",
+    "neden": "Osmanlı İmparatorluğu'nda modern tıp eğitiminin merkezi olan Gülhane, Türk tıp tarihinde bilimsel gelişmelere ve doktor yetiştirilmesine öncülük etmiştir."
+   }
   }
  }
 }

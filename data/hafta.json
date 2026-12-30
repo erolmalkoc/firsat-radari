@@ -2464,5 +2464,257 @@
   "summary": "MACFit harcamalarınızda 1.000 TL MaxiPuan kazanma fırsatını değerlendirin.",
   "learn": "",
   "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "kazan-4e3fe26de0",
+  "agent": "kazan",
+  "score": 9,
+  "title": "İBB burs sonuçları açıklandı: 125 bin öğrenciye 20 bin TL destek",
+  "summary": "İBB Genç Üniversiteli Eğitim Desteği kapsamında 125 bin öğrenciye 20 bin TL eğitim, 30 bin öğrenciye abonman ve 20 bin öğrenciye 5 bin TL kıyafet desteği verilecek.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "kazan-7c5d87c90a",
+  "agent": "kazan",
+  "score": 8,
+  "title": "TKDK 52 milyon avro bütçeli IPARD III 13. çağrı ilanını yayımladı",
+  "summary": "TKDK IPARD III 13. çağrısında 500 bin avroya kadar projelere %60-70 hibe sağlıyor; kadın, genç ve engelli yatırımcılara +10 sıralama puanı veriliyor.",
+  "learn": "IPARD hibe desteklerinde verilen ek puanlar hibe oranını doğrudan artırmaz; başvuruların bütçe sınırlı değerlendirme listesindeki sıralamasını üst sıraya taşır.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "kart-c54be0f6b5",
+  "agent": "kart",
+  "score": 9,
+  "title": "Yapay zekâ platform harcamalarına her ay %20 indirim",
+  "summary": "Seçili yapay zekâ platformlarında yapacağınız 300 TL ve üzeri harcamalarınıza her ay %20 indirim uygulanıyor.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "kart-da2964f967",
+  "agent": "kart",
+  "score": 8,
+  "title": "Yurt dışı internet alışverişlerine 250 TL MaxiPuan",
+  "summary": "Tek seferde yapacağınız 3.000 TL ve üzeri yurt dışı internet alışverişlerinize 250 TL MaxiPuan hediye ediliyor.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "kart-e956ad0014",
+  "agent": "kart",
+  "score": 7,
+  "title": "Penguen Kitabevi ve Flying Tiger harcamalarına MaxiPuan",
+  "summary": "Penguen Kitabevi mağazalarında 250 TL'ye, Flying Tiger alışverişlerinde ise 150 TL'ye varan MaxiPuan kazanma fırsatı sunuluyor.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "kart-d8dafa0a9f",
+  "agent": "kart",
+  "score": 7,
+  "title": "TROY Kart ile elektrikli araç şarjına 500 TL MaxiPuan",
+  "summary": "TROY logolu İş Bankası kartlarıyla elektrikli araç şarj istasyonlarında yapılan her 400 TL ve üzeri harcamaya %20, toplamda 500 TL MaxiPuan veriliyor.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "kart-aecdae8660",
+  "agent": "kart",
+  "score": 6,
+  "title": "İşCep'e özel Kiralarsın elektronik kiralamada %10 indirim",
+  "summary": "İşCep Evim menüsü üzerinden Kiralarsın platformunda yapacağınız yeni elektronik cihaz kiralamalarında EVİM koduyla %10 indirim sağlanıyor.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "kart-c6992e442e",
+  "agent": "kart",
+  "score": 7,
+  "title": "Toyzz Shop alışverişlerinize 700 TL'ye varan MaxiPuan",
+  "summary": "Toyzz Shop mağazalarında ve internet sitesinde 1.500 TL ve üzeri her harcamaya 150 TL, QR veya Mobil Temassız ödemeye özel ilave 25 TL MaxiPuan veriliyor.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "ekonomi-1fc1d1aebe",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "EPDK duyurdu: Elektrik tavan fiyatına %66,7 zam yapıldı",
+  "summary": "EPDK kararıyla 1 Ocak 2027'den itibaren Gün Öncesi Piyasası'nda elektrik tavan fiyatı 7.500 TL/MWh'e, Dengeleme Güç Piyasası'nda ise 6.000 TL/MWh'e yükseltildi.",
+  "learn": "Toptan elektrik piyasasındaki tavan fiyat artışı ev faturalarına doğrudan yansımaz; serbest piyasada santrallerin teklif verebileceği azami fiyat sınırını genişletir.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "ekonomi-6db4812549",
+  "agent": "ekonomi",
+  "score": 7,
+  "title": "2027 yurt dışı cihaz bandrol bedellerinde artış yapılmadı",
+  "summary": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile yurt dışından kişisel kullanım için getirilen cep telefonu, TV ve bilgisayarların Euro bazlı bandrol ücretleri sabit kaldı.",
+  "learn": "Yurt dışından getirilen cihazların bandrol ücretleri Euro olarak sabitlense de ödemenin yapıldığı günkü döviz kuru üzerinden Türk lirasına çevrilerek tahsil edilir.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "borsa-9541d56da7",
+  "agent": "borsa",
+  "score": 8,
+  "title": "SPK'dan Serbest Fonlara BIST 100 Esnekliği ve Portföy Düzenlemesi",
+  "summary": "SPK, serbest fonların BIST 30 hisselerine uygulanan yoğunlaşma muafiyetini BIST 100 hisselerine genişletti; BIST 100 dışı hisseler için son uyum tarihi 31 Ocak 2027.",
+  "learn": "Fonlarda yoğunlaşma sınırı, portföyün tek bir hisseye yapabileceği maksimum yatırım oranını belirleyerek riski dağıtır; muafiyet ise fon yöneticisine seçili hisselerde daha büyük pozisyon alma esnekliği sağlar.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "dunya-0a4556398b",
+  "agent": "dunya",
+  "score": 10,
+  "title": "MSB duyurdu: S-400 hava savunma sistemleri Türkiye'den ayrıldı",
+  "summary": "Milli Savunma Bakanlığı, S-400 hava savunma sistemlerinin Türkiye'den ayrıldığını ve Milli Savunma Bakanı Yaşar Güler'in mektubu ABD Savaş Bakanına ilettiğini açıkladı.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "dunya-325b8a281a",
+  "agent": "dunya",
+  "score": 8,
+  "title": "Yerli TAYFUN Blok-3 TSK envanterinde: Bölge basınında gündem",
+  "summary": "ROKETSAN üretimi TAYFUN Blok-3 füzesinin TSK envanterine girmesi İsrail ve Yunanistan basınında geniş yankı uyandırırken Eisenkot'un ılımlı mesajları dikkat çekti.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "dunya-1615fce449",
+  "agent": "dunya",
+  "score": 7,
+  "title": "HAVELSAN'ın NAJT yazılımı NATO'da operasyonel kullanıma alındı",
+  "summary": "HAVELSAN tarafından geliştirilen taktik veri bağı ağ planlama yazılımı NAJT, NATO tarafından Almanya'da kullanıma sunuldu.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "dunya-3b8382f3ad",
+  "agent": "dunya",
+  "score": 7,
+  "title": "ABD-Çin gerilimi tırmanıyor: Çin meşru haklarını koruyacak",
+  "summary": "Çin Dışişleri Bakanlığı, ABD'nin ihracat kısıtlamaları ve gümrük vergisi adımlarına karşı ülkenin meşru kalkınma haklarını kararlılıkla koruyacağını duyurdu.",
+  "learn": "Ticaret savaşında bir ülke gümrük tarifesi koyduğunda karşı taraf da misilleme tarifeleri uygular; bu durum ithalat maliyetlerini artırarak nihai tüketiciye yüksek yaşam maliyeti ve enflasyon olarak yansır.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "teknoloji-968893648e",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Samsung'dan Apple'a mobil RAM fiyatlarında yüzde 30 zam",
+  "summary": "Yapay zeka kaynaklı parça krizinde Samsung'un Apple'a sattığı mobil RAM fiyatlarına yüzde 30 zam yaptığı ve bu artışın kabul edildiği bildirildi.",
+  "learn": "Yapay zeka modellerinin cihaz üzerinde çalışması için gereken yüksek RAM kapasitesi, bellek pazarında talep patlamasına ve çip üreticilerinin fiyat belirleme gücünü artırmasına yol açıyor.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "teknoloji-a02b62d6a7",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Oracle'dan OpenAI çipleri için 15.7 milyar dolarlık kredi",
+  "summary": "Oracle, OpenAI için geliştirilen özel yapım Jalapeno yapay zeka çiplerinin satın alımını finanse etmek üzere Broadcom'dan 15,7 milyar dolara kadar borçlanacak.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "teknoloji-0ff5c79b20",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "Mustafa Süleyman'dan 2027 sonu için yapay zeka tahminleri",
+  "summary": "Microsoft AI CEO'su Mustafa Süleyman, yapay zekanın 2027 sonuna kadar insandan zeki olabileceğini belirterek 15 stratejik öngörü paylaştı.",
+  "learn": "Yapay zeka modellerini eğitmek için gereken gigawattlarca enerji ve milyarlarca dolarlık altyapı maliyeti, sektörün en büyük darboğazının işlem gücü ve enerji arzı olduğunu gösteriyor.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "teknoloji-37d4d5abc3",
+  "agent": "teknoloji",
+  "score": 6,
+  "title": "Meta yöneticisi Wang'ın yapay zeka sözleri tepki çekti",
+  "summary": "Meta'nın Baş Yapay Zeka Sorumlusu Alexandr Wang'ın kapalı bir toplantıda sarf ettiği tartışmalı sözler tepki çekince yöneticiden özür geldi.",
+  "learn": "Büyük teknoloji şirketlerinin üst düzey yöneticilerinin kapalı kapılar ardındaki vizyon tartışmaları, yapay zekanın iş gücünün geleceği üzerindeki ekonomik etkilerine dair endüstri içindeki endişeleri açıkça gözler önüne seriyor.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "bilim-12d336a2cc",
+  "agent": "bilim",
+  "score": 9,
+  "title": "Mars'ta Mikrobiyal Yaşam Tuz Tabakasının Altında Saklanıyor Olabilir",
+  "summary": "Bilim insanları, Mars'taki mikroorganizmaların yüzeyin 1-2 milimetre altında su bulup yılda 100 saatten az aktif kalabildiğini belirtti.",
+  "learn": "Kalıcı lüminesans için elektronların hemen ısı olarak dağılması engellenir; enerjinin depolanması ve salınması moleküler düzeyde kontrol edilir.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "bilim-fb9e0dddbe",
+  "agent": "bilim",
+  "score": 7,
+  "title": "Çin'den Uzayda Tarihi Rekor: 2026'da 99 Fırlatış Gerçekleştirildi",
+  "summary": "Çin Ulusal Uzay İdaresi, 2026'da 92 fırlatışlık önceki rekorunu kırarak 99 başarılı uzay fırlatışına imza attı.",
+  "learn": "Ağır taşıyıcı roketler ve yeni nesil insanlı mekikler, ülkelerin derin uzay ve ay kolonizasyonu yarışındaki lojistik kapasitesini doğrudan belirler.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "bilim-83c3510b9f",
+  "agent": "bilim",
+  "score": 7,
+  "title": "Nadir Toprak Elementi Kullanmadan Karanlıkta Parlayan Malzeme",
+  "summary": "OIST araştırmacıları, madencilik gerektirmeyen, hava koşullarına dayanıklı organik ışıldayan malzemeler geliştirdi.",
+  "learn": "Organik lüminesans teknolojileri, nadir toprak madenciliğinin çevresel yükünü ortadan kaldırarak üretim maliyetlerini düşürür.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "gundem-fa151d68fd",
+  "agent": "gundem",
+  "score": 8,
+  "title": "PPF'ler için kritik uyarı: Yıl sonu olmadan adın kooyun!",
+  "summary": "Sosyal medyada yayılan #PPFyi2027yeBirakmayin etiketiyle yatırımcılara para piyasası fonları konusunda uyarılar yapılıyor.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "gundem-563ec2bff6",
+  "agent": "gundem",
+  "score": 8,
+  "title": "A101 31 Aralık kataloğu: Volta EV2 ve ürün fiyatları",
+  "summary": "A101'in 31 Aralık 2026 tarihli aktüel kataloğunda Volta EV2 elektrikli araç 359.990 TL ve çeşitli ev ürünleri satışa çıkıyor.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "gundem-aceab431ef",
+  "agent": "gundem",
+  "score": 6,
+  "title": "AK Parti'den infaz sistemi reformu ve denetimli serbestlik hamlesi",
+  "summary": "Google'da en çok arananlar arasında yer alan ceza ve infaz sistemi değişiklikleri 2027 yılı için gündeme geldi.",
+  "learn": "",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "siber-2285589bec",
+  "agent": "siber",
+  "score": 9,
+  "title": "Linux Sistemlerde 26 Yıllık Glibc Hatası: Root Yetkisi Tehlikesi",
+  "summary": "GNU C Library içindeki 26 yıllık yerel ayrıcalık yükseltme açığı (CVE-2026-136270), saldırganların root yetkisi ele geçirmesine yol açıyor.",
+  "learn": "Yerel ayrıcalık yükseltme (Privilege Escalation) açıkları, düşük yetkili bir kullanıcının (örneğin sisteme sızmış sıradan bir misafir hesabın) sistemin en yetkili kullanıcısı olan 'root' seviyesine çıkmasını sağlar.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "siber-a63c5cfece",
+  "agent": "siber",
+  "score": 8,
+  "title": "PaperCut Yazılımlarında Acil Yama: 4 Kusur Zincirlendi",
+  "summary": "PaperCut, internete açık sunucularda uzaktan kod çalıştırmak için 4 sıfır gün açığını zincirleyen saldırılara karşı 26.0.8 ve 25.0.15 sürümlerini çıkardı.",
+  "learn": "Sıfır gün (zero-day) açığı, yazılım geliştiricilerin henüz haberdar olmadığı ve dolayısıyla resmi bir yamasının bulunmadığı güvenlik açıklarını tanımlamak için kullanılır.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "siber-71bb703539",
+  "agent": "siber",
+  "score": 9,
+  "title": "ByteDance UI-TARS Açığı İstismar Ediliyor: CVSS 10.0",
+  "summary": "ByteDance'in açık kaynaklı AI ajanı UI-TARS'taki kimlik doğrulama eksiği barındıran kritik açık (CVE-2026-81735) aktif olarak saldırılarda kullanılıyor.",
+  "learn": "Model Context Protocol (MCP) sunucuları, yapay zeka ajanlarının dosya sistemine veya komut satırına erişmesini sağlar; bu sunucularda kimlik doğrulama olmaması dışarıdan tam sistem kontrolü verir.",
+  "at": "2026-12-30T21:30:01.197542+03:00"
  }
 ]
