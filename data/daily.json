@@ -333,6 +333,41 @@
     "olay": "Bursa TOFAŞ Otomobil Fabrikası'nda, Murat 131'in imalatına başlandı.",
     "neden": "Bu gelişme, Türkiye'de otomotiv sanayisinin seri üretim kapasitesini ve yerli montaj sanayisinin gelişimini hızlandıran dönüm noktalarından biri olmuştur."
    }
+  },
+  "2026-12-30": {
+   "soz": {
+    "metin": "Hayatta en hakiki mürşit ilimdir, fendir.",
+    "sahibi": "Mustafa Kemal Atatürk",
+    "eser": "Atatürk'ün Söylev ve Demeçleri"
+   },
+   "felsefe": {
+    "dusunur": "René Descartes",
+    "fikir": "Metodik Şüphe",
+    "aciklama": "Descartes, doğru bilgiye ulaşmak için güvendiğimiz tüm öncüllerden ve duyulardan şüphe etmemiz gerektiğini savunur. Şüphe edilemeyecek tek gerçek, şüphe eden kişinin kendi düşünce varlığıdır; bu da ünlü 'Düşünüyorum, o halde varım' ilkesini doğurur. Kesin bilgiye ulaşmak, ancak her şeyi süzgeçten geçirmekle mümkündür.",
+    "hayata": "Bugün karşınıza çıkan finansal veya dijital haberleri tüketirken körü körüne inanmak yerine verileri bizzat sorgulayın."
+   },
+   "merak": {
+    "baslik": "Jüpiter'in Uydusu Io ve Aşırı Volkanizma",
+    "metin": "Güneş sistemi'nde üzerinde aktif volkan patlamaları gözlenen tek gök cismi Dünya değil; Jüpiter'in uydusu Io, yüzeyindeki 400'den fazla aktif yanardağıyla sistemin en jeolojik olarak hareketli yeridir. Bu devasa volkanik aktivite, Jüpiter ile diğer uydular arasında oluşan devasa kütleçekimsel gelgit gerilmelerinin uydunun içini sürekli sıkıştırıp ısıtmasıyla gerçekleşir."
+   },
+   "bilgi": {
+    "baslik": "Mevduat Faizi Yarışı ve Yıl Sonu Getirisi",
+    "metin": "Bankaların yıl sonu bilançolarını güçlendirmek için mevduat faizlerini yüzde 45 seviyelerine çektiği bu dönemde, faiz getirisi hesaplaması yapmak önem kazanır. Mevduat getirileri üzerinden yüzde 10 ile yüzde 15 arasında değişen oranlarda stopaj (vergi) kesintisi yapılır, bu nedenle bankanın açıkladığı brüt oran ile elinize geçecek net oran farklıdır. Enflasyon oranını da göz önünde bulundurarak paranızın gerçek değerini koruyup korumadığını hesaplamalısınız.",
+    "ornek": "Yüzde 45 brüt faiz oranıyla 100.000 TL'yi 32 günlüğüne yatırdığınızda, stopaj kesintisi düşüldükten sonra elinize yaklaşık 3.600 TL net faiz geliri geçer."
+   },
+   "terim": {
+    "kelime": "Stopaj",
+    "anlam": "Devletin, kazanç veya irat sahibine ödeme yapılması aşamasında, vergiyi henüz sahibine vermeden kaynağında kesip doğrudan vergi dairesine yatırması işlemidir."
+   },
+   "taktik": {
+    "baslik": "Yıl Sonu Kredi Kartı ve Dijital Harcama Kampanyaları",
+    "metin": "Yıl sonu kampanyalarını akıllıca birleştirerek bütçenizi koruyabilirsiniz. İlk adım olarak bankanızın mobil uygulamasından yapay zeka, kafe veya market harcamalarına özel tanımlanan MaxiPuan ve indirim kampanyalarını tek tek onaylayın. İkinci adımda, yapacağınız zorunlu harcamaları bu kampanyalarla eşleştirerek anında indirim veya puan kazanın."
+   },
+   "tarihte": {
+    "yil": "1924",
+    "olay": "Amerikalı astronom Edwin Hubble, evrende Samanyolu'ndan başka galaksiler de olduğunu açıkladı.",
+    "neden": "Bu keşif, insanlığın evrendeki yerini ve ölçeğini kökten değiştirerek modern astronominin çehresini şekillendirdi."
+   }
   }
  }
 }

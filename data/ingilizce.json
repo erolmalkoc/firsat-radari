@@ -1,0 +1,46 @@
+[
+ {
+  "kelime": "comprehensive",
+  "tur": "sıfat",
+  "okunus": "kompriHENsiv",
+  "anlam": "kapsamlı, etraflı",
+  "cumle": "The company released a comprehensive report on market trends.",
+  "ceviri": "Şirket, piyasa trendleri hakkında kapsamlı bir rapor yayınladı.",
+  "ipucu": "\"Comprehensive list\" veya \"comprehensive study\" kalıplarında çok sık kullanılır, yüzeysel değil detaylı olanlar için seçilir.",
+  "soru": "Before making a decision, we need a comprehensive review of all the costs involved.",
+  "gun": "2026-12-30"
+ },
+ {
+  "kelime": "implement",
+  "tur": "fiil",
+  "okunus": "İMPlement",
+  "anlam": "uygulamaya koymak, hayata geçirmek",
+  "cumle": "Management decided to implement new security policies next month.",
+  "ceviri": "Yönetim, gelecek ay yeni güvenlik politikalarını uygulamaya koymaya karar verdi.",
+  "ipucu": "Plan veya kararların eyleme dönüştürülmesi için \"planı uygulamak\" yerine \"implement a plan\" denir.",
+  "soru": "The school will implement a new grading system starting in September.",
+  "gun": "2026-12-30"
+ },
+ {
+  "kelime": "significant",
+  "tur": "sıfat",
+  "okunus": "sigNİfıkant",
+  "anlam": "önemli, belirgin",
+  "cumle": "There has been a significant increase in online sales this year.",
+  "ceviri": "Bu yıl çevrim içi satışlarda belirgin bir artış oldu.",
+  "ipucu": "\"Very important\" demek yerine iş ve haber dilinde istatistiksel veya fark edilir büyüklükleri anlatmak için kullanılır.",
+  "soru": "She made a significant contribution to the success of the project.",
+  "gun": "2026-12-30"
+ },
+ {
+  "kelime": "subsequent",
+  "tur": "sıfat",
+  "okunus": "SABsikwent",
+  "anlam": "sonraki, ardıl",
+  "cumle": "His first book failed, but his subsequent novels became bestsellers.",
+  "ceviri": "İlk kitabı başarısız oldu ama sonraki romanları çok satanlar arasına girdi.",
+  "ipucu": "\"Next\" kelimesinin daha akademik ve profesyonel halidir; \"subsequent years\" (sonraki yıllar) sık geçer.",
+  "soru": "The initial meeting went well, and subsequent discussions were very productive.",
+  "gun": "2026-12-30"
+ }
+]

@@ -2293,5 +2293,176 @@
   "summary": "Çinli Moore Threads'in yeni MTT S180 modeli, 96 GB bellek kapasitesi, 57,6 TFLOPS FP32 gücü ve beşinci nesil Huagang mimarisiyle duyuruldu.",
   "learn": "Ekran kartlarında bellek veri yolu genişliği bit değeriyle ifade edilir; yüksek bit değeri (örneğin 768-bit), GPU ile bellek arasındaki veri otoyolunun şerit sayısını artırarak bant genişliğini doğrudan yükseltir.",
   "at": "2026-12-29T21:30:01.337720+03:00"
+ },
+ {
+  "id": "ucus-517dbb3b1d",
+  "agent": "ucus",
+  "score": 7,
+  "title": "AJet'in İtalya ve uluslararası rotalara 11 euro kampanyası",
+  "summary": "AJet, 115 bin koltuğu kapsayan uluslararası uçuş kampanyasında vergiler hariç 11 eurodan başlayan fiyatlar sundu.",
+  "learn": "Havayolları 'başlayan fiyatlar' stratejisiyle sınırlı sayıda ucuz koltuk sunarak seferin doluluk tabanını garanti eder; bu koltuklar tükendiğinde asıl fiyat devreye girer.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "alisveris-9950e72f90",
+  "agent": "alisveris",
+  "score": 7,
+  "title": "Nestle çikolata ve gevreklerinde sepet kampanyası başladı",
+  "summary": "Teknolog ve market bültenlerinin aktardığına göre Nestle çikolata ve gevrek ürünlerinde sepette 4 al 3 öde fırsatı sunuluyor.",
+  "learn": "",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "ekonomi-5021238baf",
+  "agent": "ekonomi",
+  "score": 9,
+  "title": "En yüksek işsizlik maaşı 34 bin 372 liraya yükseldi",
+  "summary": "Asgari ücrete gelen %30,08 zam sonrasında işsizlik maaşının alt ve üst sınırları güncellendi, ocak ayından itibaren zamlı ödenecek.",
+  "learn": "İşsizlik maaşı, son 4 aylık ortalama brüt kazancın yüzde 40'ı üzerinden bağlanır ancak cari brüt asgari ücretin yüzde 80'ini aşamaz.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "ekonomi-b5619958b7",
+  "agent": "ekonomi",
+  "score": 6,
+  "title": "İzinsiz drone uçurmanın cezası 139 bin liraya çıkıyor",
+  "summary": "Türk Sivil Havacılık Kanunu kapsamındaki idari para cezaları 1 Ocak 2027'den itibaren yüzde 27,83 oranında artırılıyor.",
+  "learn": "Sivil Havacılık Kanunu'ndaki idari para cezaları her yıl yeniden değerleme oranına göre artırılır.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "ekonomi-c26acbba02",
+  "agent": "ekonomi",
+  "score": 6,
+  "title": "Altın fiyatları son 5 haftanın en düşük seviyesine geriledi",
+  "summary": "Fed tutanakları öncesinde ons altın 3.530 dolara gerilerken, gram altın 5.902 TL seviyelerinden işlem görüyor.",
+  "learn": "",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "dunya-0f2cfdf38d",
+  "agent": "dunya",
+  "score": 7,
+  "title": "2027 yılı yeniden değerleme oranı ve zamlar netleşti",
+  "summary": "ÜFE değişimlerine göre belirlenen yeniden değerleme oranı kapsamında 2027 yılında vergi, ceza ve harçlar yüzde 27,83 oranında artacak.",
+  "learn": "Yeniden değerleme oranı, Yurt İçi Üretici Fiyat Endeksi'ndeki (Yİ-ÜFE) yıllık ortalama artış esas alınarak hesaplanır ve kamu zamlarına doğrudan yansır.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "siber-fefe32bc3d",
+  "agent": "siber",
+  "score": 8,
+  "title": "Anthropic Claude Uygulamasından Gizli Veri Toplayıcı Kaldırıldı",
+  "summary": "Anthropic, Claude Desktop uygulamasına gizlice eklenen parmak izi modülünü gelen tepkiler üzerine devre dışı bıraktı.",
+  "learn": "Cihaz parmak izi (device fingerprinting), uygulamaların sohbet içeriklerini okumadan bile donanım ve yazılım bileşenlerini birleştirerek benzersiz bir kimlik oluşturmasını sağlar.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "teknoloji-b79f9239ba",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "Sony, PlayStation verilerini yapay zekâ eğitimine dahil etti",
+  "summary": "Sony'nin aralık sonundaki bildirimiyle, PlayStation kullanıcı verilerinin 29 Eylül 2026'dan beri yapay zekâ eğitiminde kullanıldığı ortaya çıktı.",
+  "learn": "Dijital hizmet sözleşmelerinde yapılan 'sessiz kabul' maddeleri, kullanıcıların hizmeti kullanmaya devam etmesiyle geçmişe dönük politika değişikliklerini onaylamış sayılmasına yol açar.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "teknoloji-ebc97705f3",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "ASUS, kritik açık bulunan 239 dizüstü modeline yama gelmeyeceğini açıkladı",
+  "summary": "ASUS dizüstü bilgisayarların touchpad sürücüsündeki kritik açık saldırgana Windows'ta SYSTEM yetkisi verebiliyor, ancak sürücü destek dışı olduğu için yama yayınlanmayacak.",
+  "learn": "",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "bilim-5925517856",
+  "agent": "bilim",
+  "score": 8,
+  "title": "ISS'deki Soğutma Sistemi Arızası Astronotlar Tarafından Giderildi",
+  "summary": "Uluslararası Uzay İstasyonu'nda görev yapan NASA astronotu Anil Menon ve CSA'dan Joshua Kutryk uzay yürüyüşleriyle istasyon bakımını gerçekleştirdi.",
+  "learn": "Uluslararası Uzay İstasyonu (ISS) alçak Dünya yörüngesinde saatte yaklaşık 28.000 kilometre hızla hareket eder ve bu nedenle güneşin doğuşu ile batışını günde 16 kez yaşar.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "gundem-504a0bb7fe",
+  "agent": "gundem",
+  "score": 8,
+  "title": "1 Ocak'tan itibaren gıda etiketlerinde yeni zorunlu dönem",
+  "summary": "1 Ocak'tan itibaren market raflarından restoran menülerine kadar gıda etiketleme mevzuatında adı ve net miktarı ilk bakışta görülecek yeni zorunlu standartlar başlıyor.",
+  "learn": "Gıda kodeksinde yapılan bu tür geçiş süreleri, sanayicilere ve marketlere eski ambalaj stoklarını eritme ve üretim hatlarını yeni mevzuata (örneğin net miktar konumuna) uyarlama maliyeti ve zamanı tanımak için verilir.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "gundem-820df11874",
+  "agent": "gundem",
+  "score": 7,
+  "title": "Alacabel Tüneli açılıyor: İç Anadolu ile Akdeniz arası kısalıyor",
+  "summary": "İç Anadolu'yu Akdeniz'e bağlayan Alacabel Tüneli tamamlandı, virajlı ve karlı yollar tarih oluyor.",
+  "learn": "",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "kart-c00c32185e",
+  "agent": "kart",
+  "score": 8,
+  "title": "Samsung.com'da Seçili Süpürge ve Monitörlerde İndirim",
+  "summary": "Samsung.com'dan yapacağınız seçili süpürgelerde %15, monitörlerde %10 indirim fırsatından Maximum kartınızla yararlanın.",
+  "learn": "E-ticaret kampanyalarında verilen kupon kodları genellikle stok sınırına tabidir; bu nedenle kodu aldıktan sonra sepet aşamasında uygulamayı geciktirmemek gerekir.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "kart-a789b55b24",
+  "agent": "kart",
+  "score": 7,
+  "title": "Giyim Markalarında Maximum ile MaxiPuan Fırsatları",
+  "summary": "Gap, adL ve Marks&Spencer alışverişlerinizde tek seferlik harcamalarınızla yüzlerce lira MaxiPuan kazanabilirsiniz.",
+  "learn": "Kampanya katılımını alışverişten önce veya sonra yapabilmek mümkündür, ancak mobil uygulama üzerinden katılım ilave puan kazandırabilir.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "kart-d392fbe6ff",
+  "agent": "kart",
+  "score": 7,
+  "title": "Spor Giyim Mağazalarında 1.000 TL'ye Varan MaxiPuan",
+  "summary": "Decathlon, Sportive ve Under Armour harcamalarınızda 1.000 TL'ye varan MaxiPuan kazanma şansını kaçırmayın.",
+  "learn": "Kademeli harcama kampanyalarında alt limitleri aşmak, kazanılan puan miktarını katlayarak artırır.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "kart-a2925086c7",
+  "agent": "kart",
+  "score": 6,
+  "title": "Ayakkabı ve Çanta Alışverişlerinde MaxiPuan ve İndirim",
+  "summary": "Nine West ve FLO mağazalarından yapacağınız harcamalarda indirim kuponu ve MaxiPuan fırsatı sizi bekliyor.",
+  "learn": "Aynı markanın hem indirim kodu hem de MaxiPuan veren farklı kampanyaları bulunabilir; bu durumda şartları inceleyip en avantajlı olanı seçmek gerekir.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "kart-2f32a891b8",
+  "agent": "kart",
+  "score": 6,
+  "title": "Kozmetik Alışverişlerinizde 500 TL'ye Varan MaxiPuan",
+  "summary": "Sephora, M.A.C Cosmetics ve Bobbi Brown mağazalarındaki fiziki alışverişlerinizde MaxiPuan kazanın.",
+  "learn": "Bazı kozmetik kampanyaları yalnızca fiziki mağaza harcamalarını kapsar; online alışveriş yapmadan önce kanal kısıtlamalarına dikkat edilmelidir.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "kart-d0042da948",
+  "agent": "kart",
+  "score": 7,
+  "title": "IKEA'da Alışverişlerinize 750 TL ve Yeni Kartlılara Özel MaxiPuan",
+  "summary": "IKEA mağazaları ve internet sitesindeki alışverişlerinizde 750 TL'den başlayan MaxiPuan fırsatını değerlendirin.",
+  "learn": "Yeni müşteri kampanyaları, belirli bir tarihe kadar kartını iptal etmiş eski müşterileri de kapsayacak şekilde genişletilmiş kriterler içerebilir.",
+  "at": "2026-12-30T09:30:01.421863+03:00"
+ },
+ {
+  "id": "kart-3e149a6118",
+  "agent": "kart",
+  "score": 6,
+  "title": "MACFit Üyeliğine 1.000 TL MaxiPuan",
+  "summary": "MACFit harcamalarınızda 1.000 TL MaxiPuan kazanma fırsatını değerlendirin.",
+  "learn": "",
+  "at": "2026-12-30T09:30:01.421863+03:00"
  }
 ]
