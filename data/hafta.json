@@ -2716,5 +2716,266 @@
   "summary": "ByteDance'in açık kaynaklı AI ajanı UI-TARS'taki kimlik doğrulama eksiği barındıran kritik açık (CVE-2026-81735) aktif olarak saldırılarda kullanılıyor.",
   "learn": "Model Context Protocol (MCP) sunucuları, yapay zeka ajanlarının dosya sistemine veya komut satırına erişmesini sağlar; bu sunucularda kimlik doğrulama olmaması dışarıdan tam sistem kontrolü verir.",
   "at": "2026-12-30T21:30:01.197542+03:00"
+ },
+ {
+  "id": "ucus-38b949a4eb",
+  "agent": "ucus",
+  "score": 8,
+  "title": "2026 Seyahat Karnesi: Son Dakika Biletler %47 Daha Pahalı",
+  "summary": "ENUYGUN 2026 verilerine göre yolcuların %42'si biletini son 3 günde alırken, iç hatlarda son dakika biletleri %47 daha pahalıya mal oldu.",
+  "learn": "Dinamik fiyatlandırma algoritması kullanan havayolları, uçuş tarihindeki doluluk arttıkça ve kalan koltuk sayısı azaldıkça bilet fiyatlarını otomatik olarak kademeli şekilde artırır.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "kart-511839c14f",
+  "agent": "kart",
+  "score": 8,
+  "title": "İşCep'ten Yurt Dışı Çıkış Harcına 1.500 TL'ye Varan MaxiPuan",
+  "summary": "İşCep'ten yurt dışı çıkış harcını ödeyenler, yurt dışı ve Duty Free alışverişlerinde toplam 1.500 TL'ye varan MaxiPuan kazanıyor.",
+  "learn": "Yurt dışı çıkış harcını dijital kanallardan ödemek sadece sıra beklemeyi engellemez; bankaların bu tür kampanyalarında ek puan veya indirim kazanmak için anahtar bir ön koşul olarak da sunulur.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "kart-c25d437b24",
+  "agent": "kart",
+  "score": 7,
+  "title": "İşCep Aracım Kullanıcılarına Kasko Sigortasında %10 İndirim",
+  "summary": "İşCep Aracım uygulamasında kayıtlı aracı olanlar, Anadolu Sigorta kasko poliçelerinde %10 indirim fırsatından yararlanıyor.",
+  "learn": "Kasko sigortalarında yaş sınırları ve poliçe türleri (hesaplı, birleşik vb.) prim tutarını doğrudan etkiler; dijital kanallara özel tanımlanan bu indirimler poliçe seçerken maliyeti düşürmede etkilidir.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "kart-d551f46141",
+  "agent": "kart",
+  "score": 7,
+  "title": "Visa Logolu Maximum Kartlar ile Emirates'ten 300 USD İndirim",
+  "summary": "İş Bankası Visa logolu bireysel kredi kartı sahipleri, Emirates uçuşlarında 300 USD'ye varan indirim kazanıyor.",
+  "learn": "Havayolu indirimlerinde gidiş-dönüş biletler ile tek yön biletler farklı mekanizmalara tabidir; genellikle tek yön alımlarda tanımlanan indirim oranları yarıya düşer.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "kart-419e0e75b9",
+  "agent": "kart",
+  "score": 6,
+  "title": "Alive Sports Area'da Maximum Kart ile %10 İndirim",
+  "summary": "Alive Sports Area'da Maximum Kart sahiplerine özel yeni üyelik ve yenilemelerde %10 indirim ayrıcalığı sunuluyor.",
+  "learn": "Spor salonu kampanyalarında genel üyelik ücretleri indirim kapsamına girerken, özel ders ve ekipman kiralama gibi yan hizmetler genellikle istisna tutulur.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "alisveris-551bd05d4b",
+  "agent": "alisveris",
+  "score": 7,
+  "title": "Samsung çift USB-C portlu 50W adaptör 1.799 TL'ye düştü",
+  "summary": "Samsung'un EP-T5020X model çift USB-C çıkışlı 50W hızlı şarj adaptörü, kutusundan çıkan 5A kabloyla birlikte 1.799,10 TL'ye satışta.",
+  "learn": "Çift portlu şarj adaptörleri toplam gücü iki çıkış arasında akıllı olarak paylaşır; bu yüzden aynı anda iki cihaz takıldığında her portun verebileceği maksimum watt değeri düşer.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "moda-fcc53bc0ca",
+  "agent": "moda",
+  "score": 7,
+  "title": "Koton'un Rusya'daki Wildberries depolarında 172 milyon TL stoku yandı",
+  "summary": "Koton'un Rusya depolarındaki 172 milyon TL'lik stoku zarar görürken, savaş teminat dışı olduğu için sigortadan tazminat alınamayacağı açıklandı.",
+  "learn": "Standart sigorta poliçeleri savaş, iç karışıklık ve terör gibi mücbir sebepleri ve jeopolitik riskleri (Savaş Hariç Tutucu Madde) teminat kapsamı dışında bırakır; bu nedenle e-ticaret stokları için ek global risk sigortaları gereklidir.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "ekonomi-4029fbd60e",
+  "agent": "ekonomi",
+  "score": 9,
+  "title": "Devlet tahvili ve kira sertifikalarında %0 stopaj uzatıldı",
+  "summary": "Resmi Gazete'de yayımlanan düzenlemeyle devlet tahvili ve kira sertifikalarında uygulanan %0 stopaj avantajı 31 Aralık 2027'ye kadar uzatıldı.",
+  "learn": "Stopaj, kazanç üzerinden kesilen bir vergi türüdür; %0 stopaj oranı yatırımcının elde ettiği faiz veya kâr payı gelirinden vergi kesilmeyeceği anlamına gelir.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "ekonomi-23d6e8015d",
+  "agent": "ekonomi",
+  "score": 9,
+  "title": "Akaryakıtta ÖTV artışı ertelendi, sigarada oran %40 oldu",
+  "summary": "Resmi Gazete kararına göre akaryakıtta yılın ilk 6 ayında maktu ÖTV artışı olmayacak, sigarada ise ÖTV oranı %40'a düşürüldü.",
+  "learn": "Maktu vergi, ürünün fiyatına değil miktarına veya ağırlığına göre alınan sabit tutarlı vergidir; enflasyona bağlı otomatik artışlar durdurulmadığında fiyatlara doğrudan yansır.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "ekonomi-98693b37d3",
+  "agent": "ekonomi",
+  "score": 6,
+  "title": "BDDK bankacılık işlemlerinde parasal sınırları ve limitleri artırdı",
+  "summary": "BDDK, gayrimenkul değerleme zorunluluğu ve kredi risk sınırlarını 1 Ocak 2027'den geçerli olmak üzere yükseltti.",
+  "learn": "Gayrimenkul değerleme raporu, bağımsız uzmanlarca taşınmazın piyasa rayicini belirleyen resmi belgedir; yüksek tutarlı işlemlerde risk yönetimi için birden fazla rapor istenebilir.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "borsa-3f0c7fca23",
+  "agent": "borsa",
+  "score": 8,
+  "title": "Egeyapı GYO (EGEGY) yüzde 400 bedelsiz sermaye artırımına onay",
+  "summary": "SPK haftalık bültenine göre Egeyapı Avrupa GYO'nun 800 milyon TL'lik bedelsiz sermaye artırımı onaylandı; şirket sermayesi 1 milyar TL'ye çıkacak.",
+  "learn": "Bedelsiz sermaye artırımında şirket, iç kaynaklarını sermayeye ekleyerek ortaklara ücretsiz pay dağıtır; şirketin toplam piyasa değeri değişmezken hisse sayısı ve adedi artar.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "borsa-44e7fdf864",
+  "agent": "borsa",
+  "score": 7,
+  "title": "Kontrolmatik'ten KAP: BOTAŞ, TEİAŞ ve Eti Maden sözleşmeleri feshedildi",
+  "summary": "TMSF kayyım yönetimindeki Kontrolmatik, BOTAŞ, TEİAŞ ve Eti Maden ile olan sözleşmelerinin feshedildiğini KAP'a bildirdi.",
+  "learn": "Kamu projelerinde iş programına uyulmaması ve sözleşme hükümlerine aykırılık, idarelerin tek taraflı fesih hakkını kullanmasına yol açar.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "dunya-3b362dab83",
+  "agent": "dunya",
+  "score": 9,
+  "title": "Rusya ile Ukrayna arasında 48 saatlik yılbaşı ateşkesi başladı",
+  "summary": "ABD arabuluculuğunda varılan mutabakatla geçici ateşkes yürürlüğe girdi; taraflar ayrıca 350'şer askerden toplam 700 savaş esiri takas etti.",
+  "learn": "Uluslararası arabuluculukla sağlanan kısa süreli ateşkesler, cephe hattındaki yoğunluğu geçici olarak dindirse de, taraflar arasında kalıcı bir güven ortamı yaratmadığı için çatışmaların şiddetini genellikle artırarak geri döner.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "dunya-af7a66d4d8",
+  "agent": "dunya",
+  "score": 8,
+  "title": "Trump, Çin yapımı araçları ABD pazarından yasaklayan yasayı imzaladı",
+  "summary": "ABD Başkanı Trump, Çin otomobillerini en az 2042 yılına kadar yasaklayan yasayı onayladı; Ticaret Bakanlığına yasağı uzatma yetkisi verildi.",
+  "learn": "",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "siber-629b10fa91",
+  "agent": "siber",
+  "score": 8,
+  "title": "NSA ve CISA'dan acil uyarı: Şifreleme algoritmaları değişiyor",
+  "summary": "NSA ve NIST, yapay zeka tehditleri nedeniyle P-256 ve Ed25519 şifreleme algoritmalarının kullanımını 31 Aralık 2027'ye kadar sonlandırıyor.",
+  "learn": "Kriptografik çevrimlerde 'kullanımdan kaldırma' (deprecation) mevcut şifreli verilerin geçersiz olduğu anlamına gelmez; yeni imza ve anahtar üretimlerinin artık daha güvenli eğrilere kaydırılması gerektiğini belirtir.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "siber-2678c6c776",
+  "agent": "siber",
+  "score": 9,
+  "title": "Citrix ve UniFi kritik açıklar: Toplu sömürü ve kimlik atlatma",
+  "summary": "Citrix NetScaler uç noktaları 69 ülkede taranırken, CVE-2026-19490 ve UniFi açıkları aktif olarak istismar ediliyor.",
+  "learn": "Kimlik doğrulama atlatma (auth bypass) açıkları, saldırganların şifre veya token gereksinimi duymadan doğrudan sistem yöneticisi gibi oturum açmasına olanak tanır ve ağ içi sızmaların en yaygın kapısıdır.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "siber-dd2dcd75b8",
+  "agent": "siber",
+  "score": 8,
+  "title": "Princess Cruises ve Zoho veri sızıntısı: Gerçek verilerle oltalama",
+  "summary": "Zoho çalışan hesapları sızarken, Princess Cruises müşterileri gerçek rezervasyon verileri içeren oltalama e-postalarıyla dolandırılmaya çalışılıyor.",
+  "learn": "Oltalama saldırılarında gerçek fatura veya rezervasyon detaylarının kullanılması (kalem sızıntısı), e-postanın SPF/DKIM gibi güvenlik filtrelerini aşmasa bile insan faktörünü manipüle etmek için en tehlikeli silahtır.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "siber-c93066d555",
+  "agent": "siber",
+  "score": 8,
+  "title": "macOS RPG Stealer ve marka logolu iPhone zararlısı uyarısı",
+  "summary": "Google Chrome güncelleyicisi maskeli RPG Stealer Mac verilerini çalarken, P7 zararlısı komuta sunucularını Nike ve Facebook logolarına gizledi.",
+  "learn": "Steganografi teknikleri, zararlı yazılımların komuta-kontrol (C2) sunucu adreslerini kod yerine düz resim dosyalarının piksellerine saklamasına olanak tanır; böylece ağ trafiğinde zararsız bir logo indiriliyormuş gibi görünürler.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "siber-099a4c54f0",
+  "agent": "siber",
+  "score": 7,
+  "title": "Samsung ve İşbir Yatak'ta tedarikçi kaynaklı veri ihlalleri",
+  "summary": "Samsung'un tedarikçi güvenlik sertifikasının çalınması ve İşbir Yatak'ın e-ticaret açığı nedeniyle binlerce müşteri ve çalışanın bilgisi sızdı.",
+  "learn": "Tedarik zinciri güvenlik ihlalleri, doğrudan hedef alınan şirket yerine onun zayıf halkası olan dış kaynaklı küçük bir iş ortağının sistemleri delinerek devasa altyapıların aşılmasına yol açar.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "teknoloji-5ad642da3f",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "TSMC çip pazarında payını yüzde 75'e çıkardı",
+  "summary": "Counterpoint verilerine göre TSMC, küresel çip üretim pazarındaki payını yüzde 75'e yükseltti ve sektördeki büyümenin ezici kısmını elinde tutuyor.",
+  "learn": "",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "teknoloji-e40176abc8",
+  "agent": "teknoloji",
+  "score": 6,
+  "title": "Tesla'nın kapı kolu tasarımı nedeniyle 3,7 milyon araç inceleniyor",
+  "summary": "ABD'li güvenlik kurumu NHTSA, Tesla araçların çalışmayan elektronik kapı kolları nedeniyle 3,7 milyon aracı incelemeye aldı; 29 olayda kişilerin mahsur kaldığı bildirildi.",
+  "learn": "Otomotiv güvenliğinde 'mühendislik analizi' aşaması, potansiyel kusurun ciddiyetini araştırır ve sıklıkla resmi araç geri çağırma kararlarıyla sonuçlanır.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "teknoloji-184582b1a6",
+  "agent": "teknoloji",
+  "score": 6,
+  "title": "TÜBİTAK BİGG Yatırım'da 103 girişimciye Mükemmeliyet Mührü",
+  "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, TÜBİTAK BiGG Yatırım Programı 2026 ikinci çağrısında 103 girişimcinin Mükemmeliyet Mührü kazandığını açıkladı.",
+  "learn": "",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "bilim-d92d2235c1",
+  "agent": "bilim",
+  "score": 8,
+  "title": "James Webb Teleskobu 200 bin ışık yılı uzaktaki NGC 602'yi görüntüledi",
+  "summary": "James Webb Uzay Teleskobu, Küçük Macellan Bulutu içindeki NGC 602 yıldız kümesinde göz şeklini anımsatan yeni doğmuş yıldız bölgelerini kaydetti.",
+  "learn": "Kızılötesi teleskoplar, görünür ışığı engelleyen yoğun gaz ve toz bulutlarının içinden geçebildiği için normalde karanlık kalan yıldız doğum lekelerini gösterebilir.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "bilim-7a5de8182a",
+  "agent": "bilim",
+  "score": 7,
+  "title": "Çilek yaprağındaki özüt Parkinson hasarına karşı umut oldu",
+  "summary": "Osaka Metropolitan Üniversitesi araştırmacıları, çilek yapraklarındaki antioksidan polifenollerin farelerde Parkinson benzeri hücre hasarını azalttığını buldu.",
+  "learn": "Mitofaji, hücrelerin hasarlı mitokondrileri temizleyerek enerji üretim merkezlerinin toksik maddeler üretmesini engellediği doğal bir geri dönüşüm mekanizmasıdır.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "gundem-fe63d47ccf",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Mackolik, Mynet'i 450 milyon 180 bin liraya satın alıyor",
+  "summary": "Mackolik, MynetSPV'nin tamamını %8,5 indirimle 450 milyon 180 bin lira tahmini bedelle satın almak için pay devir sözleşmesi imzaladı.",
+  "learn": "Şirket satın almalarında nihai fiyat, kapanış tarihindeki net nakit ve borçluluk durumuna göre hazırlanan kapanış düzeltme raporlarıyla yeniden hesaplanır.",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "gundem-582813c514",
+  "agent": "gundem",
+  "score": 8,
+  "title": "2027 SMMM asgari ücret tarifesi ve indirim detayları",
+  "summary": "2027 yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik asgari ücret tarifesi Resmi Gazete'de yayımlandı.",
+  "learn": "",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "gundem-a8d99a31da",
+  "agent": "gundem",
+  "score": 7,
+  "title": "Erzurum'da tur otobüsü kazası: 23 kişi hayatını kaybetti",
+  "summary": "Diyarbakır'dan Tiflis'e giden tur otobüsünün Erzurum'da şarampole devrilmesi sonucu büyük bir facia yaşandı.",
+  "learn": "",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "gundem-ee990484d9",
+  "agent": "gundem",
+  "score": 6,
+  "title": "31 Aralık ve 1 Ocak AVM çalışma saatleri",
+  "summary": "31 Aralık'ta AVM'ler erken kapanırken, 1 Ocak resmi tatilinde ise genellikle 11.00 - 12.00 gibi açılıp 22.00'ye kadar hizmet verecek.",
+  "learn": "",
+  "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "gundem-d0aae67b49",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Kars ve Hakkari'de kar ve tipiden eğitime ara",
+  "summary": "Olumsuz hava koşulları ve kar yağışı nedeniyle Kars genelinde ve Hakkari'nin bazı ilçelerinde okullarda eğitime bir gün ara verildi.",
+  "learn": "",
+  "at": "2026-12-31T09:30:01.322372+03:00"
  }
 ]

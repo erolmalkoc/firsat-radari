@@ -42,5 +42,49 @@
   "ipucu": "\"Next\" kelimesinin daha akademik ve profesyonel halidir; \"subsequent years\" (sonraki yıllar) sık geçer.",
   "soru": "The initial meeting went well, and subsequent discussions were very productive.",
   "gun": "2026-12-30"
+ },
+ {
+  "kelime": "turn down",
+  "tur": "deyimsel fiil",
+  "okunus": "TÖRN davn",
+  "anlam": "geri çevirmek, reddetmek",
+  "cumle": "It is hard to turn down such a generous job offer.",
+  "ceviri": "Böyle cömert bir iş teklifini geri çevirmek zor.",
+  "ipucu": "Aynı zamanda müziğin veya sesin ses seviyesini kısmak anlamında da kullanılır.",
+  "soru": "They had to turn down my proposal due to budget cuts.",
+  "gun": "2026-12-31"
+ },
+ {
+  "kelime": "ambiguous",
+  "tur": "sıfat",
+  "okunus": "amBIgyuəs",
+  "anlam": "belirsiz, çift anlamlı",
+  "cumle": "The instructions were completely ambiguous, so nobody knew what to do.",
+  "ceviri": "Talimatlar tamamen belirsizdi, bu yüzden kimse ne yapacağını bilmedi.",
+  "ipucu": "Unutma, 'ambiguous' kelimesi 'clear' (net) kelimesinin zıttıdır ve genellikle kurallar veya ifadeler için kullanılır.",
+  "soru": "His ambiguous response left us wondering whether he agreed or not.",
+  "gun": "2026-12-31"
+ },
+ {
+  "kelime": "crucial",
+  "tur": "sıfat",
+  "okunus": "KRUŞıl",
+  "anlam": "çok önemli, hayati",
+  "cumle": "Teamwork is crucial for the success of this big project.",
+  "ceviri": "Takım çalışması, bu büyük projenin başarısı için çok önemlidir.",
+  "ipucu": "'Important' yerine kullanıldığında duruma kritik bir önem katar, sıkça 'crucial role' olarak geçer.",
+  "soru": "Timing is crucial when you try to launch a new product.",
+  "gun": "2026-12-31"
+ },
+ {
+  "kelime": "enhance",
+  "tur": "fiil",
+  "okunus": "inHENS",
+  "anlam": "geliştirmek, artırmak",
+  "cumle": "Reading books regularly can significantly enhance your vocabulary.",
+  "ceviri": "Düzenli kitap okumak kelime dağarcığınızı önemli ölçüde geliştirebilir.",
+  "ipucu": "Genellikle kaliteyi, değeri veya beceriyi bir üst seviyeye taşımak için kullanılır.",
+  "soru": "We need new strategies to enhance customer satisfaction this year.",
+  "gun": "2026-12-31"
  }
 ]

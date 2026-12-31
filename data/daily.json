@@ -402,6 +402,41 @@
     "olay": "Gülhane Askerî Tıp Mektebi açıldı.",
     "neden": "Osmanlı İmparatorluğu'nda modern tıp eğitiminin merkezi olan Gülhane, Türk tıp tarihinde bilimsel gelişmelere ve doktor yetiştirilmesine öncülük etmiştir."
    }
+  },
+  "2026-12-31": {
+   "soz": {
+    "metin": "Yaşam, uzunluğu değil, nasıl yaşandığı önemlidir.",
+    "sahibi": "Seneca",
+    "eser": "Moral Letters to Lucilius"
+   },
+   "felsefe": {
+    "dusunur": "Marcus Aurelius",
+    "fikir": "Şimdiye Odaklanmak",
+    "aciklama": "Roma İmparatoru ve Stoacı filozof Marcus Aurelius, zihnin ne geçmişin pişmanlıklarıyla ne de geleceğin kaygılarıyla yorulmaması gerektiğini savunur. Elimizde sadece içinde bulunduğumuz bu kısa an vardır ve gerçek bilgelik bu anı en erdemli şekilde değerlendirmektir. Geleceği planlamak ile şimdiye saplantılı bir şekilde takılıp kalmak arasında fark vardır; huzur şimdiki anın sorumluluğunu almaktan geçer.",
+    "hayata": "Yılın son gününde geride kalanlara üzülmek ya da gelecek yıldan imkansız şeyler beklemek yerine, bugünü en iyi şekilde tamamla."
+   },
+   "merak": {
+    "baslik": "Linux Çekirdeğinde Kritik Güvenlik Açığı",
+    "metin": "Yazılım dünyasının temel taşlarından biri olan Linux çekirdeğinde ve QEMU emülatöründe tespit edilen kritik açıklar, sistem yöneticilerini acil yama yapmaya zorladı. Bu tür güvenlik açıklarında, saldırganlar milyonlarca sunucunun ve bulut altyapısının kontrolünü ele geçirmek için root yetkisi elde etme riskiyle karşı karşıya kalır. Sadece tek bir satırlık hatalı bellek yönetimi kodu, küresel çapta binlerce şirketin sunucu göçü planlamasına neden olabilir."
+   },
+   "bilgi": {
+    "baslik": "Yılın Son Günürde Günlük Brüt Asgari Ücret Hesabı",
+    "metin": "Yeni yıl yaklaşırken açıklanan asgari ücret rakamları, ekonomide tüm dengeleri ve maliyetleri doğrudan etkiler. Günlük brüt 1.432,20 TL olarak belirlenen tutar üzerinden çalışanların eline geçecek net rakam, kesintiler düşüldükten sonra hesaplanır. Bu rakam aynı zamanda işsizlik maaşı tavanı gibi sosyal güvenlik ödemelerinin de üst sınırını yukarı çeker. Brüt tutardan yapılan yasal kesintiler, devletin sosyal güvenlik fonlarının ve vergi gelirlerinin temelini oluşturur.",
+    "ornek": "Günlük 1.432,20 TL brüt ücret alan bir çalışan, ayda 30 gün çalıştığı varsayılırsa 42.966 TL brüt kazanca ulaşır. Bu tutardan yaklaşık yüzde 15 SGK işçi payı, yüzde 1 işsizlik sigortası ve gelir vergisi kesintileri yapıldığında net ele geçen tutar brütten belirgin şekilde düşük olacaktır."
+   },
+   "terim": {
+    "kelime": "Root Yetkisi",
+    "anlam": "Bir Unix veya Linux tabanlı işletim sisteminde tüm dosyalara, ayarlara ve komutlara sınırsız erişim sağlayan en üst düzey yönetici hesabı."
+   },
+   "taktik": {
+    "baslik": "Yılın Son Gününde Dijital Abonelik ve Kampanya Denetimi",
+    "metin": "Yeni yıla girmeden önce bankanızın mobil uygulamasındaki kampanyalar sekmesini kontrol edin. Özellikle Maximum Genç veya benzeri kartların yılbaşı alışverişi, dijital platform ve oyun harcamalarına sunduğu puan kampanyalarına katıl tuşuna bastığınızdan emin olun. Ayrıca kullanmadığınız dijital abonelikleri iptal ederek yeni yıla daha hafif bütçe giderleriyle başlayın."
+   },
+   "tarihte": {
+    "yil": "1879",
+    "olay": "Thomas Edison, elektrik ampulünü kamuya tanıttı.",
+    "neden": "Bu tanıtm, insanlık tarihinin geceyi gündüze çevirme ve sanayi devriminin evrelerini kökten değiştirme sürecini hızlandırdığı için dönüm noktasıdır."
+   }
   }
  }
 }
