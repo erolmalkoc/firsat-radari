@@ -2977,5 +2977,149 @@
   "summary": "Olumsuz hava koşulları ve kar yağışı nedeniyle Kars genelinde ve Hakkari'nin bazı ilçelerinde okullarda eğitime bir gün ara verildi.",
   "learn": "",
   "at": "2026-12-31T09:30:01.322372+03:00"
+ },
+ {
+  "id": "ucus-5041c677d6",
+  "agent": "ucus",
+  "score": 6,
+  "title": "Uçak Biletinde Ek Masraflardan Kaçınma ve Overbooking Fırsatları",
+  "summary": "En ucuz biletlerde bagaj hakkı bulunmazken, koltuk garantisi 24 saat önceki check-in ile sağlanıyor; overbooking gönüllülerine 600 avroya varan ödeme yapılıyor.",
+  "learn": "Uçak bileti satın almak yolcuya yalnızca uçuş hakkı tanır; koltuk yerinin kesinleşmesi uçuştan 24 saat önce açılan check-in işlemiyle gerçekleşir.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "banka-87f29fbbb4",
+  "agent": "banka",
+  "score": 9,
+  "title": "Kart puanlarında yıl sonu riski: Silinen puanlara 20 gün itiraz hakkı",
+  "summary": "Yıl sonu yaklaşırken silinme riski taşıyan kart puanları için uyarılarda bulunuldu. Kampanya koşulu belirtilmeden silinen puanlara 20 gün içinde yazılı itiraz hakkı bulunuyor.",
+  "learn": "Kampanya koşullarında geçerlilik süresi baştan açıkça belirtilmemişse veya önceden makul bilgilendirme yapılmadıysa, işletmeler biriken para puanları tek taraflı kararla iptal edemez.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "kart-c25ec312bc",
+  "agent": "kart",
+  "score": 8,
+  "title": "Maximum Kart ile S Sport Plus Yıllık Üyelik 1.999 TL",
+  "summary": "Maximum Kart sahipleri, İşCep'ten alacakları kodla ssportplus.com üzerinden yeni yıllık S Sport Plus üyeliğini 2.999 TL yerine 1.999 TL'ye başlatabiliyor.",
+  "learn": "",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "alisveris-c08e226d5e",
+  "agent": "alisveris",
+  "score": 8,
+  "title": "A101 Marketlerinde Yıl Sonu İndirimleri: Omo Deterjan 249 TL",
+  "summary": "A101'de 1 Ocak'a kadar Jacobs kahvelerde %60, Molped'de %50'ye varan indirimler ve Omo 1.480 ml sıvı deterjanda 249 TL fırsatı sunuluyor.",
+  "learn": "",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "ekonomi-c0efc4a75c",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "E-Arşiv Fatura 2028'e Ertelendi: Esnaf Aidatı Asgari Ücrete Bağlandı",
+  "summary": "Basit usul ve işletme hesabına tabi mükelleflerin e-arşiv zorunluluğu 2028'e ertelendi; 2027'de 5 bin TL üzeri faturalar e-arşiv kesilecek. Oda aidatları asgari ücrete bağlandı.",
+  "learn": "Esnaf odasına birden fazla meslek koluyla kayıtlı olan mükelleflerden yönetmelik gereği tek bir meslek kolu için yıllık aidat tahsil edilir.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "borsa-8b5a64074a",
+  "agent": "borsa",
+  "score": 7,
+  "title": "Bitcoin Yılın Son Gününde %5,51 Artışla 51.256 Doları Gördü",
+  "summary": "Bitcoin, kısa pozisyonların kapanması ve alımların hızlanmasıyla %5,51 değer kazanarak 51.256 dolara yükseldi, ancak 2026 yılını %41,4 kayıpla tamamladı.",
+  "learn": "Kısa pozisyon (short) kapatma, fiyat düşüşü bekleyen yatırımcıların sattıkları varlıkları geri satın almasıdır; bu alımlar ani fiyat artışlarını tetikleyebilir.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "dunya-4aecd6e560",
+  "agent": "dunya",
+  "score": 7,
+  "title": "ABD'den Müttefik Silahlarının Tayvan'a Transferine Yasal Onay",
+  "summary": "ABD Başkanı Donald Trump, Güney Kore ve Japonya gibi müttefiklerin ellerindeki ABD bileşenli askeri teçhizatı Tayvan'a aktarmasına izin veren yasayı imzaladı.",
+  "learn": "ABD Silah İhracatı Kontrol Yasası değişiklikleri, üçüncü ülkelerin ABD lisanslı parçalarla ürettiği savunma sanayii ürünlerini ABD'nin bürokratik onay süreçlerine takılmadan bir başka ülkeye devretmesine (üçüncü taraf transferi) imkan verir.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "dunya-ae3ac77ffd",
+  "agent": "dunya",
+  "score": 6,
+  "title": "Türkiye'den İsrail'in Dera ve Kuneytra Saldırılarına Sert Kınama",
+  "summary": "Dışişleri Bakanlığı ve AK Parti, İsrail'in Suriye'nin Dera ve Kuneytra vilayetlerindeki saldırılarını kınayarak 1974 Kuvvetlerin Ayrıştırılması Anlaşması'na uyum çağrısı yaptı.",
+  "learn": "1974 Kuvvetlerin Ayrıştırılması Anlaşması, 1973 Yom Kippur Savaşı'nın ardından İsrail ile Suriye arasında Golan Tepeleri bölgesinde silahsızlandırılmış bir tampon bölge ve BM gözlemci gücü (UNDOF) oluşturulmasını düzenleyen uluslararası protokoldür.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "siber-e954ecfaa3",
+  "agent": "siber",
+  "score": 8,
+  "title": "WhatsApp eski iPhone'larda kapanıyor: Güncelleme şart",
+  "summary": "WhatsApp, zararlı yazılım tehdidi nedeniyle ocak ayından itibaren eski iOS sürümlerine sahip iPhone'larda çalışmayı durduracak.",
+  "learn": "Sıfır tıklamalı (zero-click) zararlı yazılımlar, kullanıcının hiçbir dosyaya basmasına veya indirmesine gerek kalmadan sadece virüslü bir web sitesini görüntülemesiyle cihaza sızabilir.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "teknoloji-60e138c7cc",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "ChatGPT ile Mac Olmadan iPhone Uygulaması Geliştirme Dönemi Başladı",
+  "summary": "OpenAI, 28 Aralık'ta duyurduğu Codex Cloud desteğiyle Mac ve Xcode olmadan ChatGPT üzerinden etkileşimli iPhone prototipleri oluşturma imkânı sundu.",
+  "learn": "Bulut tabanlı geliştirme ortamları (Codex Cloud gibi), yerel donanım ve IDE (Xcode) zorunluluğunu kaldırarak uygulama mantığını doğrudan tarayıcıda derleyip çalıştırmayı sağlar.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "teknoloji-a7ea841785",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "İtalyan Circle, Gebzeli Yazılım Şirketi VTEK'in %51'ini Satın Aldı",
+  "summary": "İtalyan teknoloji şirketi Circle, liman ve denizcilik sektörüne yazılım üreten Gebze merkezli VTEK'in %51 hissesini 950 bin dolara bünyesine kattı.",
+  "learn": "Liman Topluluğu Sistemi (PCS) ve Terminal İşletim Sistemi (TOS), liman operasyonlarını, kargo takibini ve gümrük süreçlerini otomatikleştiren dikey sektör yazılımlarıdır.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "teknoloji-a37c6f731e",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "Açık Kaynak Araçla GTX 1650'de 2.304 CUDA Çekirdeği Aktif Edildi",
+  "summary": "GitHub'da paylaşılan nv-uefi-unlocker adlı açık kaynaklı araç, GTX 1650 ekran kartındaki 2.304 CUDA çekirdeğini açarak performansı RTX 2070 seviyesine çıkardı.",
+  "learn": "CUDA (Compute Unified Device Architecture), Nvidia ekran kartlarının grafik işleme dışında paralel hesaplama ve yapay zekâ görevlerini yürütmesini sağlayan donanım mimarisidir.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "bilim-43ec314bac",
+  "agent": "bilim",
+  "score": 9,
+  "title": "James Webb'den Erken Evrende Beklenmedik Halka Galaksi Keşfi",
+  "summary": "Gökbilimciler, evrenin henüz 1.5 milyar yaşında olduğu döneme ait devasa bir galaksinin merkezinde beklenmedik bir yıldız oluşum halkası buldu.",
+  "learn": "",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "bilim-08af6d39ca",
+  "agent": "bilim",
+  "score": 8,
+  "title": "NASA'nın Takip Ettiği Güney Atlantik Anomalisi Genişliyor",
+  "summary": "Dünya'nın manyetik alanındaki zayıf bölge SAA, Ocak 2026 ile Ocak 2027 arasında 25 nanotesla daha zayıflayarak 22 kilometre batıya kayıyor.",
+  "learn": "Güney Atlantik Anomalisi (SAA), Dünya'nın dış çekirdeğindeki erimiş demirin akışının Afrika altındaki yoğun kaya kütleleri tarafından kesintiye uğratılmasıyla oluşur.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "gundem-b90c288c33",
+  "agent": "gundem",
+  "score": 9,
+  "title": "2027 Gelir Vergisi Dilimleri ve Harç Zamları Açıklandı",
+  "summary": "2027 yılı gelir vergisi ilk dilimi 240 bin TL'ye çıkarken; yurt dışı çıkış harcı 1.590 TL, IMEI kayıt ücreti 69.358 TL oldu.",
+  "learn": "Yeniden değerleme oranı, önceki yılın Yİ-ÜFE artışına göre belirlenir ve vergi dilimleri ile harçlar her yıl bu oran doğrultusunda otomatik olarak artırılır.",
+  "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "gundem-1ac34416a7",
+  "agent": "gundem",
+  "score": 6,
+  "title": "Fon Soruşturmasında Gelişme: Altınbaş Holding Başkanı Tahliye Edildi",
+  "summary": "Altınbaş Holding Yönetim Kurulu Başkanı İnan Altınbaş ve eski BDDK 4. Daire Başkanı Taş dahil 4 şüpheli fon soruşturmasında tahliye edildi.",
+  "learn": "",
+  "at": "2026-12-31T21:30:01.858696+03:00"
  }
 ]

@@ -437,6 +437,41 @@
     "olay": "Thomas Edison, elektrik ampulünü kamuya tanıttı.",
     "neden": "Bu tanıtm, insanlık tarihinin geceyi gündüze çevirme ve sanayi devriminin evrelerini kökten değiştirme sürecini hızlandırdığı için dönüm noktasıdır."
    }
+  },
+  "2026-12-31-aksam": {
+   "soz": {
+    "metin": "Binicisine göre değişir at; / Yiğit odur ki baş eğdirir yaman zamana.",
+    "sahibi": "Yunus Emre",
+    "eser": "Risaletü'n-Nushiyye"
+   },
+   "felsefe": {
+    "dusunur": "Farabi",
+    "fikir": "Erdemli Toplum ve Mutluluk",
+    "aciklama": "Farabi'ye göre insanın nihai amacı olan mutluluk, ancak bilgi ve erdemle donanmış bir toplum içinde yaşayarak elde edilebilir. Ona göre erdemli şehir, bireylerin birbirine destek olduğu ve ortak bir iyiyi arzuladığı organizma gibidir. Bilgi, cehaletin ortadan kalkmasını ve insanın kendi potansiyelini gerçekleştirmesini sağlar.",
+    "hayata": "Bugün çevrendeki insanlarla bilgi ve deneyimlerini paylaşarak toplumsal faydayı artıracak küçük bir adım at."
+   },
+   "merak": {
+    "baslik": "Ay'ın Yüzeyindeki Tozun Garip Özelliği",
+    "metin": "Ay yüzeyini kaplayan regolit adı verilen ince toz, Dünya'daki kumdan çok farklıdır ve adeta cam kırıkları gibi keskindir. Atmosfer ve rüzgar olmadığı için aşınmayan bu parçacıklar, Apollo astronotlarının giysilerini zımpara gibi aşındırmıştır. Bu tozun yoğunluğu, Ay'da uzun süreli kalışlar için özel malzeme teknolojileri geliştirilmesini zorunlu kılan en büyük üç fiziksel engelden biridir."
+   },
+   "bilgi": {
+    "baslik": "Devlet Tahvili ve Kira Sertifikalarında Stopaj Avantajı",
+    "metin": "Devlet tahvili ve kira sertifikalarından elde edilen kazançlar üzerinden alınan stopaj oranının %0 olarak uygulanması, yatırımcılar için büyük bir vergi avantajı sunmaktadır. Normalde mevduat kazançlarında banka anında vergi kesintisi yaparken, bu sabit getirili enstrümanlarda yıl sonuna kadar sıfır vergi avantajı devam etmektedir. Bu durum, enflasyon karşısında paran nominal değerini korurken brüt kazancının tamamının cebinde kalmasını sağlar. Yılın son gününde portföyünü gözden geçirirken bu avantajı dikkate almak gerekir. Yatırım kararı alırken bu istisnaların süresini resmi kaynaklardan takip etmek önem taşır.",
+    "ornek": "100.000 TL'lik devlet tahvili yatırımından elde edilen 20.000 TL faiz gelirinden %0 stopaj sayesinde vergi kesilmez ve net 20.000 TL tamamen yatırımcıya kalır."
+   },
+   "terim": {
+    "kelime": "Stopaj",
+    "anlam": "Gelir veya kazanç üzerinden, henüz sahibinin eline geçmeden kaynağında kesilen vergi türüdür."
+   },
+   "taktik": {
+    "baslik": "Yılın Son Gününden Önce Dijital ve Kart Kampanyalarını Tarayın",
+    "metin": "Yılın son gününde, banka uygulamalarındaki genç veya genel harcama kampanyalarını (kafe, restoran, yapay zeka abonelikleri vb.) kontrol ederek kazanılmış ama henüz yüklenmemiş MaxiPuan veya indirim haklarını topla. Eksik kalan harcama adımlarını tamamlamak için son saatleri değerlendir."
+   },
+   "tarihte": {
+    "yil": "2019",
+    "olay": "Çin, Dünya Sağlık Örgütü'ne yeni bir Koronavirüs türü keşfettiklerini duyurdu.",
+    "neden": "Küresel ölçekte son yılların akışını, seyahat alışkanlıklarını ve ekonomi politikalarını kökten değiştiren pandeminin resmi olarak uluslararası kurumlara bildirildiği kritik eşiktir."
+   }
   }
  }
 }
