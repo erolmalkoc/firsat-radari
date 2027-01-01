@@ -3121,5 +3121,176 @@
   "summary": "Altınbaş Holding Yönetim Kurulu Başkanı İnan Altınbaş ve eski BDDK 4. Daire Başkanı Taş dahil 4 şüpheli fon soruşturmasında tahliye edildi.",
   "learn": "",
   "at": "2026-12-31T21:30:01.858696+03:00"
+ },
+ {
+  "id": "ucus-0c0f922208",
+  "agent": "ucus",
+  "score": 7,
+  "title": "Ucuz Uçak Bileti İçin En Uygun Günler ve Saatler",
+  "summary": "Salı veya çarşamba günü uçuş seçmek ile sabah 07.00 öncesi ve akşam 21.00 sonrası seferleri tercih etmek bilet maliyetini yüzde 14'e varan oranda düşürüyor.",
+  "learn": "Bilet sistemleri talebe göre dinamik fiyatlandırma yapar; iptal edilen koltuklar 03.00-05.00 arasında sisteme dönerken talebin en düşük olduğu 05.00-08.00 saatlerinde güncellenen tarifeler en ucuz fiyatları sunar.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "kart-73fdfe79ec",
+  "agent": "kart",
+  "score": 8,
+  "title": "Amazon, Pazarama Online ve Market'te 1.250 TL'ye Varan MaxiPuan",
+  "summary": "Amazon, Pazarama Online ve Pazarama Market alışverişlerinizde farklı harcama limitleriyle toplam 1.250 TL'ye varan MaxiPuan kazanabilirsiniz.",
+  "learn": "Kampanya puanları kart bazında değil müşteri bazındadır; yani aynı bankada birden fazla kartınız olsa bile ödülü yalnızca bir kez alırsınız.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "kart-082debdee3",
+  "agent": "kart",
+  "score": 8,
+  "title": "Mavi ve E-Ticaret Alışverişlerinizde 1.500 TL'ye Varan MaxiPuan",
+  "summary": "Mavi mağazaları ve seçili e-ticaret sitelerindeki harcamalarınızda toplam 1.500 TL'ye varan MaxiPuan kazanma fırsatından yararlanın.",
+  "learn": "E-ticaret kampanyalarında dijital cüzdanlar (Hepsipay vb.) aracı olarak kullanıldığında işlem, doğrudan üye işyeri üzerinden geçmediği için kampanya kapsamı dışında kalabilir.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "kart-1d667b75b7",
+  "agent": "kart",
+  "score": 7,
+  "title": "Pazarama Plus Üyeliği İadesi ve Yeni Ek Kart MaxiPuan Kampanyası",
+  "summary": "Pazarama'da 1.000 TL harcamaya 64,90 TL aylık üyelik iadesi alabilir ve yeni açacağınız ek kartla 1.500 TL MaxiPuan kazanabilirsiniz.",
+  "learn": "Ek kart kampanyalarında ödül genellikle asıl kart sahibine yüklenir ve ek kartın bağlı olduğu ana hesabı besler.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "kart-52d8bdf5a5",
+  "agent": "kart",
+  "score": 7,
+  "title": "Yurt Dışı Çıkış Harcı Ödeyenlere 2.000 TL'ye Varan MaxiPuan",
+  "summary": "İşCep'ten yurt dışı çıkış harcını ödeyenler, yurt dışı ve duty free harcamalarında 2.000 TL'ye varan MaxiPuan kazanıyor.",
+  "learn": "Devlet harç ödemelerini banka uygulamaları üzerinden yapmak, bankaların bu tür özel harcama kampanyalarından ek ödül kazanma fırsatı sunar.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "ekonomi-6dea1bb995",
+  "agent": "ekonomi",
+  "score": 10,
+  "title": "Emekli zammı teklifi Pazartesi veya Salı Meclis'e geliyor",
+  "summary": "AK Parti Grup Başkanı Abdullah Güler, enflasyon farkına ilave olarak emekli maaşları düzenlemesinin önümüzdeki günlerde Meclis'e sunulacağını açıkladı.",
+  "learn": "",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "ekonomi-c7f69e3b70",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "Sigarada maktu vergi artarken nispi vergi oranı indirildi",
+  "summary": "4 Ocak 2027'den itibaren sigara paket başına maktu vergi 28,05 liraya çıkarılırken, oransal vergi %40'a düşürüldü.",
+  "learn": "Nispi verginin düşürülüp maktu verginin artırılması, maliyet artışlarının nihai satış fiyatına daha düşük bir katsayıyla yansınmasını sağlayarak enflasyon etkisini sınırlamayı amaçlar.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "ekonomi-517d9b0643",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "Köprü ve otoyol geçiş ücretlerine yeni yıl tarifesi geldi",
+  "summary": "Karayolları Genel Müdürlüğü ve KÖİ projeleri kapsamında işletilen otoyol ve köprü geçiş ücretleri 1 Ocak 2027 itibarıyla güncellendi.",
+  "learn": "Kamu-Özel İş Birliği (KÖİ) projelerinde geçiş ücretleri döviz bazlı sözleşmelere dayanabildiği gibi, enflasyon ve kur farklarına göre periyodik olarak güncellenir.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "borsa-d552d3296d",
+  "agent": "borsa",
+  "score": 8,
+  "title": "BIST 100 yılın son seansını %2,13 artışla 11.762 puandan kapattı",
+  "summary": "Borsa İstanbul yılın son işlem gününü tamamladı ve 1 Ocak Cuma günü resmi tatil nedeniyle 3 gün süreyle kapalı kaldı.",
+  "learn": "Yılın son işlem günlerinde yapılan hisse satışlarının takası resmi tatiller nedeniyle ertelenir; örneğin perşembe günü satılan hissenin nakit çekimi salı gününe kalabilir.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "borsa-6bc2d9bc46",
+  "agent": "borsa",
+  "score": 6,
+  "title": "Garanti BBVA (GARAN) ve IFC'den sentetik seküritizasyon anlaşması",
+  "summary": "Garanti BBVA, uluslararası kalkınma finansmanı kuruluşu IFC ile sentetik seküritizasyon işlemi için resmi anlaşma imzaladı.",
+  "learn": "",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "dunya-63e1bb9b25",
+  "agent": "dunya",
+  "score": 6,
+  "title": "Arap Birliği'nden ramazan ayı boyunca çatışma alanlarında ateşkes önerisi",
+  "summary": "Arap Birliği Genel Sekreteri Fehmi, ramazan süresince Filistin, Suriye ve Lübnan dahil çatışma alanlarında 8 Şubat'tan itibaren ateşkes önerdi.",
+  "learn": "Dini veya kültürel özel dönemlerde (ramazan, Noel vb.) ilan edilen ateşkes teklifleri, taraflara doğrudan kalıcı barış getirmese de diplomatik kanalların açık tutulması ve insani yardım koridorlarının açılması için uluslararası baskı aracı olarak kullanılır.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "siber-9de68a4cc5",
+  "agent": "siber",
+  "score": 9,
+  "title": "Aytemiz Akaryakıt'tan veri ihlali bildirimi",
+  "summary": "KVKK, Aytemiz Akaryakıt sistemlerindeki arka uç yazılım açıklığı nedeniyle yaklaşık 24 bin kişinin etkilendiği veri ihlalini duyurdu.",
+  "learn": "Arka uç (backend) servislerinde yapılan yetkilendirme atlamaları, kullanıcıların doğrudan görmemesi gereken veritabanı katmanlarına dışarıdan doğrudan erişilmesine yol açar.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "siber-d50fc2cda1",
+  "agent": "siber",
+  "score": 8,
+  "title": "Linux'ta kritik BunkerBuster açığı (CVE-2026-157642)",
+  "summary": "Linux çekirdeğinde keşfedilen BunkerBuster açığı, saldırganların IPv6 güvenlik duvarı kurallarını aşarak kapalı servislere erişmesini sağlıyor.",
+  "learn": "IPv6 paket yeniden birleştirme aşamasındaki başlık kaymaları, güvenlik duvarlarının protokol ve port denetim mekanizmalarını yanıltarak paketlerin yanlış kurallarla eşleşmesine neden olabilir.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "siber-14dd8e0eb0",
+  "agent": "siber",
+  "score": 7,
+  "title": "Fransa'da siber saldırı alarmı: Kimlik ve pasaport siteleri askıya alındı",
+  "summary": "Fransa'da kamu hizmetlerini hedef alan siber saldırılar nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site tedbiren kapatıldı.",
+  "learn": "",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "teknoloji-c689ae106a",
+  "agent": "teknoloji",
+  "score": 9,
+  "title": "Google ve Anthropic'e siber saldırı: Yapay zeka modelleri hedefte",
+  "summary": "Google'ın 24-25 Aralık'ta Gemini modellerine ait kodları siber saldırıyla çalındı; Anthropic de benzer bir saldırı girişimini engellediğini duyurdu.",
+  "learn": "Yapay zeka devlerinde kod sızdırma olayları genellikle sıfır gün (zero-day) açıklarından ziyade, çalışan kimlik bilgileri gibi temel kimlik doğrulama açıklarının kötüye kullanılmasıyla başlar.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "bilim-f5e9819e49",
+  "agent": "bilim",
+  "score": 6,
+  "title": "Yüzyıllık müze derisi Kenya'nın efsanevi benekli aslanını doğruladı",
+  "summary": "1930'larda elde edilen müze örneği üzerinde yapılan inceleme, 'marozi' adı verilen gizemli kedinin gerçekten bir aslan olduğunu kanıtladı.",
+  "learn": "",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "gundem-fa084f181c",
+  "agent": "gundem",
+  "score": 7,
+  "title": "EPDK'den akıllı sayaç ihalelerine yönelik yeni karar",
+  "summary": "EPDK, Milli Akıllı Sayaç Sistemi alımlarında tedarikçi dağılım oranlarını belirledi; ihaleler 31 Aralık 2028'e kadar geçerli olacak.",
+  "learn": "Akıllı sayaç sistemlerinde tek bir tedarikçiye bağımlı kalmamak ve rekabeti korumak için alımların farklı üreticilere yüzde 65, 20 ve 15 gibi oranlarla paylaştırılması arz güvenliğini artırır.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "gundem-54531e2a47",
+  "agent": "gundem",
+  "score": 8,
+  "title": "Orta Doğu'daki İran gerilimi petrol fiyatlarını artırdı",
+  "summary": "ABD'nin olası askeri saldırı değerlendirmeleri ve Hürmüz Boğazı'ndaki aksamalar nedeniyle Brent petrolün varil fiyatı 89 doları aştı.",
+  "learn": "Jeopolitik prim, küresel çatışma ve savaş risklerinin enerji arzında kesinti yaratacağı korkusuyla emtia fiyatlarına eklenen fiyat artış bileşenidir.",
+  "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "gundem-c13c4674d7",
+  "agent": "gundem",
+  "score": 6,
+  "title": "2027 hisse önerileri ve Nvidia tartışmaları gündemde",
+  "summary": "2027'de takip edilmesi gereken hisseler listelenirken, Trump'ın Nvidia iddiaları konuşuluyor.",
+  "learn": "",
+  "at": "2027-01-01T09:30:02.017449+03:00"
  }
 ]

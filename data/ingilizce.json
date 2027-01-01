@@ -86,5 +86,49 @@
   "ipucu": "Genellikle kaliteyi, değeri veya beceriyi bir üst seviyeye taşımak için kullanılır.",
   "soru": "We need new strategies to enhance customer satisfaction this year.",
   "gun": "2026-12-31"
+ },
+ {
+  "kelime": "point out",
+  "tur": "deyimsel fiil",
+  "okunus": "poynt AWT",
+  "anlam": "belirtmek, dikkat çekmek",
+  "cumle": "The manager did not point out my mistakes during the meeting.",
+  "ceviri": "Yönetici toplantı sırasında hatalarıma dikkat çekmedi.",
+  "ipucu": "Bir detayı veya gözden kaçan bir yanlışı başkalarına göstermek için kullanılır.",
+  "soru": "I would like to point out that we are running out of time.",
+  "gun": "2027-01-01"
+ },
+ {
+  "kelime": "fluctuating",
+  "tur": "sıfat",
+  "okunus": "FLAKtueytin",
+  "anlam": "dalgalanan, kararsız",
+  "cumle": "We cannot plan our budget with these fluctuating prices.",
+  "ceviri": "Bu dalgalanan fiyatlarla bütçemizi planlayamayız.",
+  "ipucu": "Genellikle fiyatlar, sıcaklık veya ekonomik veriler için sıklıkla kullanılır.",
+  "soru": "Fluctuating exchange rates made it difficult to import goods this month.",
+  "gun": "2027-01-01"
+ },
+ {
+  "kelime": "undermine",
+  "tur": "fiil",
+  "okunus": "andırMAYN",
+  "anlam": "zayıflatmak, altını oymak",
+  "cumle": "Constant criticism can undermine a child's confidence.",
+  "ceviri": "Sürekli eleştiri bir çocuğun özgüvenini zayıflatabilir.",
+  "ipucu": "Fiziksel bir şeyin altını oymaktan çok, güven veya otoriteyi sarsmak anlamında mecazi kullanılır.",
+  "soru": "Rumors like this only undermine the team's hard work.",
+  "gun": "2027-01-01"
+ },
+ {
+  "kelime": "reluctant",
+  "tur": "sıfat",
+  "okunus": "riLAKtınt",
+  "anlam": "isteksiz, çekingen",
+  "cumle": "He was reluctant to sign the new contract.",
+  "ceviri": "Yeni sözleşmeyi imzalamaya isteksizdi.",
+  "ipucu": "Genellikle 'reluctant to do something' kalıbı şeklinde arkasından fiil alır.",
+  "soru": "She was reluctant to leave her comfortable job.",
+  "gun": "2027-01-01"
  }
 ]

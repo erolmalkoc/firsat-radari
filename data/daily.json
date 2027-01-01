@@ -472,6 +472,41 @@
     "olay": "Çin, Dünya Sağlık Örgütü'ne yeni bir Koronavirüs türü keşfettiklerini duyurdu.",
     "neden": "Küresel ölçekte son yılların akışını, seyahat alışkanlıklarını ve ekonomi politikalarını kökten değiştiren pandeminin resmi olarak uluslararası kurumlara bildirildiği kritik eşiktir."
    }
+  },
+  "2027-01-01": {
+   "soz": {
+    "metin": "Hiç kimse, kendisinden başka birinin hatasından dolayı akıllanamaz.",
+    "sahibi": "Seneca",
+    "eser": "Ahlaki Mektuplar"
+   },
+   "felsefe": {
+    "dusunur": "Confucius",
+    "fikir": "Erdemli Yaşam ve Dürüstlük",
+    "aciklama": "Konfüçyüs, bireyin erdemli olmasının ve toplumsal ahengi korumasının temelinde dürüstlük ve kendini sürekli sorgulama yattığını savunur. Ona göre insan, öğrendiklerini içselleştirmediği sürece sadece bilgi biriktirir ama bilgeleşemez. Bilgelik, eylemlerin ahlaki sonuçlarını tartabilme yeteneğidir.",
+    "hayata": "Bugün aldığın kararlarda sadece kendi menfaatini değil, çevrene olan etkini de tartarak bir adım at."
+   },
+   "merak": {
+    "baslik": "Dünyanın En Yalnız Ağacı: Ténéré Ağacı",
+    "metin": "Nijer'deki Sahra Çölü'nün ortasında yetişen bir Akasya ağacı, etrafındaki 400 kilometre çapındaki alanda başka hiçbir ağaç olmamasına rağmen onlarca yıl hayatta kalmayı başarmıştı. Kökleri yer altındaki su tabakasına ulaşan bu yalnız ağacın etrafındaki uçsuz bucaksız boşluk, doğanın en zorlu koşullarda bile adaptasyon yeteneğinin ne kadar güçlü olabileceğinin kanıtıdır."
+   },
+   "bilgi": {
+    "baslik": "Devlet Tahvillerinde Stopaj Avantajı ve Getiri Hesabı",
+    "metin": "Yeni yılın ilk günlerinde devlet tahvili ve kira sertifikalarındaki yüzde sıfır stopaj avantajının uzatılması, yatırımcılar için sabit getirili enstrümanları cazip kılıyor. Normal vadeli mevduatlarda kazanç üzerinden vergi kesintisi yapılırken, bazı devlet borçlanma araçlarında uygulanan bu vergi muafiyeti net getiriyi doğrudan artırır. Örneğin, brüt 100.000 TL kazanç sağlayan bir yatırımcı, stopaj avantajı sayesinde bu tutarın tamamını cebinde tutar. Bu durum, enflasyon karşısında paranın purchasing power yani satın alma gücünü korumak için önemli bir fırsat sunar.",
+    "ornek": "100.000 TL'lik bir yatırımda %0 stopaj sayesinde standart vergi kesintisinden muaf olunarak yaklaşık binlerce liralık net kazanç elde edilebilir."
+   },
+   "terim": {
+    "kelime": "Stopaj",
+    "anlam": "Gelir veya kurumlar vergisinin, kazanç sahibine ödenme aşamasında kaynağında kesilerek vergi dairesine yatırılması."
+   },
+   "taktik": {
+    "baslik": "Yılın İlk Gününden Dijital Abonelik ve Kampanya Denetimi",
+    "metin": "Yeni yıla girerken artan vergi oranları ve zam dalgası karşısında bütçeni korumak için ilk adım olarak kullanılmayan dijital aboneliklerini ve otomatik ödemelerini gözden geçir. Telefonuna ve e-postana gelen yeni yıl kampanya bildirimlerini tarayarak yapay zeka platform harcamaları veya market alışverişleri için sunulan indirim ve puan fırsatlarını önceden tanımla. Böylece yıl boyunca cebinden çıkacak gereksiz masrafları en baştan kesmiş olursun."
+   },
+   "tarihte": {
+    "yil": "2002",
+    "olay": "Euro banknot ve bozuk paraları Avrupa Birliği üyesi ülkelerde kullanılmaya başlandı.",
+    "neden": "Avrupa ekonomik entegrasyonunun en somut ve devasa adımı olan bu gelişme, kıtada seyahat ve ticareti kökten değiştirerek ortak bir ekonomik kimlik yarattı."
+   }
   }
  }
 }
