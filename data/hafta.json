@@ -3292,5 +3292,194 @@
   "summary": "2027'de takip edilmesi gereken hisseler listelenirken, Trump'ın Nvidia iddiaları konuşuluyor.",
   "learn": "",
   "at": "2027-01-01T09:30:02.017449+03:00"
+ },
+ {
+  "id": "banka-aeeeb4e6b2",
+  "agent": "banka",
+  "score": 7,
+  "title": "İlk Evim konut kredisi TBMM komisyonunda: 18-35 yaşa özel teklif",
+  "summary": "İlk kez ev alacaklar için hazırlanan iki ayrı İlk Evim kanun teklifi TBMM Plan ve Bütçe Komisyonu'nda bekliyor. Henüz resmi başvuru takvimi açıklanmadı.",
+  "learn": "Bir kanun teklifinin komisyonda beklemesi, henüz bankaların bu şartlarla kredi kullandırabileceği anlamına gelmez; düzenlemenin Meclis'te kabul edilip Resmî Gazete'de yayımlanması gerekir.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "kazan-2a98c0b4cc",
+  "agent": "kazan",
+  "score": 6,
+  "title": "Yakıt Cüzdan ile Akaryakıtta %5 Anında Nakit İade Fırsatı",
+  "summary": "Yakıt Cüzdan uygulamasına DHABER referans koduyla kaydolan kullanıcılar, anlaşmalı istasyonlardaki yakıt alımlarında %5 anında nakit iade kazanıyor.",
+  "learn": "",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "kart-ccb54dbd2e",
+  "agent": "kart",
+  "score": 9,
+  "title": "Market harcamalarınıza 3.500 TL'ye varan MaxiPuan",
+  "summary": "Ocak ayında anlaşmalı marketlerdeki harcamalara toplam 3.500 TL'ye varan MaxiPuan hediye ediliyor.",
+  "learn": "",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "kart-3e043040d8",
+  "agent": "kart",
+  "score": 7,
+  "title": "Yeni Maximum kartlılara IKEA'da 3.000 TL'ye varan MaxiPuan",
+  "summary": "İlk kez kart alacak müşteriler IKEA mağazaları ve internet sitesindeki alışverişlerinde 3.000 TL'ye varan MaxiPuan kazanıyor.",
+  "learn": "",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "kart-60ad9aa529",
+  "agent": "kart",
+  "score": 6,
+  "title": "WindyCar araç kiralamada Maximum kartlara %35 indirim",
+  "summary": "WindyCar üzerinden yapılacak araç kiralama işlemlerinde isbtr1924 kodu ile %35 indirim uygulanıyor.",
+  "learn": "",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "alisveris-afbb8f6ba5",
+  "agent": "alisveris",
+  "score": 8,
+  "title": "PAYDAY 3 Epic Games'te 7 Ocak'a Kadar Ücretsiz",
+  "summary": "Epic Games, PAYDAY 3 oyununu 7 Ocak tarihine kadar tamamen ücretsiz olarak oyuncuların erişimine açtı.",
+  "learn": "",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "ekonomi-994b5fb41c",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "Benzine zam, motorine indirim geldi",
+  "summary": "Yeni yılın ilk gününde akaryakıt tabelaları değişti; benzinin litresine 10 kuruş zam yapılırken motorinde 1,60 TL indirim oldu.",
+  "learn": "Akaryakıt fiyatlarındaki değişimler sadece uluslararası brent petrol varil fiyatına ve döviz kuruna değil, aynı zamanda maktu ÖTV tutarlarının ÜFE'ye endeksli otomatik artış mekanizmalarına dayanır.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "ekonomi-36ea9e8de4",
+  "agent": "ekonomi",
+  "score": 9,
+  "title": "ÖTV'siz araç alım limiti 3.673.700 TL oldu",
+  "summary": "Engelli vatandaşların ÖTV istisnasıyla alabileceği sıfır otomobillerin üst fiyat limiti %27,83 artışla 3.673.700 TL'ye çıktı.",
+  "learn": "ÖTV muafiyetli araç alımında belirlenen üst fiyat limiti yeterli olsa bile, aracın kapsamda kalması için yerli üretim ve %40 yerli katkı payı şartının aynı anda sağlanması zorunludur.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "ekonomi-3b60677f24",
+  "agent": "ekonomi",
+  "score": 7,
+  "title": "50 cc altı motorlara trafik sigortası geldi",
+  "summary": "Azami hızı 45 km'yi geçmeyen 50 cc altı benzinli ve 4 kW altı elektrikli bisikletler için zorunlu trafik sigortası başladı.",
+  "learn": "Zorunlu trafik sigortasında araç sınıfı primleri risk basamaklarına (0 ila 8. basamak) göre belirlenir; hasarsız sürücüler daha düşük prim öderken, kazaya karışanların poliçe maliyetleri risk basamağı düştükçe katlanarak artar.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "ekonomi-60ee1d4cae",
+  "agent": "ekonomi",
+  "score": 6,
+  "title": "Gayrimenkul değerleme asgari ücreti 21.450 TL",
+  "summary": "SPK tarifesine göre 2027 yılı gayrimenkul değerleme asgari ücreti 1-149 metrekare konutlar için 21.450 TL olarak belirlendi.",
+  "learn": "Gayrimenkul değerleme asgari ücretleri, SPK lisanslı uzmanların bağımsız denetim ve kredi ekspertiz süreçlerinde uyması yasal zorunluluk olan taban fiyatları belirler.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "dunya-877ca8d043",
+  "agent": "dunya",
+  "score": 6,
+  "title": "İsrail'de iç savaş korkusu: Toplumun yüzde 70'i tehlikeyi onayladı",
+  "summary": "İsrail'de yapılan son anketlere göre halkın yüzde 70'i hükümet destekçileri ile muhalifler arasında iç savaş çıkmasından korkuyor.",
+  "learn": "",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "dunya-c95268b3e6",
+  "agent": "dunya",
+  "score": 6,
+  "title": "Milli muharip uçak KAAN ikinci uçuşunu başarıyla tamamladı",
+  "summary": "Türkiye'nin 5. nesil savaş uçağı KAAN'ın P1 prototipi Gök Vatan'da ikinci test uçuşunu başarıyla gerçekleştirdi.",
+  "learn": "Uçakların geliştirme sürecinde ilk uçuşlarda iniş takımlarının açık tutulması, olası teknik sorunların uçuş güvenliğini tehlikeye atmasını önlemeye yönelik standart bir uygulamadır.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "siber-3a97f115e6",
+  "agent": "siber",
+  "score": 7,
+  "title": "Garanti BBVA'dan veri sızıntısı iddialarına resmi yalanlama",
+  "summary": "Garanti BBVA, sosyal medyada dolaşıma sokulan müşteri verilerinin sızdırıldığı yönündeki iddiaların gerçeği yansıtmadığını ve sistemlerinde ihlal olmadığını açıkladı.",
+  "learn": "Siber dolandırıcılar gerçek bir veri sızıntısı olmasa bile panik yaratmak için sahte sızıntı iddiaları yayarak kullanıcıları oltalama sitelerine yönlendirir.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "siber-69b5e59414",
+  "agent": "siber",
+  "score": 8,
+  "title": "Emniyet'ten sahte kargo ve sosyal yardım mesajı uyarısı",
+  "summary": "Emniyet Genel Müdürlüğü, hediye, kargo teslimatı ve sosyal yardım bahanesiyle kişisel bilgileri çalan dolandırıcılara karşı vatandaşları uyardı.",
+  "learn": "SMS başlıkları (örneğin kurumsal isimler) sahteciler tarafından taklit edilebilir; mesajın güvenilirliği gönderen adına değil, yönlendirilen web adresine bakılarak anlaşılır.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "teknoloji-b5d086c1b0",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Çocukların verilerini izinsiz toplayan Google'a 1 milyar dolar ceza",
+  "summary": "Google, 13 yaş altı çocuk hesaplarında Gemini yapay zeka özelliklerini varsayılan yapıp COPPA yasasını ihlal ettiği için 1 milyar dolar cezayı kabul etti.",
+  "learn": "Çocukların Çevrimiçi Gizliliğini Koruma Yasası (COPPA), dijital platformların 13 yaş altı bireylerden ebeveyn onayı olmadan veri toplamasını yasaklar ve bu kuralın ihlali devasa para cezalarıyla sonuçlanır.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "teknoloji-ba3234615a",
+  "agent": "teknoloji",
+  "score": 7,
+  "title": "ABD'de yapay zeka kaynaklı siber saldırılar nedeniyle 5 eyalette acil durum",
+  "summary": "Maryland, Missouri, Kansas ve Wyoming'in ardından Virginia'nın da eklenmesiyle yapay zeka tabanlı siber saldırılar yüzünden acil durum ilan edilen eyalet 5 oldu.",
+  "learn": "Kritik devlet altyapılarında kullanılan eski yazılım sistemleri, güncellenemeyen mimarileri nedeniyle yapay zeka destekli toplu ve otomatik siber saldırılara karşı yüksek risk barındırır.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "teknoloji-3fac88afc3",
+  "agent": "teknoloji",
+  "score": 6,
+  "title": "Steam'de erişime engellenen oyun sayısı 1.408'e ulaştı",
+  "summary": "EngelliWeb verilerine göre Türkiye'de popüler dijital oyun platformu Steam üzerinde erişime engellenen toplam oyun sayfası 1.408 oldu.",
+  "learn": "DNS tabanlı veya IP engelleme gibi teknik erişim engelleri, ulusal düzeyde belirli web sayfalarına ve içeriklere ulaşımı sınırlar ancak küresel platformların kendi mağaza envanterini doğrudan silmesini zorunlu kılmaz.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "bilim-56a960ab0c",
+  "agent": "bilim",
+  "score": 9,
+  "title": "Kekova Batığı, BBC listesinde NASA'nın Ay görevini geride bıraktı",
+  "summary": "Kekova açıklarında bulunan 4.700 yıllık gemi batığı, BBC'nin 2026'nın en önemli 7 bilimsel keşfi listesinde NASA'nın Artemis 2 görevini geçerek birinci oldu.",
+  "learn": "Arkeolojik kazılarda bulunan organik kalıntılar ve ahşap yapılar, karbon-14 testi ile binlerce yıl öncesinin ticaret rotalarını ve denizcilik teknolojisini bugüne ışık tutacak şekilde tarihlendirmemizi sağlar.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "bilim-afa19b978f",
+  "agent": "bilim",
+  "score": 8,
+  "title": "Depresyonla bağlantılı iki yeni beyin hücresi tipi ilk kez bulundu",
+  "summary": "McGill Üniversitesi ve Douglas Enstitüsü araştırmacıları, depresyon hastalarında gen aktivitesi değişen iki özel beyin hücresi tipini ilk kez haritalandırdı.",
+  "learn": "Tek hücreli genomik analizler, beyin dokusunun tamamına bakmak yerine her bir hücrenin gen ifadesini ayrı ayrı inceleyerek hastalıkların kökenindeki spesifik hücresel bozulmaları tespit etmeyi sağlar.",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "gundem-6d015656c1",
+  "agent": "gundem",
+  "score": 7,
+  "title": "X'te Fon Mağdurları Gündemde: Ödeme ve Hak Arayışı",
+  "summary": "X platformunda fon mağdurları ve yatırımcılar ödemelerin yapılması için etiket kampanyaları başlatarak gündem oldu.",
+  "learn": "",
+  "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "gundem-7d62301825",
+  "agent": "gundem",
+  "score": 7,
+  "title": "BOTAŞ 152 Daimi İşçi Alacak: Başvurular İŞKUR'da",
+  "summary": "Enerji ve Tabii Kaynaklar Bakanlığı, BOTAŞ bünyesinde istihdam edilmek üzere 152 daimi işçi alacağını duyurdu.",
+  "learn": "",
+  "at": "2027-01-01T21:30:19.701375+03:00"
  }
 ]

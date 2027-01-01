@@ -507,6 +507,40 @@
     "olay": "Euro banknot ve bozuk paraları Avrupa Birliği üyesi ülkelerde kullanılmaya başlandı.",
     "neden": "Avrupa ekonomik entegrasyonunun en somut ve devasa adımı olan bu gelişme, kıtada seyahat ve ticareti kökten değiştirerek ortak bir ekonomik kimlik yarattı."
    }
+  },
+  "2027-01-01-aksam": {
+   "soz": {
+    "metin": "Sakla samanı, gelir zamanı.",
+    "sahibi": "Atasözü"
+   },
+   "felsefe": {
+    "dusunur": "Seneca",
+    "fikir": "Zamanın Değeri",
+    "aciklama": "Seneca, insanların mülklerini korumakta çok titiz olduğunu ancak söz konusu zaman olunca onu en ucuz şekilde harcadıklarını söyler. Hayatımızın kısa olmadığını, çoğunu boşa harcadığımız için kısa geldiğini belirtir. Zaman, geri alınamayacak tek sermayedir.",
+    "hayata": "Bugün yapacağın işleri planlarken, parandan önce saatlerini nereye harcadığını gözden geçir."
+   },
+   "merak": {
+    "baslik": "Ay'ın Kütleçekim Anomalileri",
+    "metin": "Ay'ın yüzeyinin altında, 'mascon' adı verilen son derece yoğun kütleçekim alanları bulunur. Bu gizemli bölgeler, Ay'ın yerçekiminde yerel sapmalara neden olur ve yörüngedeki uzay araçlarının hızını ve rotasını bile etkiler. Bu yoğunluk, milyarlarca yıl önce Ay havzalarına çarpan devasa asteroitlerin bıraktığı yoğun metalik kalıntılardan kaynaklanmaktadır."
+   },
+   "bilgi": {
+    "baslik": "Devlet Tahvillerinde Stopaj Avantajı",
+    "metin": "Devlet tahvilleri ve kira sertifikalarındaki vergi avantajları, yatırımcının getirisini artırmak için önemli bir araçtır. Mevcut düzenlemelere göre bu enstrümanlarda stopaj oranının sıfır olarak uygulanması uzatılmıştır. Bu sayede elde edilen faiz veya kâr payından gelir vergisi kesintisi yapılmaz. Örneğin, standart bir mevduatta elde edilen kazançtan stopaj kesilirken, aynı getiri oranına sahip devlet tahvilinde brüt kazanç doğrudan net olarak yatırımcının cebinde kalır.",
+    "ornek": "100.000 TL'lik bir yatırımda %40 brüt getiri elde edildiğinde, stopaj kesintisi olmayan bir enstrümanda kazancın tamamı yatırımcıya kalırken, kesintili enstrümanlarda vergi düşüldükten sonra ele geçen net tutar azalır."
+   },
+   "terim": {
+    "kelime": "Stopaj",
+    "anlam": "Gelir veya kurumlar vergisinin, kazanç sahibine ödenmeden önce kaynağında kesilip vergi dairesine yatırılması işlemidir."
+   },
+   "taktik": {
+    "baslik": "Yeni Yılın İlk Gününden Dijital ve Kart Kampanyalarını Tarayın",
+    "metin": "Yılın ilk gününde bankaların mobil uygulamalarındaki 'Kampanyalar' sekmesini ziyaret edin. Yeni ay ve yıl ile birlikte yenilenen market, yapay zeka platformu ve akaryakıt harcama kampanyalarına hemen katılım sağlayın. Böylece Ocak ayındaki zorunlu harcamalarınızdan MaxiPuan veya indirim kazanarak tasarruf etmeye bugünden başlayın."
+   },
+   "tarihte": {
+    "yil": "2005",
+    "olay": "Türk lirası'ndan (TL) 6 sıfır atıldı. Yeni Türk Lirası (YTL) tedavüle girdi.",
+    "neden": "Yüksek enflasyonun ekonomik birimleri üzerindeki hesaplama yükünü hafifletmek ve ulusal para biriminin saygınlığını artırmak amacıyla gerçekleştirilen bu operasyon, Türkiye ekonomisinde yeni bir dönemin başlangıcı oldu."
+   }
   }
  }
 }
