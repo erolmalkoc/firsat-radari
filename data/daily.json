@@ -541,6 +541,40 @@
     "olay": "Türk lirası'ndan (TL) 6 sıfır atıldı. Yeni Türk Lirası (YTL) tedavüle girdi.",
     "neden": "Yüksek enflasyonun ekonomik birimleri üzerindeki hesaplama yükünü hafifletmek ve ulusal para biriminin saygınlığını artırmak amacıyla gerçekleştirilen bu operasyon, Türkiye ekonomisinde yeni bir dönemin başlangıcı oldu."
    }
+  },
+  "2027-01-02": {
+   "soz": {
+    "metin": "Bugünün işini yarına bırakma.",
+    "sahibi": "Atasözü"
+   },
+   "felsefe": {
+    "dusunur": "Seneca",
+    "fikir": "Zamanın Değeri",
+    "aciklama": "Seneca, insanların zamanın kıymetini bilmeden onu kolayca harcamasından yakınır. Ömrümüzün kısa olduğunu değil, çok büyük kısmını boşa harcadığımızı söyler. Zaman, geri alınamayacak tek sermayemizdir.",
+    "hayata": "Bugün boş işlere harcadığın bir saati, seni geliştirecek bir beceriye ya da finansal okuryazarlığa odaklayarak değerlendir."
+   },
+   "merak": {
+    "baslik": "Ay'ın Kütleçekim Anomalileri",
+    "metin": "Ay'ın yüzeyinin altında, dağlardan çok daha ağır devasa kütle birikimleri bulunur ve bunlara mascon adı verilir. Bu yoğunluk anomalileri, Ay'ın yer çekiminin her yerde aynı olmamasına ve yörüngedeki uzay araçlarını hafifçe aşağı çekmesine neden olur. Apollo misyonları sırasında, bu gizli kütleler yüzünden uzay araçlarının hesaplanan yörüngelerinden sapabildiği kesin olarak keşfedilmiştir."
+   },
+   "bilgi": {
+    "baslik": "Yapay Zeka ve Kredi Kartı Kampanyaları",
+    "metin": "Günümüzde bankalar yapay zeka harcamalarına özel indirimler ve puanlar sunarak dijital alışverişleri teşvik ediyor. Örneğin, aylık 2.000 TL tutarındaki yapay zeka platformu aboneliğinize her ay %20 indirim alırsanız, bu yıllık bazda ciddi bir tasarruf sağlar. Kampanya şartlarına dikkat ederek bu indirimleri doğru kartla birleştirmek bütçenizi korur.",
+    "ornek": "Aylık 2.000 TL'lik harcamada %20 indirim ile ayda 400 TL, yılda ise 4.800 TL cebinizde kalır."
+   },
+   "terim": {
+    "kelime": "Mascon",
+    "anlam": "Ay'ın kabuğu altında yer alan ve yer çekimi anomalilerine neden olan yüksek yoğunluklu kütle birikimi."
+   },
+   "taktik": {
+    "baslik": "Dijital Abonelik ve Kampanya Denetimi",
+    "metin": "Kredi kartı ekstrelerinizi inceleyerek uzun süredir kullanmadığınız yapay zeka, bulut depolama veya eğlence aboneliklerini iptal edin. Bankanızın yeni müşteri veya harcama kampanyalarını (örneğin yapay zeka harcama indirimlerini) aktif hale getirerek mevcut masraflarınızı optimize edin."
+   },
+   "tarihte": {
+    "yil": "1839",
+    "olay": "Fotoğrafın mucitlerinden biri olan Fransız fotoğrafçı Louis Daguerre, Ay'ın ilk fotoğrafını çekti.",
+    "neden": "Bu girişim, astrofotografi tarihinin başlangıcı kabul edilir ve gök cisimlerinin görsel olarak belgelenmesinde devir açmıştır."
+   }
   }
  }
 }

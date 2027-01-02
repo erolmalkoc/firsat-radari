@@ -130,5 +130,27 @@
   "ipucu": "Genellikle 'reluctant to do something' kalıbı şeklinde arkasından fiil alır.",
   "soru": "She was reluctant to leave her comfortable job.",
   "gun": "2027-01-01"
+ },
+ {
+  "kelime": "account for",
+  "tur": "deyimsel fiil",
+  "okunus": "uhKAUNT for",
+  "anlam": "açıklamak, oluşturmak",
+  "cumle": "Can you account for your absence yesterday?",
+  "ceviri": "Dünkü yokluğunu açıklayabilir misin?",
+  "ipucu": "Mali bütçelerde 'payına düşmek' anlamında da çok sık kullanılır.",
+  "soru": "Smartphones account for a large percentage of modern internet traffic.",
+  "gun": "2027-01-02"
+ },
+ {
+  "kelime": "contribute",
+  "tur": "fiil",
+  "okunus": "kənTRIbyut",
+  "anlam": "katkıda bulunmak",
+  "cumle": "Everyone should contribute to the success of the project.",
+  "ceviri": "Projenin başarısına herkes katkıda bulunmalıdır.",
+  "ipucu": "Genellikle 'to' edatıyla kullanılır, 'contribute for' denmez.",
+  "soru": "Regular exercise can contribute significantly to your overall health.",
+  "gun": "2027-01-02"
  }
 ]

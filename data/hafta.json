@@ -3481,5 +3481,158 @@
   "summary": "Enerji ve Tabii Kaynaklar Bakanlığı, BOTAŞ bünyesinde istihdam edilmek üzere 152 daimi işçi alacağını duyurdu.",
   "learn": "",
   "at": "2027-01-01T21:30:19.701375+03:00"
+ },
+ {
+  "id": "ucus-0b8a4e5a2a",
+  "agent": "ucus",
+  "score": 7,
+  "title": "Pegasus 2026 Performansı: 133 Uçak ve 45 Milyon Yolcu",
+  "summary": "Pegasus 2026'da filosunu 133 uçağa çıkararak 58 ülkede 162 destinasyona 45 milyondan fazla yolcu taşıdı.",
+  "learn": "Hava yolu şirketleri, filo büyüklüğünün yanı sıra stratejik satın almalar ve ortaklıklar (Çekya Hava Yolları veya AirAsia iş birliği gibi) ile küresel uçuş ağlarını hızla genişletir.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "banka-deb3f1f0cc",
+  "agent": "banka",
+  "score": 9,
+  "title": "Kredi kartı ve ihtiyaç kredisi yapılandırmasında son gün 17 Mart",
+  "summary": "Borçlarını yapılandırmak isteyenler için 17 Mart son tarih olarak belirlendi, daha önce yapılandırma yapanlar da yüzde 2,94 faizle tekrar başvurabilecek.",
+  "learn": "Yapılandırmada vade uzadıkça aylık taksitler düşer ancak toplam geri ödeme tutarı artar; bu nedenle borç bakiyesi esas alınırken bütçeye uygun vade seçilmelidir.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "banka-c6174248f3",
+  "agent": "banka",
+  "score": 8,
+  "title": "1 milyon TL'nin 32 günlük mevduat getirisi açıklandı",
+  "summary": "Bankaların 1 milyon TL için sunduğu 32 günlük vadeli mevduat faizlerinde en yüksek net getiri 29.291,59 TL ile Türkiye Finans'ta görüldü.",
+  "learn": "Brüt faiz oranı en yüksek olan hesap her zaman en yüksek net kazancı getirmez; stopaj kesintileri ve bankanın hesap türüne uyguladığı kesinti şartları hesaba dahil edilmelidir.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "kart-6c5db1f614",
+  "agent": "kart",
+  "score": 8,
+  "title": "ETS'de seçili otel ve turlarda 10.000 TL'ye varan MaxiPuan",
+  "summary": "1-31 Ocak 2027 arasında ilk kez İş Bankası bireysel kartı alanlar, ETS'deki 45.000 TL ve üzeri rezervasyonlarında 10.000 TL'ye varan MaxiPuan kazanıyor.",
+  "learn": "",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "kart-e7ed0180b7",
+  "agent": "kart",
+  "score": 6,
+  "title": "Adore Oyuncak'ta 700 TL'ye varan MaxiPuan fırsatı",
+  "summary": "Maximum kart sahipleri Adore Oyuncak mağazaları ve adoreoyuncak.com'daki alışverişlerinde 700 TL'ye varan MaxiPuan kazanıyor.",
+  "learn": "",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "kart-a214fcf873",
+  "agent": "kart",
+  "score": 6,
+  "title": "Vignetim'de e-vinyet ve otoyol ödemelerine %7 indirim",
+  "summary": "Maximum Kart sahipleri, Vignetim platformunda yapacakları e-vinyet ve otoyol bileti ödemelerinde %7 indirim ayrıcalığından yararlanıyor.",
+  "learn": "",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "alisveris-02629b97ff",
+  "agent": "alisveris",
+  "score": 9,
+  "title": "Zeytinyağı fiyatlarında düşüş: 5 litresi 899 TL'ye geriledi",
+  "summary": "Temmuzda 2.500 TL'ye çıkan 5 litrelik zeytinyağı, rekor hasat ve rekabetle 899 TL'ye geriledi.",
+  "learn": "Zeytin ağaçları genellikle 'var yılı' ve 'yok yılı' olarak adlandırılan bir periyodik döngü izler; var yılında dalından taşan rekolte arzı artırarak fiyatların düşmesini sağlar.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "alisveris-b481bae673",
+  "agent": "alisveris",
+  "score": 8,
+  "title": "Toyota'dan yeni yıl kampanyası: Corolla'da 174 bin TL indirim",
+  "summary": "Toyota yeni yılın ilk kampanyasını duyurdu ve Corolla modelinde 174 bin TL'ye varan indirim fırsatı sundu.",
+  "learn": "",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "ekonomi-e877ec93cb",
+  "agent": "ekonomi",
+  "score": 8,
+  "title": "TCMB ticari geç ödeme temerrüt faizini %41'e düşürdü",
+  "summary": "Merkez Bankası, mal ve hizmet tedarikinde geç ödemelere uygulanacak yıllık temerrüt faizini %41'e indirdi, asgari giderim tutarını 2.190 TL yaptı.",
+  "learn": "Temerrüt faizi, borcunu zamanında ödemeyen tarafa kanunen uygulanan ek maliyettir; sözleşmede oran yoksa bu yasal oran esas alınır.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "dunya-ae88951f00",
+  "agent": "dunya",
+  "score": 10,
+  "title": "ABD ve İsrail'den İran'a ortak hava saldırısı: Fordo Tesisi vuruldu",
+  "summary": "ABD ve İsrail'in İran'a yönelik ortak hava saldırılarında Fordo Nükleer Tesisi hedef alındı; Trump, Mücteba Hamaney'in yüzde 70 ihtimalle öldüğünü iddia etti.",
+  "learn": "Deniz ablukalarında uçak gemileri ve güdümlü füze muhribleri bölgeye sevk edilerek lojistik hatlar kesilir ve ticaret gemilerinin rotaları operasyonel olarak değiştirilir.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "dunya-ba1968c0e9",
+  "agent": "dunya",
+  "score": 8,
+  "title": "ABD'nin Çin otomobilleri yasağı yürürlükte, Pekin'den tepki",
+  "summary": "Çin, Rusya, İran ve Kuzey Kore bağlantılı araç teknolojilerini en az 2042'ye kadar yasaklayan yasa yürürlüğe girerken, Çin karşı tedbir alacağını duyurdu.",
+  "learn": "Gümrük vergileri ve yazılım kısıtlamaları sonuç vermediğinde, devletler kritik teknoloji ve tedarik zincirlerini korumak için 15 yılı aşan uzun vadeli ithalat yasakları devreye sokabilir.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "dunya-5ae8164a53",
+  "agent": "dunya",
+  "score": 7,
+  "title": "Rusya ile Ukrayna arasında yılbaşı geçici ateşkesi sona erdi",
+  "summary": "ABD arabuluculuğunda 31 Aralık - 2 Ocak tarihleri arasında uygulanan 48 saatlik yılbaşı geçici ateşkesi tamamlandı; taraflar binlerce ihlal bildirdi.",
+  "learn": "Kısa süreli askeri ateşkeslerde tarafların ihlal sayılarını farklı raporlaması, sahadaki otonom birimlerin ve topçu bataryalarının tam merkezi kontrol altında tutulamamasından kaynaklanır.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "siber-1c7483f040",
+  "agent": "siber",
+  "score": 10,
+  "title": "iOS 27'yi Hedefleyen d0wnp0ur Açığı ve Safari Tehdidi",
+  "summary": "Yeni keşfedilen d0wnp0ur istismar zinciri, Safari üzerinden iOS 27 ile 27.2.1 sürümlerini kullanan iPhone'larda oturum çerezlerini çalmayı hedefliyor.",
+  "learn": "Zero-click saldırılar, kurbanın hiçbir şeye tıklamasına gerek kalmadan sadece zararlı bir web sayfasını ziyaret etmesiyle arka planda çalışır; d0wnp0ur gibi zincirler canlı ortamda anlık test edilerek geliştirilir.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "siber-3faa4b051e",
+  "agent": "siber",
+  "score": 9,
+  "title": "Halo2Shell Açığı İçin Acil Yama Uyarısı (CVE-2026-160777)",
+  "summary": "CISA, CVSS 9.3 puanlı Halo2Shell açığı için federal ajanslara 3 Ocak 2027'ye kadar yama uygulama emri verdi.",
+  "learn": "Yapay zeka ajanları (Numa gibi), güvenlik açıkları resmi olarak yayımlanmadan haftalar önce otomatik tarama ve probe testleri gerçekleştirmek için kötü niyetli operatörler tarafından kullanılabilmektedir.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "teknoloji-0c3b036072",
+  "agent": "teknoloji",
+  "score": 8,
+  "title": "Claude sohbet başlıkları dış şirketle paylaşıldı",
+  "summary": "Anthropic, web ve masaüstü uygulamasındaki proje başlıklarının ve bazı konum verilerinin dış şirkete gittiğini açıkladı.",
+  "learn": "",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "bilim-d46c018abf",
+  "agent": "bilim",
+  "score": 8,
+  "title": "Satürn'ün uydusu Enceladus'ta yaşam ihtimalini güçlendiren yeni bulgu",
+  "summary": "Science Advances'ta yayımlanan iki yeni araştırma, Satürn'ün uydusu Enceladus'un buz altındaki okyanusunun yaşamı destekleyebileceğine dair güçlü kanıtlar sundu.",
+  "learn": "Güneş Sistemi'ndeki buzlu uyduların okyanuslarında yaşam ararken anahtar faktör güneş ışığı değil, çekirdekteki gel-git (tidal) sürtünmenin yarattığı hidrotermal ısınmadır.",
+  "at": "2027-01-02T09:30:01.414591+03:00"
+ },
+ {
+  "id": "gundem-c5870ab39f",
+  "agent": "gundem",
+  "score": 8,
+  "title": "ABD ve İsrail'den İran'a saldırı: Küresel piyasalarda hareketlilik",
+  "summary": "ABD ve İsrail'in İran'a yönelik düzenlediği saldırılar X ve haber gündeminin ilk sırasına yerleşti.",
+  "learn": "",
+  "at": "2027-01-02T09:30:01.414591+03:00"
  }
 ]
